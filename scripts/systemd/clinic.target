@@ -1,0 +1,6 @@
+[Unit]
+Description=Hệ thống phòng khám Dr. Duy Thanh (DB, API, worker, web)
+Wants=clinic-db.service clinic-api.service clinic-worker.service clinic-web.service
+
+[Install]
+WantedBy=default.target

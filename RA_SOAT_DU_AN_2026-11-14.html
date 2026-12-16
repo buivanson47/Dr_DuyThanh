@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rà soát dự án Dr. Duy Thanh · 14/11/2026</title>
+<style>
+:root{--brand:#0D5B56;--dark:#032F32;--mint:#E8F4EF;--ink:#20332F;--muted:#5d6f6a;--line:#dfe7e4;--bg:#F5F7F6;--warn:#9a5b00;--warnbg:#FFF4DC;--bad:#a12a2a;--badbg:#FDECEC;--ok:#17603a;--okbg:#E4F4EA}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1020px;margin:0 auto;padding:32px 20px 120px}
+h1{font-size:28px;line-height:1.25;margin:0 0 6px;color:var(--dark)}
+h2{font-size:21px;margin:44px 0 6px;color:var(--dark)}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:6px 0}
+.lede{color:var(--muted);max-width:75ch}
+code{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:#eef2f0;padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+pre{background:#10292a;color:#e6f2ee;padding:12px 14px;border-radius:8px;overflow-x:auto;font:13px/1.5 ui-monospace,Menlo,monospace;margin:8px 0}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:22px 0 8px}
+.sum div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.sum b{display:block;font-size:26px;color:var(--brand);line-height:1.2}
+.sum span{color:var(--muted);font-size:14px}
+.note{background:var(--warnbg);border:1px solid #ecd9a8;border-radius:10px;padding:12px 16px;margin:16px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line);font-size:15px}
+th{background:var(--mint);font-weight:600;font-size:14px}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap;color:var(--muted);width:1%}
+.tablewrap{overflow-x:auto}
+.item{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:12px 0}
+.item .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.id{font:600 13px ui-monospace,Menlo,monospace;color:var(--brand)}
+.tag{font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:99px}
+.hi{background:var(--badbg);color:var(--bad)}.mid{background:var(--warnbg);color:var(--warn)}.lo{background:#eef2f0;color:var(--muted)}
+.rec{background:var(--mint);border-radius:8px;padding:8px 12px;margin-top:10px}
+.rec b{color:var(--brand)}
+.choose{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:15px}
+.choose label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.choose input{accent-color:var(--brand);width:16px;height:16px}
+ul{margin:6px 0;padding-left:22px}
+li{margin:3px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 20px;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap}
+.bar button{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:10px 18px;font:600 15px system-ui;cursor:pointer}
+.bar button.ghost{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+.bar span{color:var(--muted);font-size:14px}
+@media print{.bar{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Rà soát toàn bộ dự án Dr. Duy Thanh</h1>
+<p class="lede">Ngày 14/11/2026. Phạm vi: mã nguồn API và web, script vận hành, tài liệu, nội dung site công khai, prompt AI, và bộ skill của Claude Code ở <code>~/.claude/skills</code>. Dự án chưa có <code>AGENTS.md</code> hay <code>CLAUDE.md</code> nên tôi đã tạo mới.</p>
+
+<div class="sum">
+  <div><b>10</b><span>nhóm lỗi đã sửa ngay</span></div>
+  <div><b>16</b><span>đề xuất chờ bạn duyệt</span></div>
+  <div><b>141 / 141</b><span>test API đạt sau khi sửa</span></div>
+  <div><b>0</b><span>lỗi kiểu ở API và web</span></div>
+</div>
+
+<div class="note"><b>Các sửa đổi chưa lên bản đang chạy.</b> Tôi chỉ sửa mã nguồn và tài liệu, không build lại hay khởi động lại production (web cổng 8765, API 4100). Khi bạn đồng ý đưa lên, chạy:
+<pre>cd /home/vnpt/dr_duythanh && npm run build && bash scripts/run.sh stop && bash scripts/run.sh start</pre>
+Dự án không dùng git nên không có lịch sử để hoàn tác. Vì vậy tôi không xoá tệp nào; mọi việc xoá đều nằm ở phần đề xuất.</div>
+
+<h2>A. Đã sửa</h2>
+<p class="lede">Chỉ gồm những lỗi tôi xác minh được bằng cách đọc mã và chạy thử. Sau khi sửa: type-check sạch, 141 test đạt.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>#</th><th>Vấn đề</th><th>Đã làm</th><th>Tệp</th></tr></thead>
+<tbody>
+<tr><td>A1</td><td><b>Việc gọi khách chưa đọc nhắc lịch có thể bị bỏ sót.</b> Worker lấy 100 thông báo chưa đọc bất kỳ, không lọc theo giờ hẹn. Khi thông báo cũ chưa đọc tích đủ 100, lịch sắp tới không còn được xét.</td><td>Lọc trước theo lịch đã xác nhận trong 3 giờ tới, rồi mới lấy thông báo của các lịch đó.</td><td><code>apps/api/src/worker.ts</code></td></tr>
+<tr><td>A2</td><td><b>Page access token Facebook có thể bị gửi ra ngoài Graph API.</b> Hàm gọi API theo mọi đường dẫn <code>https://</code> trong trường phân trang và gắn kèm token.</td><td>Chỉ gọi khi địa chỉ thuộc <code>graph.facebook.com</code>.</td><td><code>modules/fb-inbox.ts</code></td></tr>
+<tr><td>A3</td><td><b>Rò bộ nhớ ở API.</b> Bảng giới hạn tần suất (theo IP, số điện thoại) và bảng đếm đăng nhập sai không bao giờ xoá khoá cũ.</td><td>Dọn khoá hết hạn khi bảng vượt 5.000 mục.</td><td><code>core/util.ts</code>, <code>modules/auth.ts</code></td></tr>
+<tr><td>A4</td><td><b>Tệp mồ côi khi tải tài liệu lỗi.</b> Tệp được ghi xuống đĩa trước; nếu bước lưu bản ghi thất bại thì tệp nằm lại vĩnh viễn.</td><td>Xoá tệp khi giao dịch thất bại.</td><td><code>modules/knowledge.ts</code></td></tr>
+<tr><td>A5</td><td><b><code>npm run dev:web</code> làm hỏng web production</b> (đã xảy ra ngày 07/11) vì dùng chung thư mục <code>.next</code>.</td><td>Bản dev build vào <code>.next-dev</code>. Production không đổi.</td><td><code>apps/web/next.config.mjs</code>, <code>package.json</code>, <code>tsconfig.json</code>, <code>.gitignore</code></td></tr>
+<tr><td>A6</td><td><b>Site công khai nói sai về chức năng.</b> Câu hỏi thường gặp ghi khách "xin huỷ lịch" qua liên kết bảo mật, trong khi hệ thống chỉ cho xin đổi; muốn huỷ phải gọi.</td><td>Sửa câu trả lời cho đúng.</td><td><code>lib/site-content.ts</code></td></tr>
+<tr><td>A7</td><td><b>Thông báo riêng tư ghi "Mọi truy cập nội bộ được ghi nhật ký".</b> Thực tế hệ thống chỉ ghi thao tác thay đổi dữ liệu, không ghi lượt xem.</td><td>Sửa thành "Mọi thay đổi dữ liệu trong hệ thống được ghi nhật ký".</td><td><code>app/(site)/rieng-tu/page.tsx</code></td></tr>
+<tr><td>A8</td><td><b>Mã thừa chắc chắn không dùng:</b> 7 lớp CSS (<code>bar</code>, <code>choice</code>, <code>book-grid</code>, <code>book-aside</code>, <code>big-time</code>, <code>s-source</code>, <code>s-foot-legal</code>), hằng <code>TZ</code> ở API.</td><td>Đã xoá.</td><td><code>globals.css</code>, <code>site.css</code>, <code>core/util.ts</code></td></tr>
+<tr><td>A9</td><td><b>Tài liệu và chú thích lệch với hệ thống.</b> README ghi Admin bật khuyến mại ở một trang thực ra chỉ là trang chờ; chú thích mã còn ghi "không tự gộp hồ sơ (BR-005)" dù đã chốt tự gộp ngày 08/11; tài liệu nghiệp vụ, kế hoạch, bộ thiết kế và <code>CHOT_MODEL_AI.md</code> chưa ghi các quyết định sau 07/11.</td><td>Sửa README (thêm mục Phát triển), sửa 3 chú thích, thêm khối "Thay đổi sau bản 1.2" vào đầu tài liệu nghiệp vụ, thêm lưu ý vào kế hoạch và bộ thiết kế, cập nhật trạng thái prompt và stream trong <code>CHOT_MODEL_AI.md</code>.</td><td>5 tệp <code>.md</code>, 3 tệp <code>.ts</code></td></tr>
+<tr><td>A10</td><td><b>Không có <code>AGENTS.md</code> / <code>CLAUDE.md</code>.</b> Mỗi phiên AI phải tự dò lại cấu trúc, lệnh chạy và các điều cấm.</td><td>Tạo <code>AGENTS.md</code> (khoảng 30 dòng: cấu trúc, lệnh, quy tắc bắt buộc, cách tra tài liệu lớn) và <code>CLAUDE.md</code> trỏ sang.</td><td>gốc dự án</td></tr>
+</tbody></table></div>
+
+<h2>B. Chờ bạn duyệt</h2>
+<p class="lede">Mỗi mục có đề xuất của tôi. Chọn ở từng mục rồi bấm "Sao chép quyết định" ở cuối trang và dán lại cho tôi.</p>
+
+<h3 style="margin-top:26px">B1. Chuyên môn và nội dung</h3>
+
+<div class="item" data-id="P1"><div class="meta"><span class="id">P1</span><span class="tag hi">Ưu tiên cao</span></div>
+<h3>Hỏi đáp từ chối cả câu hỏi phác đồ chung</h3>
+<p>Bộ lọc "câu y khoa cá nhân" chặn mọi câu có từ chỉ triệu chứng hoặc từ "chẩn đoán", kể cả khi không nói về ai. Tôi chạy thử trực tiếp, các câu sau đều bị trả lời "cần bác sĩ đánh giá trực tiếp" mà không tra tài liệu:</p>
+<ul>
+<li>"Phác đồ xử trí phản vệ độ II có khó thở theo Thông tư 51?"</li>
+<li>"Tiêu chuẩn chẩn đoán phản vệ theo TT51"</li>
+<li>"Xử trí hoại tử da sau tiêm filler như thế nào?"</li>
+<li>"Quy trình xử lý nhiễm trùng vết mổ"</li>
+</ul>
+<p>Đây đúng là loại câu mà kho tài liệu (Thông tư 51, các bài về biến chứng filler) được nạp để trả lời, và người hỏi có thể chính là bác sĩ. <code>CHOT_MODEL_AI.md</code> ghi đây là quyết định đã chốt ("nêu dấu hiệu bất thường mà không phải câu hỏi liều thì chuyển bác sĩ"), nên tôi không tự đổi.</p>
+<div class="rec"><b>Đề xuất:</b> ở chế độ hỏi đáp nội bộ, chỉ chặn khi câu gắn với một người cụ thể hoặc một việc vừa xảy ra ("chị khách này", "hôm qua vừa tiêm"). Câu hỏi kiến thức chung về triệu chứng, chẩn đoán, xử trí thì tra tài liệu và trả lời có trích dẫn. Chế độ nháp gửi khách giữ nguyên mức chặn hiện tại.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="P2"><div class="meta"><span class="id">P2</span><span class="tag hi">Ưu tiên cao</span></div>
+<h3>AI đang trả lời liều từ tài liệu chưa ai rà</h3>
+<p><code>tai_lieu_y_khoa/DANH_MUC.md</code> ghi 26 tài liệu (KT-005 đến KT-030) đã nạp vào kho và "chưa được bác sĩ duyệt"; các văn bản Bộ Y tế tải từ trang bên thứ ba, "chưa đối chiếu bản gốc và chưa kiểm tra tình trạng hiệu lực". Thông tư 51 là bản scan đọc bằng OCR. Trong khi đó AI đã bật trên hệ thống thật và được phép nêu liều.</p>
+<div class="rec"><b>Đề xuất:</b> bác sĩ rà trước hai nhóm có con số liều (Thông tư 51 bản OCR, hai quyết định kháng sinh), đối chiếu với bản gốc và hiệu lực. Trong lúc chờ, tôi có thể thêm một trường "đã rà" cho từng tài liệu để câu trả lời từ nguồn chưa rà hiện một dòng nhỏ cạnh trích dẫn. Việc này thêm một chỗ ghi chú trên giao diện, ngược với hướng bớt cảnh báo bạn đã chọn, nên cần bạn quyết.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="P3"><div class="meta"><span class="id">P3</span><span class="tag mid">Trung bình</span></div>
+<h3>Site công khai: vài nội dung cần bác sĩ xác nhận</h3>
+<ul>
+<li>Mục báo chí trích nguyên tiêu đề "…hút mỡ tạo hình body <b>không đau, không sẹo</b>". Đây là cách nói tuyệt đối mà chính prompt kịch bản của hệ thống đang cấm.</li>
+<li>Số liệu trang Giới thiệu chưa khớp nhau: "Tốt nghiệp 1997" cạnh "Gần 20 năm theo nghề". Mã nguồn tự ghi hai con số "Hơn 3.800 ca" và "Hơn 600 trường hợp biến chứng" là ước tính cá nhân chưa đối chiếu.</li>
+<li>Link Facebook <code>facebook.com/drduythanhhn</code> đang hiện trên site nhưng mã nguồn ghi "cần xác nhận: lấy từ dữ liệu mẫu".</li>
+<li>Bảng "Bảy bước" ghi người phụ trách là "Thu ngân, Quản lý", trong khi hệ thống chỉ có Nhân viên và Admin.</li>
+</ul>
+<div class="rec"><b>Đề xuất:</b> bỏ tiêu đề bài Alobacsi (chỉ giữ tên báo), sửa "Thu ngân, Quản lý" thành "Nhân viên"; hai điểm còn lại cần bác sĩ trả lời: số năm theo nghề ghi thế nào, link Facebook có đúng trang chính thức không.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="P4"><div class="meta"><span class="id">P4</span><span class="tag mid">Trung bình</span></div>
+<h3>Thông báo riêng tư còn thiếu nội dung</h3>
+<p>Trang <code>/rieng-tu</code> tự ghi "đang chờ rà soát pháp lý". Theo tôi đọc, bản hiện tại chưa nói: câu hỏi nội bộ được gửi tới nhà cung cấp AI ở nước ngoài (đã che số điện thoại, email), quyền yêu cầu xoá dữ liệu, thời gian lưu. Dữ liệu sức khoẻ thuộc nhóm dữ liệu cá nhân nhạy cảm theo quy định bảo vệ dữ liệu cá nhân của Việt Nam; tôi không thay được ý kiến pháp lý.</p>
+<div class="rec"><b>Đề xuất:</b> để người rà pháp lý xem trước khi nhận khách thật. Tôi có thể soạn bản nháp bổ sung ba ý trên để họ sửa.</div>
+<div class="choose"></div></div>
+
+<h3 style="margin-top:30px">B2. Lãng phí token và chi phí AI</h3>
+
+<div class="item" data-id="T1"><div class="meta"><span class="id">T1</span><span class="tag hi">Ưu tiên cao</span></div>
+<h3>Chat kịch bản gửi lại nhiều bản kịch bản cũ mỗi lượt</h3>
+<p>Prompt yêu cầu model trả <b>toàn bộ</b> kịch bản ở mỗi lượt, và mã gửi lại 8 tin gần nhất, mỗi tin tới 40.000 ký tự. Tới lượt sửa thứ tư, model nhận lại ba bản kịch bản đầy đủ trước đó dù chỉ cần bản mới nhất.</p>
+<div class="rec"><b>Đề xuất:</b> lịch sử gửi model gồm phiếu yêu cầu, các câu yêu cầu sửa của nhân viên, và chỉ bản kịch bản gần nhất. Ước lượng của tôi (chưa đo): giảm khoảng một nửa đến hai phần ba token đầu vào từ lượt thứ ba trở đi. Tôi sẽ thử trên DB test trong giới hạn 0,1 USD để kiểm tra chất lượng không giảm.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="T2"><div class="meta"><span class="id">T2</span><span class="tag mid">Trung bình</span></div>
+<h3>Ảnh tư liệu được gửi lại ở mọi lượt sửa kịch bản</h3>
+<p>Mỗi lượt chat kịch bản đính lại tới 4 ảnh gần nhất của hội thoại. Sửa một câu chữ cũng trả tiền đọc lại cả 4 ảnh. Hỏi đáp kèm ảnh thì gửi ảnh hai lần mỗi lượt: một lần lấy từ khoá để tra, một lần để trả lời.</p>
+<div class="rec"><b>Đề xuất:</b> kịch bản chỉ gửi ảnh ở lượt có ảnh mới; các lượt sau model dựa vào bản kịch bản đã viết. Phần hỏi đáp giữ nguyên vì lượt lấy từ khoá cần cho việc tra đúng tài liệu.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="T3"><div class="meta"><span class="id">T3</span><span class="tag mid">Trung bình</span></div>
+<h3>Bộ skill ở <code>~/.claude/skills</code> chồng chéo</h3>
+<p>Có 11 skill tự cài, trong đó 7 skill cùng nhắm vào "thiết kế, chỉnh giao diện": <code>impeccable</code>, <code>design-taste-frontend</code>, <code>emil-design-eng</code>, <code>apple-design</code>, <code>web-design-guidelines</code>, <code>awesome-design</code>, <code>image-to-code</code>. Mô tả của tất cả được nạp vào mỗi phiên; khi kích hoạt, mỗi skill nạp thêm 12 đến 40 KB chỉ dẫn, đôi khi mâu thuẫn nhau và mâu thuẫn với yêu cầu của bạn (ví dụ gợi ý tìm ảnh minh hoạ trong khi site chỉ dùng ảnh thật).</p>
+<ul>
+<li><code>image-to-code</code> (36 KB): viết cho Codex, bắt buộc tự sinh ảnh thiết kế trước. Claude Code không có công cụ sinh ảnh nên không chạy đúng được.</li>
+<li><code>emil-design-eng</code>: mô tả không nêu khi nào dùng, nên dễ kích hoạt nhầm hoặc không bao giờ kích hoạt.</li>
+<li><code>.trash</code> (3,5 MB): bản cũ của các skill đồng bộ, không dùng.</li>
+<li><code>animation-vocabulary</code>, <code>break-ui</code>, <code>review-animations</code>, <code>apple-design</code>: dự án này gần như không có chuyển động.</li>
+</ul>
+<div class="rec"><b>Đề xuất:</b> giữ <code>impeccable</code>, <code>design-taste-frontend</code>, <code>playwright-cli</code>, <code>web-design-guidelines</code>; gỡ <code>image-to-code</code> và xoá <code>.trash</code>; các skill còn lại chuyển sang một thư mục lưu ngoài <code>skills</code>, khi cần thì đưa lại. Thư mục này nằm ngoài dự án nên tôi chưa đụng vào.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="T4"><div class="meta"><span class="id">T4</span><span class="tag lo">Thấp</span></div>
+<h3>Tài liệu cũ, lớn nằm ở gốc dự án</h3>
+<p><code>TAI_LIEU_NGHIEP_VU_THEO_ROLE.md</code> 144 KB (đọc trọn tốn khoảng 45 nghìn token), <code>KE_HOACH…</code> 63 KB, <code>KHAO_SAT…</code> 24 KB, <code>THIET_KE_GIAO_DIEN/</code> 12 MB gồm 39 ảnh vẽ trước khi làm, và <code>index.html</code> 80 KB là bản mẫu "HCOS" cũ không tệp nào tham chiếu. Tôi đã thêm lưu ý ở đầu các tài liệu và dặn trong <code>AGENTS.md</code> tra bằng grep.</p>
+<div class="rec"><b>Đề xuất:</b> chuyển kế hoạch, khảo sát, bộ thiết kế và <code>index.html</code> vào một thư mục <code>luu_tru/</code>; giữ tài liệu nghiệp vụ ở gốc vì mã nguồn còn dẫn chiếu các mã BR, UC.</div>
+<div class="choose"></div></div>
+
+<h3 style="margin-top:30px">B3. Mã và tệp không còn cần</h3>
+
+<div class="item" data-id="D1"><div class="meta"><span class="id">D1</span><span class="tag mid">Trung bình</span></div>
+<h3>Luồng duyệt nội dung đã bỏ trên giao diện nhưng còn nguyên ở API</h3>
+<p>Ba route <code>content/:id/submit</code>, <code>review</code>, <code>publish</code> cùng các trường duyệt chuyên môn, duyệt vận hành không còn màn hình nào gọi. Kịch bản lưu từ AI luôn mang cờ "có tuyên bố chuyên môn" và đứng mãi ở trạng thái nháp. Dấu <code>[BÁC SĨ DUYỆT]</code> vẫn được xử lý ở cả API lẫn web dù prompt hiện tại không còn sinh ra.</p>
+<div class="rec"><b>Đề xuất:</b> xoá ba route, hàm <code>reviewKind</code>, phần xử lý dấu <code>[BÁC SĨ DUYỆT]</code> và các test đi kèm. Cột trong DB giữ nguyên để không phải migration.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="D2"><div class="meta"><span class="id">D2</span><span class="tag mid">Trung bình</span></div>
+<h3>Mười ba route API khác không có giao diện nào gọi</h3>
+<ul>
+<li>Nhóm quản trị: <code>admin/resources</code>, <code>admin/resources/:id/availability</code>, <code>admin/resources/:id/time-off</code>, <code>admin/templates/:id/new-version</code>, <code>admin/templates/:id/publish</code>, <code>admin/staff/:id/lock</code>, <code>admin/sessions/revoke-user/:id</code>.</li>
+<li>Nhóm lẻ: <code>schedule/slots</code>, <code>crm/opportunities/:id/events</code>, <code>tasks/:id/reassign</code>, <code>cases/:id/transfer</code>, <code>recalls/:id/outcome</code>, <code>GET episodes/:id</code>.</li>
+</ul>
+<p>Hệ quả đáng chú ý: <b>không có màn hình nào để đổi giờ làm việc hay ngày nghỉ của bác sĩ</b>. Lịch trống trên trang đặt lịch công khai đang chạy theo giờ trong dữ liệu mẫu (8:00 đến 12:00 và 13:30 đến 17:30).</p>
+<div class="rec"><b>Đề xuất:</b> làm một màn hình nhỏ ở Admin › Dịch vụ để đặt giờ làm và ngày nghỉ của bác sĩ (dùng lại ba route <code>resources</code> có sẵn); xoá nhóm lẻ; giữ <code>lock</code> và <code>revoke-user</code> vì có ích khi xử lý sự cố tài khoản.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="D3"><div class="meta"><span class="id">D3</span><span class="tag mid">Trung bình</span></div>
+<h3>Khuyến mại: dở dang</h3>
+<p>Trang nhân viên <code>/nhan-vien/khuyen-mai</code> chỉ hiện "Tính năng đang được xây dựng" và không có trong menu. Tệp <code>campaigns.tsx</code> (8 KB, giao diện quản lý chiến dịch đầy đủ) không được dùng. Trong khi đó API, worker gửi chiến dịch và tab Khuyến mại ở cổng khách vẫn hoạt động.</p>
+<div class="rec"><b>Đề xuất:</b> bạn chọn một trong hai. Hoặc nối lại <code>campaigns.tsx</code> vào trang và thêm vào menu. Hoặc gỡ hẳn trang, tệp này và tab ở cổng khách cho tới khi cần. Nếu chưa có kế hoạch gửi khuyến mại trong vài tháng tới, tôi nghiêng về gỡ.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="D4"><div class="meta"><span class="id">D4</span><span class="tag lo">Thấp</span></div>
+<h3>Mười một ảnh trong <code>apps/web/public</code> không trang nào dùng (khoảng 1,1 MB)</h3>
+<p>Ba tranh tư liệu (<code>durer-luoi-khuon-mat.jpg</code>, <code>durer-ty-le-dau.jpg</code>, <code>dau-thieu-nu-1522.jpg</code>) và ba ảnh chụp màn hình hệ thống (<code>he-thong-*.jpg</code>) là loại ảnh bạn đã yêu cầu bỏ khỏi site ngày 06/11; chúng không còn hiện nhưng vẫn tải được qua đường dẫn trực tiếp. Còn lại: <code>luoi-dia-hinh.jpg</code>, <code>bs-khuon-mat.jpg</code>, <code>bs-hoang-duy-thanh.jpg</code> (bản gốc của ảnh webp đang dùng), <code>brand/logo.png</code>, <code>brand/doctor.jpg</code>.</p>
+<div class="rec"><b>Đề xuất:</b> xoá 6 ảnh tư liệu và ảnh chụp màn hình cùng <code>luoi-dia-hinh.jpg</code>; chuyển 4 tệp còn lại (ảnh bác sĩ và logo) sang <code>profile/</code> để giữ bản gốc.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="D5"><div class="meta"><span class="id">D5</span><span class="tag lo">Thấp</span></div>
+<h3>Các điểm thiếu nhất quán nhỏ trong mã</h3>
+<ul>
+<li>Tiền tố mã <code>BG</code> dùng chung cho cả Bàn giao ca và Báo giá, chung một bộ đếm. "BG-0007" có thể là một trong hai.</li>
+<li>Trạng thái tài liệu <code>approved</code> giờ có nghĩa "chờ lập chỉ mục" vì không còn bước duyệt; nhánh xoá bản tài liệu còn nhắc trạng thái <code>rejected</code>, <code>changes_requested</code> không còn phát sinh.</li>
+<li>Danh sách nguồn khách còn giá trị <code>Import</code> dù đã bỏ import.</li>
+<li>Hai migration cùng mang số <code>0012</code>. Đã chạy rồi nên không đổi tên được; chỉ ghi nhận.</li>
+<li>Giờ trống công khai không tính thời gian đệm của dịch vụ khi xét giờ làm, còn bước xác nhận thì có tính. Hiện mọi dịch vụ có đệm bằng 0 nên chưa lộ lỗi.</li>
+<li>Thu ngân ghi thu được số tiền lớn hơn phần còn lại của báo giá mà không có cảnh báo.</li>
+</ul>
+<div class="rec"><b>Đề xuất:</b> đổi tiền tố bàn giao thành <code>BGC</code> cho mã mới, bỏ <code>Import</code>, sửa cách tính giờ trống cho khớp bước xác nhận, thêm hộp xác nhận khi thu vượt báo giá. Việc đổi tên trạng thái <code>approved</code> cần migration nên để sau.</div>
+<div class="choose"></div></div>
+
+<h3 style="margin-top:30px">B4. Vận hành và an toàn dữ liệu</h3>
+
+<div class="item" data-id="O1"><div class="meta"><span class="id">O1</span><span class="tag hi">Ưu tiên cao</span></div>
+<h3>Sao lưu không chạy tự động, bản cuối là ngày 08/11</h3>
+<p>Thư mục <code>.data/backups</code> có 8 bản, bản mới nhất lúc 14:09 ngày 08/11, tức đã 6 ngày. Không có lịch chạy (tài khoản <code>vnpt</code> không được dùng crontab) và tệp <code>.env</code> không có <code>BACKUP_REMOTE</code>, nên mọi bản sao lưu nằm cùng ổ đĩa với dữ liệu gốc. Khoá giải mã <code>.data/backup.key</code> cũng chỉ có trên máy này.</p>
+<div class="rec"><b>Đề xuất:</b> nhờ quản trị máy chủ đặt một systemd timer chạy <code>scripts/backup.sh</code> hằng ngày (hoặc cấp quyền crontab), cấu hình <code>BACKUP_REMOTE</code> sang một máy khác, và cất một bản <code>backup.key</code> cùng <code>CHANNEL_SECRET_KEY</code> ngoài máy. Tôi viết sẵn tệp unit được.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="O2"><div class="meta"><span class="id">O2</span><span class="tag mid">Trung bình</span></div>
+<h3>Dịch vụ không tự chạy lại sau khi máy khởi động lại</h3>
+<p>API, worker, web chạy bằng <code>scripts/run.sh</code> với <code>nohup</code>. Máy reboot thì cả hệ thống dừng cho tới khi có người chạy lại bằng tay. README đã ghi đây là việc cần làm trước khi dùng thật.</p>
+<div class="rec"><b>Đề xuất:</b> bốn systemd user service (DB, API, worker, web) kèm <code>loginctl enable-linger</code>. Cần quyền quản trị cho bước linger.</div>
+<div class="choose"></div></div>
+
+<div class="item" data-id="O3"><div class="meta"><span class="id">O3</span><span class="tag lo">Thấp</span></div>
+<h3>Dọn tệp và tiến trình cũ</h3>
+<ul>
+<li>Tiến trình <code>node login.mjs ngocmai …</code> (PID 427256) do một phiên Claude ngày 08/11 để lại, vẫn đang chạy và giữ một phiên đăng nhập nội bộ. Tôi đã thử dừng nhưng lệnh bị chặn quyền. Bạn chạy: <code>kill 427256</code></li>
+<li><code>.data/seed-credentials.txt</code>: mật khẩu trong tệp đã không còn đúng từ 07/11, chỉ còn gây nhầm.</li>
+<li><code>.impeccable/critique/</code>: một bản chấm điểm trang đặt lịch ngày 06/11, trang đã viết lại sau đó.</li>
+</ul>
+<div class="rec"><b>Đề xuất:</b> dừng tiến trình, xoá hai mục còn lại.</div>
+<div class="choose"></div></div>
+
+<h2>C. Đã kiểm tra, không thấy vấn đề</h2>
+<ul>
+<li>Mọi lời gọi API từ web đều có route tương ứng ở backend, đúng phương thức.</li>
+<li>Bản build đang chạy khớp với mã nguồn tại thời điểm trước khi tôi sửa (không có thay đổi nào bị bỏ quên chưa build).</li>
+<li>Quyền truy cập: mọi route mặc định phải đăng nhập, phiên kiểm tra ở DB, có chống CSRF; cổng khách và liên kết bảo mật không nhận mã khách từ phía trình duyệt.</li>
+<li>Cổng gọi AI: bắt buộc nhà cung cấp không lưu dữ liệu, không tự đổi nhà cung cấp, có trần chi phí tháng, loại câu trả lời bị cắt, che số điện thoại và email trước khi gửi.</li>
+<li>Thu tiền: có khoá chống ghi trùng khi gửi lại; đối soát không sửa giao dịch để khớp số.</li>
+</ul>
+
+<h2>D. Giới hạn của đợt rà soát này</h2>
+<ul>
+<li>Tôi đọc kỹ toàn bộ phần lõi API, các module AI, lịch, CRM, cổng khách, tài chính, worker và nội dung site. Ba tệp <code>admin.ts</code>, <code>clinic.ts</code>, <code>channels.ts</code> và phần lớn các trang nội bộ của web tôi chỉ kiểm tra bằng công cụ (đối chiếu route, tìm mã thừa, type-check, test), chưa đọc từng dòng.</li>
+<li>Chưa chạy bộ kiểm thử giao diện (<code>e2e/flow.mjs</code>, <code>sweep.mjs</code>) vì cần một bản web riêng và dữ liệu seed mới.</li>
+<li>Chưa gọi AI thật lần nào trong đợt này; các nhận xét về token dựa trên đọc mã, con số tiết kiệm là ước lượng.</li>
+<li>Nội dung y khoa trong kho tài liệu và giá model trong <code>CHOT_MODEL_AI.md</code> tôi không đối chiếu được với nguồn gốc.</li>
+</ul>
+
+</div>
+
+<div class="bar">
+  <span id="count">Chưa chọn mục nào</span>
+  <button class="ghost" id="all">Đồng ý tất cả đề xuất</button>
+  <button id="copy">Sao chép quyết định</button>
+</div>
+
+<script>
+const OPTIONS = [['yes', 'Đồng ý theo đề xuất'], ['no', 'Không làm'], ['later', 'Để sau'], ['talk', 'Cần trao đổi thêm']];
+const items = [...document.querySelectorAll('.item')];
+for (const it of items) {
+  const id = it.dataset.id; const box = it.querySelector('.choose');
+  for (const [value, label] of OPTIONS) {
+    const l = document.createElement('label');
+    const r = document.createElement('input'); r.type = 'radio'; r.name = id; r.value = label;
+    l.append(r, document.createTextNode(label)); box.append(l);
+  }
+}
+const picked = () => items.map((it) => [it.dataset.id, it.querySelector('h3').textContent, it.querySelector('input:checked')?.value]).filter((x) => x[2]);
+const refresh = () => { const n = picked().length; document.getElementById('count').textContent = n ? `Đã chọn ${n} / ${items.length} mục` : 'Chưa chọn mục nào'; };
+document.addEventListener('change', refresh);
+document.getElementById('all').onclick = () => { for (const it of items) it.querySelector('input').checked = true; refresh(); };
+document.getElementById('copy').onclick = async () => {
+  const text = 'Quyết định rà soát 14/11/2026:\n' + picked().map(([id, title, v]) => `${id} (${title}): ${v}`).join('\n');
+  try { await navigator.clipboard.writeText(text); } catch { const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
+  document.getElementById('count').textContent = 'Đã sao chép, dán lại vào khung chat';
+};
+</script>
+</body>
+</html>

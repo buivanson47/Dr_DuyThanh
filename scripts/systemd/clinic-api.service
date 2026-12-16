@@ -1,0 +1,14 @@
+[Unit]
+Description=Clinic api
+Requires=clinic-db.service
+After=clinic-db.service
+
+[Service]
+WorkingDirectory=%h/dr_duythanh/apps/api
+Environment=PATH=%h/.local/opt/node/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/.local/opt/node/bin/node --env-file=%h/dr_duythanh/.env dist/main.js
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=clinic.target

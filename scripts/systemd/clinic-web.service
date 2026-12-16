@@ -1,0 +1,14 @@
+[Unit]
+Description=Clinic web (next start, WEB_HOST/WEB_PORT trong .env)
+After=clinic-api.service
+
+[Service]
+WorkingDirectory=%h/dr_duythanh/apps/web
+EnvironmentFile=%h/dr_duythanh/.env
+Environment=PATH=%h/.local/opt/node/bin:/usr/local/bin:/usr/bin:/bin NEXT_TELEMETRY_DISABLED=1
+ExecStart=%h/dr_duythanh/node_modules/.bin/next start -H ${WEB_HOST} -p ${WEB_PORT}
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=clinic.target

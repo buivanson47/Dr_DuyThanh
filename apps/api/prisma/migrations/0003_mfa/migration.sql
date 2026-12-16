@@ -1,0 +1,1 @@
+ALTER TABLE "User" ADD COLUMN "mfaSecret" TEXT, ADD COLUMN "mfaEnabledAt" TIMESTAMP(3), ADD COLUMN "mfaLastStep" BIGINT;

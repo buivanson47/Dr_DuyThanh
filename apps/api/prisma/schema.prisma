@@ -1,0 +1,1320 @@
+// Mô hình dữ liệu lõi — bám mục 1.4, 8 và 11 của TAI_LIEU_NGHIEP_VU_THEO_ROLE.md.
+// Ràng buộc nâng cao (exclusion overlap, chặn sửa audit, full-text) nằm trong SQL migration.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ---------- Identity ----------
+enum Role {
+  CUSTOMER
+  STAFF
+  ADMIN
+}
+
+/// Một cá nhân có thể có nhiều tài khoản; chặn tự duyệt tài chính theo Person (BR-020).
+model Person {
+  id        String   @id @default(uuid())
+  code      String   @unique
+  fullName  String
+  title     String?
+  users     User[]
+  createdAt DateTime @default(now())
+}
+
+model User {
+  id           String       @id @default(uuid())
+  personId     String
+  person       Person       @relation(fields: [personId], references: [id])
+  username     String       @unique
+  passwordHash String
+  role         Role
+  isDoctor     Boolean      @default(false)
+  scopeNote    String?
+  active       Boolean      @default(true)
+  /// Đã xóa khỏi nhân sự: ẩn khỏi danh sách, giữ bản ghi để truy vết.
+  deletedAt    DateTime?
+  mustChangePw Boolean      @default(false)
+  createdAt    DateTime     @default(now())
+  sessions     Session[]
+  tasksOwned   Task[]       @relation("TaskOwner")
+  oppsOwned    Opportunity[] @relation("OppOwner")
+  customer     CustomerAccount?
+}
+
+model Session {
+  id         String    @id @default(uuid())
+  tokenHash  String    @unique
+  userId     String
+  user       User      @relation(fields: [userId], references: [id])
+  userAgent  String?
+  expiresAt  DateTime
+  revokedAt  DateTime?
+  createdAt  DateTime  @default(now())
+
+  @@index([userId])
+}
+
+/// Append-only: trigger trong migration chặn UPDATE/DELETE (BR-035).
+model AuditLog {
+  id         BigInt   @id @default(autoincrement())
+  at         DateTime @default(now())
+  actorUser  String?
+  actorPerson String?
+  actorName  String?
+  role       String?
+  action     String
+  entity     String?
+  entityId   String?
+  reference  String?
+  version    Int?
+  reason     String?
+  meta       Json?
+
+  @@index([entity, entityId])
+  @@index([at])
+}
+
+// ---------- CRM ----------
+enum VerificationState {
+  unverified
+  pending
+  verified
+}
+
+model Contact {
+  id            String            @id @default(uuid())
+  code          String            @unique
+  displayName   String
+  phone         String?
+  phoneNorm     String?
+  email         String?
+  verification  VerificationState @default(unverified)
+  firstSource   String
+  lastSource    String
+  note          String?
+  mergedIntoId  String?
+  hiddenAt      DateTime?
+  hiddenReason  String?
+  version       Int               @default(1)
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+  identities    ChannelIdentity[]
+  opportunities Opportunity[]
+  activities    Activity[]
+  consents      Consent[]
+  appointments  Appointment[]
+  tasks         Task[]
+  payments      Payment[]
+  quotes        Quote[]
+  encounters    Encounter[]
+  episodes      ServiceEpisode[]
+  tickets       Ticket[]
+  recalls       Recall[]
+  cases         ClinicalCase[]
+  customerLinks CustomerLink[]
+
+  @@index([phoneNorm])
+  @@index([displayName])
+}
+
+/// ID nền tảng chỉ có nghĩa trong phạm vi page; không gộp giữa các page (BR-005).
+model ChannelIdentity {
+  id         String   @id @default(uuid())
+  contactId  String
+  contact    Contact  @relation(fields: [contactId], references: [id])
+  platform   String
+  pageId     String
+  externalId String
+  /// Hồ sơ phía nền tảng (Facebook: tên, ảnh đại diện, hội thoại). Ảnh là URL tạm của Facebook, hết hạn sau ít ngày.
+  displayName   String?
+  avatarUrl     String?
+  threadId      String?
+  threadUrl     String?
+  lastMessageAt DateTime?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @default(now()) @updatedAt
+
+  @@unique([platform, pageId, externalId])
+}
+
+enum ConsentPurpose {
+  data_processing
+  transactional_notice
+  marketing
+  media_use
+  treatment
+}
+
+enum ConsentStatus {
+  pending
+  granted
+  declined
+  withdrawn
+  expired
+}
+
+model Consent {
+  id          String         @id @default(uuid())
+  contactId   String
+  contact     Contact        @relation(fields: [contactId], references: [id])
+  purpose     ConsentPurpose
+  status      ConsentStatus
+  textVersion String
+  scope       String?
+  collectedBy String?
+  evidence    String?
+  at          DateTime       @default(now())
+
+  @@index([contactId, purpose, at])
+}
+
+enum OppStatus {
+  new
+  contacting
+  consulting
+  appointment_scheduled
+  attended
+  won
+  lost
+  on_hold
+}
+
+model Opportunity {
+  id           String    @id @default(uuid())
+  code         String    @unique
+  contactId    String
+  contact      Contact   @relation(fields: [contactId], references: [id])
+  serviceId    String?
+  service      Service?  @relation(fields: [serviceId], references: [id])
+  need         String
+  source       String
+  campaign     String?
+  ownerId      String?
+  owner        User?     @relation("OppOwner", fields: [ownerId], references: [id])
+  status       OppStatus @default(new)
+  nextAction   String?
+  nextActionAt DateTime?
+  lostReason   String?
+  version      Int       @default(1)
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  events       OpportunityEvent[]
+  appointments Appointment[]
+  tasks        Task[]
+  activities   Activity[]
+
+  @@index([status])
+  @@index([ownerId])
+}
+
+/// Lịch sử chuyển bước: nguồn tính phễu cohort, không dựa status hiện tại.
+model OpportunityEvent {
+  id            String      @id @default(uuid())
+  opportunityId String
+  opportunity   Opportunity @relation(fields: [opportunityId], references: [id])
+  fromStatus    OppStatus?
+  toStatus      OppStatus?
+  fromOwnerId   String?
+  toOwnerId     String?
+  actorId       String?
+  reason        String?
+  at            DateTime    @default(now())
+
+  @@index([opportunityId, at])
+  @@index([toStatus, at])
+}
+
+model Activity {
+  id            String       @id @default(uuid())
+  contactId     String
+  contact       Contact      @relation(fields: [contactId], references: [id])
+  opportunityId String?
+  opportunity   Opportunity? @relation(fields: [opportunityId], references: [id])
+  kind          String
+  channel       String?
+  summary       String
+  outcome       String?
+  actorId       String?
+  actorName     String?
+  isHuman       Boolean      @default(true)
+  at            DateTime     @default(now())
+  /// ID tin nhắn ở nền tảng (vd. fb:m_...): đồng bộ lại không ghi trùng.
+  externalId    String?      @unique
+
+  @@index([contactId, at])
+}
+
+// ---------- Danh mục, nguồn lực ----------
+model Service {
+  id            String        @id @default(uuid())
+  code          String        @unique
+  name          String
+  category      String
+  apptType      AppointmentType @default(CONSULT)
+  durationMin   Int           @default(30)
+  bufferMin     Int           @default(0)
+  publicBooking Boolean       @default(false)
+  active        Boolean       @default(true)
+  prices        PriceItem[]
+  opportunities Opportunity[]
+  appointments  Appointment[]
+  episodes      ServiceEpisode[]
+}
+
+/// Bảng giá có version/ngày hiệu lực; báo giá chốt snapshot giá (BR-018).
+model PriceItem {
+  id            String    @id @default(uuid())
+  serviceId     String
+  service       Service   @relation(fields: [serviceId], references: [id])
+  version       Int
+  amount        BigInt
+  effectiveFrom DateTime
+  effectiveTo   DateTime?
+
+  @@unique([serviceId, version])
+}
+
+enum ResourceKind {
+  DOCTOR
+  ROOM
+}
+
+model Resource {
+  id           String         @id @default(uuid())
+  kind         ResourceKind
+  name         String
+  userId       String?        @unique
+  active       Boolean        @default(true)
+  availability Availability[]
+  timeOff      TimeOff[]
+  bookings     ResourceBooking[]
+}
+
+model Availability {
+  id         String   @id @default(uuid())
+  resourceId String
+  resource   Resource @relation(fields: [resourceId], references: [id])
+  weekday    Int
+  startMin   Int
+  endMin     Int
+}
+
+model TimeOff {
+  id         String   @id @default(uuid())
+  resourceId String
+  resource   Resource @relation(fields: [resourceId], references: [id])
+  startsAt   DateTime
+  endsAt     DateTime
+  reason     String?
+}
+
+// ---------- Lịch ----------
+enum AppointmentType {
+  CONSULT
+  FOLLOWUP
+  SERVICE
+}
+
+enum AppointmentStatus {
+  requested
+  confirmed
+  checked_in
+  in_progress
+  completed
+  cancelled
+  no_show
+  declined
+  expired
+}
+
+model Appointment {
+  id            String            @id @default(uuid())
+  code          String            @unique
+  contactId     String
+  contact       Contact           @relation(fields: [contactId], references: [id])
+  opportunityId String?
+  opportunity   Opportunity?      @relation(fields: [opportunityId], references: [id])
+  serviceId     String?
+  service       Service?          @relation(fields: [serviceId], references: [id])
+  type          AppointmentType   @default(CONSULT)
+  status        AppointmentStatus @default(requested)
+  startsAt      DateTime
+  endsAt        DateTime
+  doctorId      String?
+  roomId        String?
+  site          String?
+  source        String
+  note          String?
+  cancelReason  String?
+  rebookedFrom  String?
+  createdByUserId String?
+  version       Int               @default(1)
+  customerConfirmedAt DateTime?
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+  events        AppointmentEvent[]
+  bookings      ResourceBooking[]
+  changes       ChangeRequest[]
+  checklist     ChecklistItem[]
+  submissions   FormSubmission[]
+  notifications NotificationJob[]
+  encounter     Encounter?
+  tasks         Task[]
+  linkTokens    LinkToken[]
+
+  @@index([startsAt])
+  @@index([status])
+  @@index([contactId])
+
+  @@index([createdByUserId])
+}
+
+/// Exclusion constraint trong migration: cùng resource không được chồng interval khi active.
+model ResourceBooking {
+  id            String      @id @default(uuid())
+  appointmentId String
+  appointment   Appointment @relation(fields: [appointmentId], references: [id])
+  resourceId    String
+  resource      Resource    @relation(fields: [resourceId], references: [id])
+  startsAt      DateTime
+  endsAt        DateTime
+  active        Boolean     @default(true)
+}
+
+model AppointmentEvent {
+  id            String             @id @default(uuid())
+  appointmentId String
+  appointment   Appointment        @relation(fields: [appointmentId], references: [id])
+  fromStatus    AppointmentStatus?
+  toStatus      AppointmentStatus?
+  version       Int
+  actorId       String?
+  actorLabel    String?
+  reason        String?
+  at            DateTime           @default(now())
+
+  @@index([appointmentId, at])
+}
+
+enum ChangeStatus {
+  pending
+  accepted
+  rejected
+  withdrawn
+}
+
+model ChangeRequest {
+  id            String       @id @default(uuid())
+  code          String       @unique
+  appointmentId String
+  appointment   Appointment  @relation(fields: [appointmentId], references: [id])
+  proposedStart DateTime?
+  note          String?
+  status        ChangeStatus @default(pending)
+  requestedBy   String
+  decidedBy     String?
+  decidedAt     DateTime?
+  reason        String?
+  createdAt     DateTime     @default(now())
+}
+
+/// Token ngẫu nhiên có hạn, có thể thu hồi — chỉ lưu hash.
+model LinkToken {
+  id            String       @id @default(uuid())
+  tokenHash     String       @unique
+  contactId     String
+  appointmentId String?
+  appointment   Appointment? @relation(fields: [appointmentId], references: [id])
+  limited       Boolean      @default(false)
+  expiresAt     DateTime
+  revokedAt     DateTime?
+  createdAt     DateTime     @default(now())
+}
+
+// ---------- Chuẩn bị trước khám ----------
+enum TemplateStatus {
+  draft
+  pending_review
+  effective
+  superseded
+  withdrawn
+}
+
+model FormTemplate {
+  id            String          @id @default(uuid())
+  code          String
+  version       Int
+  name          String
+  status        TemplateStatus  @default(draft)
+  fields        Json
+  checklist     Json
+  effectiveFrom DateTime?
+  createdAt     DateTime        @default(now())
+  submissions   FormSubmission[]
+
+  @@unique([code, version])
+}
+
+enum SubmissionStatus {
+  draft
+  submitted
+  needs_information
+  reviewed
+}
+
+model FormSubmission {
+  id            String           @id @default(uuid())
+  templateId    String
+  template      FormTemplate     @relation(fields: [templateId], references: [id])
+  appointmentId String
+  appointment   Appointment      @relation(fields: [appointmentId], references: [id])
+  contactId     String
+  revision      Int              @default(1)
+  answers       Json
+  submittedVia  String
+  status        SubmissionStatus @default(submitted)
+  reviewedBy    String?
+  reviewedAt    DateTime?
+  createdAt     DateTime         @default(now())
+
+  @@unique([appointmentId, revision])
+}
+
+enum ChecklistScope {
+  ADMINISTRATIVE
+  CLINICAL
+}
+
+enum ChecklistStatus {
+  pending
+  verified
+  needs_information
+  not_applicable
+}
+
+model ChecklistItem {
+  id            String          @id @default(uuid())
+  appointmentId String
+  appointment   Appointment     @relation(fields: [appointmentId], references: [id])
+  key           String
+  label         String
+  hint          String?
+  scope         ChecklistScope
+  status        ChecklistStatus @default(pending)
+  ownerId       String?
+  actorId       String?
+  actorName     String?
+  actedAt       DateTime?
+  evidence      String?
+  templateVer   Int?
+
+  @@unique([appointmentId, key])
+}
+
+// ---------- Chuyên môn (P0: reference, không chứa bệnh án) ----------
+enum EncounterStatus {
+  waiting
+  in_progress
+  completed
+}
+
+enum HandoffStatus {
+  missing
+  reference_added
+  verified
+}
+
+model Encounter {
+  id            String          @id @default(uuid())
+  code          String          @unique
+  appointmentId String          @unique
+  appointment   Appointment     @relation(fields: [appointmentId], references: [id])
+  contactId     String
+  contact       Contact         @relation(fields: [contactId], references: [id])
+  doctorId      String?
+  status        EncounterStatus @default(waiting)
+  checkedInAt   DateTime        @default(now())
+  checkedInBy   String?
+  startedAt     DateTime?
+  completedAt   DateTime?
+  sourceSystem  String?
+  recordRef     String?
+  recordVersion String?
+  handoff       HandoffStatus   @default(missing)
+}
+
+enum ClinicalPlanStatus {
+  draft
+  pending_clinical_review
+  approved
+  needs_information
+  not_approved
+}
+
+enum EpisodeStatus {
+  proposed
+  awaiting_requirements
+  ready_for_scheduling
+  scheduled
+  in_progress
+  completed
+  postponed
+  cancelled
+}
+
+model ServiceEpisode {
+  id             String             @id @default(uuid())
+  code           String             @unique
+  contactId      String
+  contact        Contact            @relation(fields: [contactId], references: [id])
+  serviceId      String?
+  service        Service?           @relation(fields: [serviceId], references: [id])
+  doctorId       String?
+  site           String?
+  planRef        String?
+  planVersion    Int                @default(1)
+  clinicalStatus ClinicalPlanStatus @default(draft)
+  approvedVersion Int?
+  approvedBy     String?
+  approvedAt     DateTime?
+  approvedAsBackup Boolean          @default(false)
+  decisionNote   String?
+  status         EpisodeStatus      @default(proposed)
+  requirements   Json
+  completedAt    DateTime?
+  completedBy    String?
+  createdAt      DateTime           @default(now())
+  completions    ServiceCompletion[]
+  carePlans      CarePlan[]
+  quotes         Quote[]
+  recalls        Recall[]
+  cases          ClinicalCase[]
+}
+
+/// Unique (episode, planVersion): event lặp không sinh task trùng (BR-014, UAT-BS-05).
+model ServiceCompletion {
+  id          String         @id @default(uuid())
+  episodeId   String
+  episode     ServiceEpisode @relation(fields: [episodeId], references: [id])
+  planVersion Int
+  actorId     String
+  performedAt DateTime
+  note        String?
+  at          DateTime       @default(now())
+
+  @@unique([episodeId, planVersion])
+}
+
+model CarePlan {
+  id         String         @id @default(uuid())
+  episodeId  String
+  episode    ServiceEpisode @relation(fields: [episodeId], references: [id])
+  version    Int
+  steps      Json
+  instruction String?
+  released   Boolean        @default(false)
+  active     Boolean        @default(true)
+  approvedBy String
+  approvedAt DateTime       @default(now())
+  followerId String?
+
+  @@unique([episodeId, version])
+}
+
+enum RecallStatus {
+  open
+  booked
+  closed
+}
+
+model Recall {
+  id           String          @id @default(uuid())
+  code         String          @unique
+  contactId    String
+  contact      Contact         @relation(fields: [contactId], references: [id])
+  episodeId    String?
+  episode      ServiceEpisode? @relation(fields: [episodeId], references: [id])
+  doctorId     String?
+  ownerId      String?
+  dueAt        DateTime
+  status       RecallStatus    @default(open)
+  lastOutcome  String?
+  nextAction   String?
+  nextActionAt DateTime?
+  planRef      String?
+  closedBy     String?
+  closedReason String?
+  appointmentId String?
+  version      Int             @default(1)
+  createdAt    DateTime        @default(now())
+}
+
+enum CaseStatus {
+  new
+  awaiting_ack
+  acknowledged
+  under_review
+  waiting_customer
+  resolved
+}
+
+model ClinicalCase {
+  id          String          @id @default(uuid())
+  code        String          @unique
+  contactId   String
+  contact     Contact         @relation(fields: [contactId], references: [id])
+  episodeId   String?
+  episode     ServiceEpisode? @relation(fields: [episodeId], references: [id])
+  summary     String
+  sourceRef   String?
+  createdBy   String?
+  assigneeId  String?
+  status      CaseStatus      @default(awaiting_ack)
+  ackAt       DateTime?
+  ackBy       String?
+  resolution  String?
+  resolvedBy  String?
+  resolvedAt  DateTime?
+  version     Int             @default(1)
+  createdAt   DateTime        @default(now())
+}
+
+// ---------- Task & bàn giao ----------
+enum TaskStatus {
+  open
+  assigned
+  in_progress
+  waiting
+  completed
+  cancelled
+}
+
+model Task {
+  id            String       @id @default(uuid())
+  code          String       @unique
+  kind          String
+  title         String
+  contactId     String?
+  contact       Contact?     @relation(fields: [contactId], references: [id])
+  opportunityId String?
+  opportunity   Opportunity? @relation(fields: [opportunityId], references: [id])
+  appointmentId String?
+  appointment   Appointment? @relation(fields: [appointmentId], references: [id])
+  refType       String?
+  refId         String?
+  ownerId       String?
+  owner         User?        @relation("TaskOwner", fields: [ownerId], references: [id])
+  status        TaskStatus   @default(open)
+  dueAt         DateTime?
+  originAt      DateTime     @default(now())
+  outcome       String?
+  outcomeNote   String?
+  nextAction    String?
+  nextActionAt  DateTime?
+  doneBy        String?
+  doneAt        DateTime?
+  dedupKey      String?      @unique
+  version       Int          @default(1)
+  createdAt     DateTime     @default(now())
+
+  @@index([ownerId, status])
+  @@index([dueAt])
+}
+
+enum HandoverStatus {
+  sent
+  acknowledged
+  rejected
+}
+
+model Handover {
+  id        String         @id @default(uuid())
+  code      String         @unique
+  fromId    String
+  toId      String
+  note      String?
+  taskIds   String[]
+  status    HandoverStatus @default(sent)
+  ackAt     DateTime?
+  createdAt DateTime       @default(now())
+}
+
+// ---------- Thông báo & outbox ----------
+enum NotificationStatus {
+  scheduled
+  queued
+  provider_accepted
+  delivered
+  failed
+  unknown
+  cancelled
+}
+
+model NotificationJob {
+  id             String             @id @default(uuid())
+  dedupKey       String             @unique
+  appointmentId  String?
+  appointment    Appointment?       @relation(fields: [appointmentId], references: [id])
+  apptVersion    Int?
+  contactId      String
+  kind           String
+  channel        String
+  templateVersion String
+  status         NotificationStatus @default(scheduled)
+  scheduledFor   DateTime
+  attempts       Int                @default(0)
+  providerId     String?
+  lastError      String?
+  sentAt         DateTime?
+  createdAt      DateTime           @default(now())
+
+  @@index([status, scheduledFor])
+}
+
+// ---------- Tài chính ----------
+enum QuoteStatus {
+  draft
+  pending_approval
+  issued
+  accepted
+  expired
+  withdrawn
+}
+
+model Quote {
+  id          String          @id @default(uuid())
+  code        String          @unique
+  contactId   String
+  contact     Contact         @relation(fields: [contactId], references: [id])
+  episodeId   String?
+  episode     ServiceEpisode? @relation(fields: [episodeId], references: [id])
+  status      QuoteStatus     @default(draft)
+  version     Int             @default(1)
+  subtotal    BigInt
+  discount    BigInt          @default(0)
+  discountReason String?
+  total       BigInt
+  validUntil  DateTime?
+  createdBy   String
+  createdByPerson String
+  approvedBy  String?
+  approvedAt  DateTime?
+  createdAt   DateTime        @default(now())
+  items       QuoteItem[]
+  payments    Payment[]
+}
+
+model QuoteItem {
+  id           String @id @default(uuid())
+  quoteId      String
+  quote        Quote  @relation(fields: [quoteId], references: [id])
+  description  String
+  priceItemId  String?
+  priceVersion Int?
+  qty          Int    @default(1)
+  unitAmount   BigInt
+}
+
+enum PaymentKind {
+  deposit
+  payment
+}
+
+enum PaymentStatus {
+  pending
+  received
+  failed
+  unknown
+}
+
+model Payment {
+  id          String        @id @default(uuid())
+  code        String        @unique
+  idemKey     String        @unique
+  contactId   String
+  contact     Contact       @relation(fields: [contactId], references: [id])
+  quoteId     String?
+  quote       Quote?        @relation(fields: [quoteId], references: [id])
+  kind        PaymentKind
+  amount      BigInt
+  method      String
+  reference   String?
+  status      PaymentStatus @default(received)
+  receivedBy  String
+  receivedAt  DateTime      @default(now())
+  reconciliationId String?
+  note        String?
+  refunds     RefundRequest[]
+
+  @@index([receivedAt])
+}
+
+enum RefundStatus {
+  requested
+  reviewing
+  approved
+  rejected
+  processing
+  refunded
+  failed
+  unknown
+}
+
+model RefundRequest {
+  id              String       @id @default(uuid())
+  code            String       @unique
+  paymentId       String
+  payment         Payment      @relation(fields: [paymentId], references: [id])
+  amount          BigInt
+  reason          String
+  status          RefundStatus @default(requested)
+  version         Int          @default(1)
+  requestedBy     String
+  requestedByPerson String
+  reviewedBy      String?
+  reviewedByPerson String?
+  reviewedAt      DateTime?
+  decisionNote    String?
+  processedBy     String?
+  processedAt     DateTime?
+  providerRef     String?
+  createdAt       DateTime     @default(now())
+}
+
+enum ReconciliationStatus {
+  open
+  submitted
+  matched
+  discrepancy
+  closed
+}
+
+model Reconciliation {
+  id         String               @id @default(uuid())
+  code       String               @unique
+  businessDay String
+  cashierId  String
+  status     ReconciliationStatus @default(submitted)
+  expected   Json
+  counted    Json
+  difference BigInt
+  note       String?
+  decidedBy  String?
+  decidedAt  DateTime?
+  decisionNote String?
+  createdAt  DateTime             @default(now())
+
+  @@index([businessDay, cashierId])
+}
+
+// ---------- Tri thức & AI ----------
+enum KnowledgeStatus {
+  draft
+  pending_review
+  changes_requested
+  rejected
+  approved
+  index_failed
+  effective
+  superseded
+  withdrawn
+}
+
+model KnowledgeDoc {
+  id        String   @id @default(uuid())
+  code      String   @unique
+  title     String
+  topic     String
+  audience  Role[]
+  ownerId   String?
+  createdAt DateTime @default(now())
+  versions  KnowledgeVersion[]
+}
+
+model KnowledgeVersion {
+  id           String          @id @default(uuid())
+  docId        String
+  doc          KnowledgeDoc    @relation(fields: [docId], references: [id])
+  version      String
+  status       KnowledgeStatus @default(draft)
+  sourceNote   String
+  rightsNote   String
+  changeNote   String?
+  fileName     String?
+  filePath     String?
+  fileSha256   String?
+  pageCount    Int?
+  extractedText String?
+  extractWarning String?
+  containsPiiFlag Boolean      @default(false)
+  ocrState     String?         // processing -> done (tự động, không cần đối chiếu)
+  indexAttempts Int            @default(0)
+  indexError   String?
+  reviewDueAt  DateTime?
+  uploadedBy   String
+  reviewedBy   String?
+  reviewedAt   DateTime?
+  reviewNote   String?
+  createdAt    DateTime        @default(now())
+  chunks       KnowledgeChunk[]
+  ocrPages     KnowledgeOcrPage[]
+
+  @@unique([docId, version])
+}
+
+/** Kết quả OCR từng trang: lỗi trang nào chạy lại trang đó; chạy xong tự gộp vào extractedText rồi lập chỉ mục. */
+model KnowledgeOcrPage {
+  id         String           @id @default(uuid())
+  versionId  String
+  version    KnowledgeVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
+  page       Int
+  status     String           @default("pending") // pending | done | failed
+  text       String?
+  attention  Boolean          @default(false)
+  attempts   Int              @default(0)
+  error      String?
+  verifiedBy String?
+  verifiedAt DateTime?
+
+  @@unique([versionId, page])
+  @@index([status])
+}
+
+/// Cột tsvector + GIN index được thêm trong SQL migration.
+model KnowledgeChunk {
+  id        String           @id @default(uuid())
+  versionId String
+  version   KnowledgeVersion @relation(fields: [versionId], references: [id])
+  ordinal   Int
+  section   String?
+  page      Int?
+  text      String
+  embedding Unsupported("vector(1024)")?
+  embeddingModel String?
+
+  @@index([versionId])
+}
+
+/** Cấu hình từng tính năng AI, xem CHOT_MODEL_AI.md. */
+model AiFeature {
+  useCase     String   @id
+  enabled     Boolean  @default(false)
+  model       String
+  providers   String[]
+  temperature Float?
+  maxTokens   Int?
+  dimensions  Int?
+  updatedBy   String?
+  updatedAt   DateTime @default(now()) @updatedAt
+}
+model AiPolicy {
+  id            Int      @id @default(1)
+  enabled       Boolean  @default(false)
+  monthlyCapUsd Decimal  @default(40) @db.Decimal(10, 2)
+  updatedBy     String?
+  updatedAt     DateTime @updatedAt
+}
+
+model AiRun {
+  id          String   @id @default(uuid())
+  useCase     String
+  userId      String?
+  status      String
+  model       String?
+  provider    String?
+  promptVersion String
+  inputTokens Int?
+  outputTokens Int?
+  costUsd     Decimal? @db.Decimal(12, 6)
+  latencyMs   Int?
+  error       String?
+  sourceVersions String[]
+  createdAt   DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model AiConversation {
+  id        String   @id @default(uuid())
+  userId    String
+  title     String
+  kind      String   @default("kb") // kb | script
+  brief     Json?    // Kịch bản: thông tin đầu vào nhập trước khi chat
+  createdAt DateTime @default(now())
+  messages  AiMessage[]
+  content   ContentItem?
+
+  @@index([userId, kind, createdAt])
+}
+
+model AiMessage {
+  id             String         @id @default(uuid())
+  conversationId String
+  conversation   AiConversation @relation(fields: [conversationId], references: [id])
+  role           String
+  content        String
+  state          String?
+  citations      Json?
+  attachments    Json           @default("[]") // Ảnh gửi kèm: [{ id, name }], tệp ở thư mục riêng tư.
+  feedback       String?
+  createdAt      DateTime       @default(now())
+}
+
+enum ContentStatus {
+  draft
+  pending_review
+  changes_requested
+  approved
+  published
+  withdrawn
+}
+
+model ContentItem {
+  id          String        @id @default(uuid())
+  code        String        @unique
+  title       String
+  channel     String
+  goal        String?
+  brief       String?
+  body        String
+  sourceRefs  String[]
+  version     Int           @default(1)
+  status      ContentStatus @default(draft)
+  hasMedicalClaim Boolean   @default(true)
+  aiGenerated Boolean       @default(false)
+  clinicalApprovedVersion Int?
+  clinicalBy  String?
+  opsApprovedVersion Int?
+  opsBy       String?
+  reviewNote  String?
+  publishedUrl String?
+  createdBy   String
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+  conversationId String?    @unique // Kịch bản từ chat: mỗi hội thoại chỉ có một bản lưu
+  conversation AiConversation? @relation(fields: [conversationId], references: [id], onDelete: SetNull)
+  versions    ContentVersion[]
+}
+
+model ContentVersion {
+  id        String      @id @default(uuid())
+  contentId String
+  content   ContentItem @relation(fields: [contentId], references: [id], onDelete: Cascade)
+  version   Int
+  body      String
+  source    String      // ai | edit
+  createdBy String
+  createdAt DateTime    @default(now())
+
+  @@unique([contentId, version])
+}
+
+// ---------- Ticket, kênh, vận hành ----------
+enum TicketStatus {
+  received
+  verifying
+  assigned
+  processing
+  resolved
+  rejected
+  closed
+}
+
+model Ticket {
+  id         String       @id @default(uuid())
+  code       String       @unique
+  contactId  String
+  contact    Contact      @relation(fields: [contactId], references: [id])
+  kind       String
+  description String
+  reference  String?
+  status     TicketStatus @default(received)
+  ownerId    String?
+  decision   String?
+  dueAt      DateTime?
+  createdAt  DateTime     @default(now())
+  updatedAt  DateTime     @updatedAt
+}
+
+model Channel {
+  id          String   @id @default(uuid())
+  platform    String
+  name        String
+  url         String?
+  pageId      String?
+  /// Khoá API đã mã hoá (AES-256-GCM, CHANNEL_SECRET_KEY). Không bao giờ trả ra API.
+  secret      String?
+  /// not_connected | connected | sync_error
+  status      String   @default("not_connected")
+  note        String?
+  accountName String?
+  followers   Int?
+  posts       Int?
+  likes       Int?
+  lastSyncAt     DateTime?
+  lastAttemptAt  DateTime?
+  lastError      String?
+  /// Đồng bộ hộp thư Messenger: con trỏ updated_time hội thoại đã xử lý.
+  inboxCursor    DateTime?
+  inboxAttemptAt DateTime?
+  inboxSyncAt    DateTime?
+  inboxError     String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([platform, pageId])
+}
+
+model ModuleFlag {
+  key       String   @id
+  enabled   Boolean  @default(false)
+  gateNote  String
+  updatedBy String?
+  updatedAt DateTime @updatedAt
+}
+
+model BackupRun {
+  id       String   @id @default(uuid())
+  kind     String
+  status   String
+  location String?
+  sizeBytes BigInt?
+  note     String?
+  at       DateTime @default(now())
+}
+
+model Sequence {
+  name  String @id
+  value Int    @default(0)
+}
+
+// ---------- Cổng khách (UC-KH-01, UC-KH-11, UC-KH-12) ----------
+model CustomerAccount {
+  id             String   @id @default(uuid())
+  userId         String   @unique
+  user           User     @relation(fields: [userId], references: [id])
+  phone          String   @unique
+  privacyVersion String
+  marketingOptIn Boolean  @default(false)
+  createdAt      DateTime @default(now())
+  links          CustomerLink[]
+  notifications  CustomerNotification[]
+  promotions     PromoRecipient[]
+}
+
+enum CustomerLinkStatus {
+  pending
+  verified
+  rejected
+  revoked
+}
+
+/// Không có bản ghi nghĩa là tài khoản ở trạng thái chưa liên kết.
+model CustomerLink {
+  id         String             @id @default(uuid())
+  code       String             @unique
+  accountId  String
+  account    CustomerAccount    @relation(fields: [accountId], references: [id])
+  contactId  String?
+  contact    Contact?           @relation(fields: [contactId], references: [id])
+  status     CustomerLinkStatus @default(pending)
+  method     String
+  evidence   String?
+  note       String?
+  decidedBy  String?
+  decidedAt  DateTime?
+  createdAt  DateTime           @default(now())
+
+  @@index([accountId, status])
+  @@index([contactId, status])
+}
+
+enum InboxStatus {
+  unread
+  read
+  archived
+}
+
+/// Hộp thông báo trong web. Trạng thái đọc tách khỏi trạng thái gửi (NotificationJob).
+model CustomerNotification {
+  id            String          @id @default(uuid())
+  dedupKey      String          @unique
+  accountId     String
+  account       CustomerAccount @relation(fields: [accountId], references: [id])
+  contactId     String
+  appointmentId String?
+  apptVersion   Int?
+  kind          String
+  title         String
+  body          String
+  status        InboxStatus     @default(unread)
+  readAt        DateTime?
+  createdAt     DateTime        @default(now())
+
+  @@index([accountId, status, createdAt])
+  @@index([appointmentId, status])
+}
+
+model PasswordResetToken {
+  id        String    @id @default(uuid())
+  tokenHash String    @unique
+  userId    String
+  issuedBy  String
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+}
+
+enum CampaignStatus {
+  draft
+  pending_review
+  approved
+  scheduled
+  sent
+  cancelled
+  expired
+}
+
+model PromoCampaign {
+  id                      String         @id @default(uuid())
+  code                    String         @unique
+  title                   String
+  body                    String
+  terms                   String?
+  expiresAt               DateTime
+  version                 Int            @default(1)
+  status                  CampaignStatus @default(draft)
+  hasMedicalClaim         Boolean        @default(true)
+  clinicalApprovedVersion Int?
+  clinicalBy              String?
+  opsApprovedVersion      Int?
+  opsBy                   String?
+  reviewNote              String?
+  scheduledFor            DateTime?
+  sentAt                  DateTime?
+  createdBy               String
+  createdAt               DateTime       @default(now())
+  updatedAt               DateTime       @updatedAt
+  recipients              PromoRecipient[]
+}
+
+model PromoRecipient {
+  id         String          @id @default(uuid())
+  campaignId String
+  campaign   PromoCampaign   @relation(fields: [campaignId], references: [id])
+  accountId  String
+  account    CustomerAccount @relation(fields: [accountId], references: [id])
+  status     String          @default("pending")
+  skipReason String?
+  sentAt     DateTime?
+  readAt     DateTime?
+  createdAt  DateTime        @default(now())
+
+  @@unique([campaignId, accountId])
+  @@index([accountId, status])
+}

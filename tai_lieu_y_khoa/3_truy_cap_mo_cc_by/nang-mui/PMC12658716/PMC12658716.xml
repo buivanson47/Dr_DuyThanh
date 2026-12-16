@@ -1,0 +1,651 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="jocd70575" xml:lang="en" article-type="review-article" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Cosmet Dermatol</journal-id><journal-id journal-id-type="iso-abbrev">J Cosmet Dermatol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101130964</journal-id><journal-id journal-id-type="publisher-id">JOCD</journal-id><journal-title-group><journal-title>Journal of Cosmetic Dermatology</journal-title></journal-title-group><issn pub-type="ppub">1473-2130</issn><issn pub-type="epub">1473-2165</issn><?publisher_abbrev blackwell?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12658716</article-id><article-id pub-id-type="pmcid-ver">PMC12658716.1</article-id><article-id pub-id-type="pmcaid">12658716</article-id><article-id pub-id-type="pmcaiid">12658716</article-id><article-id pub-id-type="pmid">41307186</article-id><article-id pub-id-type="doi">10.1111/jocd.70575</article-id><article-id pub-id-type="publisher-id">JOCD70575</article-id><article-id pub-id-type="other">JCD-05-2025-693</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Review Article</subject></subj-group></article-categories><title-group><article-title>Optimizing Rhinoplasty Outcomes: The Role of Isotretinoin and Patient Management Strategies: Systematic Review</article-title></title-group><contrib-group><contrib id="jocd70575-cr-0001" contrib-type="author"><name name-style="western"><surname>Ghazizadeh</surname><given-names initials="M">Matin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3755-3499</contrib-id><xref rid="jocd70575-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jocd70575-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Barati</surname><given-names initials="B">Behrouz</given-names></name><xref rid="jocd70575-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>b_barati@sbmu.ac.ir</email></address></contrib><contrib id="jocd70575-cr-0003" contrib-type="author"><name name-style="western"><surname>Tabrizi</surname><given-names initials="AG">Ali Goljanian</given-names></name><xref rid="jocd70575-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jocd70575-cr-0004" contrib-type="author"><name name-style="western"><surname>Joushin</surname><given-names initials="MJ">Mohsen Jabbari</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0008-1827-9376</contrib-id><xref rid="jocd70575-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jocd70575-cr-0005" contrib-type="author"><name name-style="western"><surname>Hooshmandinia</surname><given-names initials="S">Sina</given-names></name><xref rid="jocd70575-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="jocd70575-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Associate Professor of Otorhinolaryngology, Department of Otorhinolaryngology</named-content>
+<institution>Shahid Beheshti University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="jocd70575-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">School of Medicine</named-content>
+<institution>Shahid Beheshti University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Behrouz Barati (<email>b_barati@sbmu.ac.ir</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>27</day><month>11</month><year>2025</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2025</year></pub-date><volume>24</volume><issue seq="190">12</issue><issue-id pub-id-type="pmc-issue-id">501355</issue-id><issue-id pub-id-type="doi">10.1111/jocd.v24.12</issue-id><elocation-id>e70575</elocation-id><history>
+<date date-type="rev-recd"><day>04</day><month>11</month><year>2025</year></date>
+<date date-type="received"><day>18</day><month>5</month><year>2025</year></date>
+<date date-type="accepted"><day>13</day><month>11</month><year>2025</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>27</day><month>11</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>28</day><month>11</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-11-28 17:25:12.610"><day>28</day><month>11</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Journal of Cosmetic Dermatology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JOCD-24-e70575.pdf"><?pdf-name JOCD-24-e70575.pdf?><?pdf-size 541504?><?pdf-md5 2f21a32d2de1152d18b5257fba5e2e73?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:6c36/12658716/2f21a32d2de1/JOCD-24-e70575.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JOCD-24-e70575.pdf"/><abstract><title>ABSTRACT</title><sec id="jocd70575-sec-0001"><title>Background</title><p>Rhinoplasty outcomes in patients with thick nasal skin may be challenging due to the sebaceous nature of the skin, which can compromise tip definition and delay resolution of postoperative edema. Perioperative adjunct using isotretinoin is suggested as a well‐established treatment for acne and sebaceous hyperactivity.</p></sec><sec id="jocd70575-sec-0002"><title>Methods</title><p>We conducted this systematic review in accordance with PRISMA guidelines. Literature searches were performed in PubMed, Scopus, Web of Science, and Embase databases for studies published up to March 2025. Search strategies incorporated combinations of keywords relating to “rhinoplasty,” “isotretinoin,” “nasal skin,” and “wound healing.” Eligible studies included randomized controlled trials (RCTs), cohort and retrospective studies, with human participants undergoing rhinoplasty with or without systemic or topical isotretinoin, reporting on outcomes such as skin thickness, edema, patient satisfaction, wound healing, and complications. Risk of bias and quality assessment were assessed with the Joanna Briggs Institute (JBI) critical appraisal tools.</p></sec><sec id="jocd70575-sec-0003"><title>Results</title><p>This systematic review included seven eligible studies—all with human participants—three RCTs, three retrospective cohort studies, and one prospective cohort study. We found that isotretinoin improved nasal tip definition, decreased postoperative edema, and improved patient satisfaction. Specific studies reported a marked reduction in sebaceous gland activity, and shaved‐off nasal skin thickness was considered responsible for the more refined aesthetic outcome. No significant adverse effects other than mild mucosal dryness and transient cheilitis were observed; it seemed to accelerate wound healing. However, causality within isotretinoin use could not be established in some studies, and some needed revision surgery.</p></sec><sec id="jocd70575-sec-0004"><title>Conclusion</title><p>Isotretinoin administration, particularly when individualized by patient profile, appears to significantly improve both aesthetic and wound‐healing outcomes in rhinoplasty patients with thick nasal skin and displays a favorable safety profile under close monitoring. Further large‐scale RCTs are required to optimize dosage and perioperative protocols.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jocd70575-kwd-0001">aesthetic outcomes</kwd><kwd id="jocd70575-kwd-0002">isotretinoin</kwd><kwd id="jocd70575-kwd-0003">postoperative recovery</kwd><kwd id="jocd70575-kwd-0004">rhinoplasty</kwd><kwd id="jocd70575-kwd-0005">thick nasal skin</kwd><kwd id="jocd70575-kwd-0006">wound healing</kwd></kwd-group><counts><fig-count count="1"/><table-count count="3"/><page-count count="12"/><word-count count="7000"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.6 mode:remove_FC converted:27.11.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jocd70575-cit-1001">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ghazizadeh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Barati</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. G.</given-names>
+<surname>Tabrizi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Joushin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hooshmandinia</surname>
+</string-name>, “<article-title>Optimizing Rhinoplasty Outcomes: The Role of Isotretinoin and Patient Management Strategies: Systematic Review</article-title>,” <source>Journal of Cosmetic Dermatology</source>
+<volume>24</volume>, no. <issue>12</issue> (<year>2025</year>): <elocation-id>e70575</elocation-id>, <pub-id pub-id-type="doi">10.1111/jocd.70575</pub-id>.<pub-id pub-id-type="pmid">41307186</pub-id>
+<pub-id pub-id-type="pmcid">PMC12658716</pub-id></mixed-citation>
+</p></notes></front><body id="jocd70575-body-0001"><sec id="jocd70575-sec-0005"><label>1</label><title>Introduction</title><p>Rhinoplasty has become rather globally popular. As a result, rhinoplasty is one of the top global cosmetic surgeries. The 2020 Plastic Surgery Statistics Report states that rhinoplasty (or nose surgery) earned $1.9 billion in 1 year, confirming that this came from 352 555 procedures. Of those, 81.5% are females, while 67.74% are individuals aged 13–40, when the sensitivity of looks is higher than usual [<xref rid="jocd70575-bib-0001" ref-type="bibr">1</xref>]. Therefore, performing rhinoplasty in people with thick nasal skin is problematic because it is difficult to achieve a contoured, ideal tip definition throughout the procedure [<xref rid="jocd70575-bib-0002" ref-type="bibr">2</xref>]. This is especially true for those of African or Middle Eastern heritage who have generally weak nasal cartilages and thick dermis [<xref rid="jocd70575-bib-0003" ref-type="bibr">3</xref>].</p><p>Continuing the trend of recognizing the importance of skin thickness and subcutaneous soft tissues, facial cosmetic procedures are increasingly considered to involve these attributes. Additionally, acne is more common in those with a dense skin soft‐tissue envelope and in those seeking rhinoplasty only, that is, those seeking cosmetic treatment for aesthetic reasons (i.e., teenagers and young adults) [<xref rid="jocd70575-bib-0004" ref-type="bibr">4</xref>]. Patients with thick nasal skin are at higher risk of less favorable rhinoplasty outcomes, including a blurred nasal tip and supratip pathology. The patients should be preassessed and categorized. Almost all of the various categories are the same thing [<xref rid="jocd70575-bib-0005" ref-type="bibr">5</xref>]. According to Cobo et al. [<xref rid="jocd70575-bib-0006" ref-type="bibr">6</xref>], they eliminated individuals with thin nasal skin and classified persons with thick skin into three types. It assumed such a categorization based on expected dermal attributes before and after the procedure (dorsal, cleaned and unclean, and damaged and undamaged) and presurgical (emperor, carpus, incised, incision edges, far carpus) as well as postsurgical (surgical and nonsurgical treatments; swelling, necrosis, hematoma, reabsorption, granulation tissue, scarring, mal‐dependency) interventions [<xref rid="jocd70575-bib-0006" ref-type="bibr">6</xref>]. Treatment strategies tailored to each skin type, including topical and surgical approaches that may begin and continue for many months before and after the operation, are reported. The regulation of skin thickness due to excessive sebaceous activity is proposed to be achieved through an appropriate diet and Retin A and isotretinoin therapy [<xref rid="jocd70575-bib-0005" ref-type="bibr">5</xref>, <xref rid="jocd70575-bib-0007" ref-type="bibr">7</xref>].</p><p>It has been used over the years to treat rhinophyma and acne using isotretinoin. Others have investigated whether oral isotretinoin may improve tip definition in patients with thick skin [<xref rid="jocd70575-bib-0008" ref-type="bibr">8</xref>]. In thick‐nasal‐skin patients, Guyuron and Lee [<xref rid="jocd70575-bib-0009" ref-type="bibr">9</xref>] systematically formulated a management protocol for rhinoplasty patients and stressed the importance of considering the skin phase as a key [<xref rid="jocd70575-bib-0009" ref-type="bibr">9</xref>]. For patients with sebaceous hyperactivity, topical Retin‐A was recommended as essential. Researchers investigate whether the fewer side effects of topical tretinoin may be used for the management of thick‐skinned rhinoplasty, as oral isotretinoin may have a considerable impact on the patient's systemic system [<xref rid="jocd70575-bib-0007" ref-type="bibr">7</xref>].</p><p>Although previous reviews [<xref rid="jocd70575-bib-0005" ref-type="bibr">5</xref>, <xref rid="jocd70575-bib-0006" ref-type="bibr">6</xref>] and narrative reports have documented oral isotretinoin's potential in postrhinoplasty management, major gaps remain: no systematic review to date has comprehensively compared both oral and topical isotretinoin interventions nor synthesized findings across diverse populations and outcome domains (skin thickness, wound healing, patient satisfaction). Therefore, the present systematic review aims to fill these gaps by [<xref rid="jocd70575-bib-0001" ref-type="bibr">1</xref>] incorporating a broader range of isotretinoin interventions and patient management strategies for thick‐skinned rhinoplasty patients [<xref rid="jocd70575-bib-0002" ref-type="bibr">2</xref>], providing a transparent, reproducible methodology, and [<xref rid="jocd70575-bib-0003" ref-type="bibr">3</xref>], advancing understanding of both efficacy and safety parameters based on current human clinical evidence.</p></sec><sec sec-type="methods" id="jocd70575-sec-0006"><label>2</label><title>Methods</title><sec id="jocd70575-sec-0007"><label>2.1</label><title>Study Design</title><p>It is a systematic review of the effect of isotretinoin on rhinoplasty outcomes in patients with thick nasal skin. To maintain transparency and methodological rigor, the review is also conducted according to PRISMA (Preferred Reporting Items for Systematic Reviews and Meta‐Analyses) guidelines [<xref rid="jocd70575-bib-0010" ref-type="bibr">10</xref>]. A strategy for a structured search of relevant databases, data extraction, and synthesis was conducted systematically to identify studies registered as eligible (Figure <xref rid="jocd70575-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="FIGURE" id="jocd70575-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>The flow diagram of the study.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JOCD-24-e70575-g001.jpg"><?image-name JOCD-24-e70575-g001.jpg?><?image-size 97709?><?image-md5 d59adb88526e42ae42a636a9cf3bb912?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1277?><?image-original-width 1064?><?image-scaled-height 851?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/6c36/12658716/d59adb88526e/JOCD-24-e70575-g001.jpg?><?thumb-name JOCD-24-e70575-g001.gif?><?thumb-size 11621?><?thumb-md5 3e3e36c28566f8f9b69c87556879b4d4?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 120?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/6c36/12658716/3e3e36c28566/JOCD-24-e70575-g001.gif?></graphic></fig></sec><sec id="jocd70575-sec-0008"><label>2.2</label><title>Search Strategy</title><p>Our comprehensive search strategy covered PubMed, Scopus, Web of Science, and Embase databases to find studies published up to March 2025. We used a variety of keyword combinations as search terms to ensure that no relevant studies were overlooked.
+<list list-type="bullet" id="jocd70575-list-0001"><list-item id="jocd70575-li-0001"><p>“Rhinoplasty” OR “Nasal surgery”</p></list-item><list-item id="jocd70575-li-0002"><p>“Isotretinoin” OR “Retinoids” OR “Topical tretinoin”</p></list-item><list-item id="jocd70575-li-0003"><p>“Thick nasal skin” OR “Sebaceous skin” OR “Acne‐prone skin”</p></list-item><list-item id="jocd70575-li-0004"><p>“Dermatologic outcomes”; “Wound healing”; “Patient satisfaction”</p></list-item></list>
+</p><p>The search strategy was refined using Boolean operators (AND, OR). In addition, the reference lists of included studies and relevant systematic reviews were screened for additional studies (Table <xref rid="jocd70575-tbl-0001" ref-type="table">1</xref>).</p><table-wrap position="float" id="jocd70575-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Search strategy of this systematic review.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Database</th><th align="center" valign="bottom" rowspan="1" colspan="1">Search string/Query used</th><th align="center" valign="bottom" rowspan="1" colspan="1">Search date</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">PubMed</td><td align="center" valign="top" rowspan="1" colspan="1">(“rhinoplasty”[MeSH] OR “rhinoplasty”[tiab] OR “nasal surgery”[tiab]) AND (“isotretinoin”[MeSH] OR “isotretinoin”[tiab] OR “retinoids”[tiab] OR “tretinoin”[tiab]) AND (“thick nasal skin”[tiab] OR “sebaceous skin”[tiab] OR “acne prone skin”[tiab])</td><td align="center" valign="top" rowspan="1" colspan="1">Mar 2025</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Scopus</td><td align="center" valign="top" rowspan="1" colspan="1">TITLE‐ABS‐KEY (rhinoplasty OR “nasal surgery”) AND TITLE‐ABS‐KEY (isotretinoin OR retinoids OR tretinoin) AND TITLE‐ABS‐KEY (“thick nasal skin” OR sebaceous OR acne)</td><td align="center" valign="top" rowspan="1" colspan="1">Mar 2025</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Web of Science</td><td align="center" valign="top" rowspan="1" colspan="1">TS = (rhinoplasty OR “nasal surgery”) AND TS = (isotretinoin OR retinoids OR tretinoin) AND TS = (“thick nasal skin” OR sebaceous OR acne‐prone)</td><td align="center" valign="top" rowspan="1" colspan="1">Mar 2025</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Embase</td><td align="center" valign="top" rowspan="1" colspan="1">(‘rhinoplasty’/exp. OR ‘rhinoplasty’:ti, ab OR ‘nasal surgery’:ti, ab) AND (‘isotretinoin’/exp. OR ‘isotretinoin’:ti, ab OR ‘retinoid’/exp. OR ‘tretinoin’:ti, ab) AND (‘thick nasal skin’:ti, ab OR sebaceous:ti, ab OR acne:ti, ab)</td><td align="center" valign="top" rowspan="1" colspan="1">Mar 2025</td></tr></tbody></table><table-wrap-foot id="jocd70575-ntgp-0001"><fn id="jocd70575-note-0001"><p>Abbreviations: Exp, explode; Tiab, title/abstract; TS, topic search, includes all sub‐terms under MeSH/Emtree.</p></fn></table-wrap-foot></table-wrap></sec><sec id="jocd70575-sec-0009"><label>2.3</label><title>Eligibility Criteria</title><p>Our inclusion criteria were stringent, ensuring that only studies meeting the following criteria were included in our review.
+<list list-type="order" id="jocd70575-list-0002"><list-item id="jocd70575-li-0005"><p>Study group: Patients having rhinoplasty, emphasizing patients with thick or sebaceous nasal skin.</p></list-item><list-item id="jocd70575-li-0006"><p>Intervention: Use of systemic or topical isotretinoin before or after surgery.</p></list-item><list-item id="jocd70575-li-0007"><p>Standard care alone (if applicable), if any, compared to control groups receiving standard care without isotretinoin.</p></list-item><list-item id="jocd70575-li-0008"><p>Aesthetic outcomes, patient satisfaction, wound healing, postoperative complications, or histological changes in skin thickness.</p></list-item><list-item id="jocd70575-li-0009"><p>Randomized controlled trials (RCTs), cohort studies, retrospective studies, and experimental studies.</p></list-item></list>
+</p><p>The exclusion criteria were case reports, non‐English publications, animal studies unless directly applicable to human applications, and studies with unclear endpoint measurements.</p></sec><sec id="jocd70575-sec-0010"><label>2.4</label><title>Study Selection</title><p>The study selection process was transparent and unbiased. After retrieving the studies, two independent reviewers screened them based on titles and abstracts. Full‐text articles of potentially relevant studies were then included for eligibility, and any discrepancies in the study selection were discussed with a third reviewer.</p></sec><sec id="jocd70575-sec-0011"><label>2.5</label><title>Data Extraction</title><p>Information from each included study was extracted using a standardized data extraction form. Extracted data included:
+<list list-type="bullet" id="jocd70575-list-0003"><list-item id="jocd70575-li-0010"><p>Study characteristics (author, year, country, study design)</p></list-item><list-item id="jocd70575-li-0011"><p>Sample size, age, gender, skin type classification (patient demographics)</p></list-item><list-item id="jocd70575-li-0012"><p>The interval of timing relative to surgery, duration, and total intervention dosage.</p></list-item><list-item id="jocd70575-li-0013"><p>Outcome measures included aesthetic improvement, patient satisfaction, nasal skin remodeling, wound healing, and complications.</p></list-item><list-item id="jocd70575-li-0014"><p>Follow‐up duration and key findings</p></list-item></list>
+</p></sec><sec id="jocd70575-sec-0012"><label>2.6</label><title>Risk of Bias and Quality Assessment</title><p>The methodological quality and risk of bias for all included studies were assessed using the Joanna Briggs Institute (JBI) critical appraisal tools. The JBI checklist for RCT was applied to interventional studies, and the JBI checklist for cohort studies was used for observational (cohort and retrospective) studies. These tools evaluate key domains, including selection bias, confounding, data collection, outcome measurement, and reporting quality. Two reviewers independently appraised each study, and any disagreements were resolved through consensus.</p></sec><sec id="jocd70575-sec-0013"><label>2.7</label><title>Data Synthesis and Analysis</title><p>This was followed by a qualitative synthesis of the findings summarizing the effect of isotretinoin on rhinoplasty outcomes. A meta‐analysis was only applied if sufficient homogeneous data were available due to heterogeneity in study designs, interventions, and outcome measures. If a meta‐analysis was conducted, statistical heterogeneity was first assessed using the I<sup>2</sup> statistic, and the effect sizes were reported as MD or with 95% CI.</p></sec><sec id="jocd70575-sec-0014"><label>2.8</label><title>Ethical Considerations</title><p>Ethical approval was not necessary since this is a systematic review of previously published research. Nevertheless, all included studies were verified to follow ethical guidelines, including obtaining informed consent from participants and obtaining approval from institutional review boards, where available.</p></sec></sec><sec sec-type="results" id="jocd70575-sec-0015"><label>3</label><title>Results</title><p>Seven studies meeting the inclusion criteria for this systematic review evaluated the role of isotretinoin in achieving the ideal rhinoplasty outcomes. These were retrospective or prospective studies and RCTs that examined aesthetic outcomes, wound healing, postoperative complications, and patient satisfaction (Table <xref rid="jocd70575-tbl-0002" ref-type="table">2</xref>).</p><table-wrap position="float" id="jocd70575-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Basic characteristics of included studies.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Author year country</th><th align="center" valign="bottom" rowspan="1" colspan="1">Study design and time frame</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> (Groups)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Age (Years)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Women, <italic toggle="yes">n</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Intervention</th><th align="center" valign="bottom" rowspan="1" colspan="1">Fitzpatrick scale nasal skin type, <italic toggle="yes">n</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Isotretinoin treatment protocol</th><th align="center" valign="bottom" rowspan="1" colspan="1">Reported outcomes</th><th align="center" valign="bottom" rowspan="1" colspan="1">Reported postoperative time period (mean, SD, range, months)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Complications</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Baser, Dev et al. 2024, India [<xref rid="jocd70575-bib-0011" ref-type="bibr">11</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Retrospective</td><td align="center" valign="top" rowspan="1" colspan="1">26</td><td align="center" valign="top" rowspan="1" colspan="1">20–35</td><td align="center" valign="top" rowspan="1" colspan="1">18 (69%)</td><td align="center" valign="top" rowspan="1" colspan="1">Rhinoplasty Type: Primary [<xref rid="jocd70575-bib-0012" ref-type="bibr">12</xref>] &amp; Secondary [<xref rid="jocd70575-bib-0003" ref-type="bibr">3</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Type NS. 26 reported to have thick acne‐prone skin</td><td align="center" valign="top" rowspan="1" colspan="1">Treatment initiated 4–6 weeks preop:—Treatment: Combined topical+systemic—Topical: Daily salicylic acid/benzoyl peroxide wash, tretinoin cream (0.025%) at bedtime—Systemic: Oral isotretinoin 20 mg daily—Topical treatment stopped 5 days preop, resumed postop day 10—Systemic treatment stopped 1 week preop, resumed 2–3 weeks postop—Combined regimen continued 6–8 months postop—Postop: Triamcinolone (10 mg/mL) nasal supratip every 6 weeks until edema resolved</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Pre/− v Postoperative assessment:</p>
+<p>(1) ROE</p>
+<p>(2) Subjective patient satisfaction</p>
+<p>(3) Image</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5.5 (4.8), 1–12</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Few patients: Mid‐cheilitis</p>
+<p>2 patients: Dry skin, cheilitis (Treatment dose reduced)</p>
+<p>1 patient: Elevated liver enzymes (Treatment discontinued)</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cobo and Vitery 2016, Colombia [<xref rid="jocd70575-bib-0001" ref-type="bibr">1</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Retrospective 2010–2015</td><td align="center" valign="top" rowspan="1" colspan="1">17</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">10 (60%)</td><td align="center" valign="top" rowspan="1" colspan="1">Rhinoplasty Type: NR</td><td align="center" valign="top" rowspan="1" colspan="1">Type NS. 17 with thick acne‐prone skin, bulbous, undefined nasal tips</td><td align="center" valign="top" rowspan="1" colspan="1">Treatment initiated at 1 month postop:—Treatment: Oral isotretinoin (0.25–0.5 mg/kg) for 4–6 months</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Pre/− v Postoperative assessment:</p>
+<p>(1) Patient Image</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">15.8 (14.2), 1–36</td><td align="center" valign="top" rowspan="1" colspan="1">Dry skin, eyes, lips, intranasal mucosa (treated with lubricants)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pozzi, Fàdel et al. 2023, Italy [<xref rid="jocd70575-bib-0013" ref-type="bibr">13</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Retrospective 01/2019–10/2022</td><td align="center" valign="top" rowspan="1" colspan="1">1321</td><td align="center" valign="top" rowspan="1" colspan="1">17–63</td><td align="center" valign="top" rowspan="1" colspan="1">92%</td><td align="center" valign="top" rowspan="1" colspan="1">Rhinoplasty—Primary only</td><td align="center" valign="top" rowspan="1" colspan="1">Type NS. 1321 non‐Caucasian patients</td><td align="center" valign="top" rowspan="1" colspan="1">Treatment initiated at 1 week postop:—Treatment: Oral isotretinoin (dose NS) for 3 months—Postop: Subdermal corticosteroid injections for persistent inflammation/edema</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Pre/− v Postoperative assessment:</p>
+<p>(1) ROE</p>
+<p>(2) Visual analog scale for pain</p>
+<p>(3) Patient image</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">14 (9.2), 6–24</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>39 patients: Minor infections</p>
+<p>3 patients: Skin necrosis (treated in hyperbaric room)</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sazgar, Majlesi et al. 2019, Iran [<xref rid="jocd70575-bib-0008" ref-type="bibr">8</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Prospective—RCT 2014–2016</td><td align="center" valign="top" rowspan="1" colspan="1">48 (24 isotretinoin, 24 placebo)</td><td align="center" valign="top" rowspan="1" colspan="1">17–45</td><td align="center" valign="top" rowspan="1" colspan="1">39 (81.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">Rhinoplasty—Primary only</td><td align="center" valign="top" rowspan="1" colspan="1">Type NS. 48 with thick skin</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Treatment initiated at 31 days postop:—Treatment: Oral Isotretinoin (0.5 mg/kg)</p>
+<p>‐ Every other day for 1 month, daily for 2 months</p>
+<p>‐ Continued for 3 months postop</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Pre/− v Postoperative assessment:</p>
+<p>(1) Image</p>
+<p>(2) 5‐point aesthetic outcomes grading scale (surgeon)</p>
+<p>(3) 5‐point aesthetic satisfaction grading scale (patient)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">7 (4.6), 3–12</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Nasal dryness (2 patients)</p>
+<p>Bloody nasal discharge (1 patient)</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Silveira, Azulay‐Abulafia et al. 2024, Brazil [<xref rid="jocd70575-bib-0014" ref-type="bibr">14</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Prospective—RCT</td><td align="center" valign="top" rowspan="1" colspan="1">24 (12 isotretinoin, 12 placebo)</td><td align="center" valign="top" rowspan="1" colspan="1">18–45</td><td align="center" valign="top" rowspan="1" colspan="1">24 (100%)</td><td align="center" valign="top" rowspan="1" colspan="1">Rhinoplasty Type: NR</td><td align="center" valign="top" rowspan="1" colspan="1">Type III [<xref rid="jocd70575-bib-0013" ref-type="bibr">13</xref>], Type IV [<xref rid="jocd70575-bib-0007" ref-type="bibr">7</xref>], Type V [<xref rid="jocd70575-bib-0005" ref-type="bibr">5</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Treatment initiated at 2 months preop:</p>
+<p>‐ Treatment: Oral Isotretinoin (0.25–0.4 mg/kg/day) for 4 months</p>
+<p>‐ Stopped 15 days preop, restarted 3–5 days postop</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Pre/− v Postoperative assessment:</p>
+<p>(1) Ultrasonography assessment of epidermis and dermis</p>
+<p>(2) Utrecht Questionnaire</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NR</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>12 patients: Labial mucosa dryness</p>
+<p>1 patient: Elevated triglycerides (resolved posttreatment)</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Yahyavi, Jahandideh et al. 2020, Iran [<xref rid="jocd70575-bib-0015" ref-type="bibr">15</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Prospective—RCT 2012–2015</td><td align="center" valign="top" rowspan="1" colspan="1">350 (175 isotretinoin, 175 placebo, 303 completed)</td><td align="center" valign="top" rowspan="1" colspan="1">18.7–39.2</td><td align="center" valign="top" rowspan="1" colspan="1">215 (61%)</td><td align="center" valign="top" rowspan="1" colspan="1">Rhinoplasty Type: NR</td><td align="center" valign="top" rowspan="1" colspan="1">Type NS. Thick oily skin, large fleshy nose tips, with/without acne</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Treatment initiated at 2 weeks preop:</p>
+<p>‐ Treatment: Oral Isotretinoin 20 mg daily (0.3 mg/kg/day)</p>
+<p>‐ Treatment continued for 2 months postop</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Pre/− v Post assessment:</p>
+<p>(1) Image (surgeon)</p>
+<p>(2) Facial skin oiliness on a scale of 1–5 (Surgeon, Dermatologist)</p>
+<p>(3) Facial acne severity on a scale of 1–5 (Surgeon, Dermatologist)</p>
+<p>(4) Patient Satisfaction of nasal appearance on a Likert scale of 1–10 (Surgeon, Dermatologist)</p>
+<p>(5) Qualitative assessment: Deformities of nasal cartilages, Keloid tissue formation, scar healing (Surgeon, Dermatologist)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5.5 (4.8), 1–12</td><td align="center" valign="top" rowspan="1" colspan="1">No reported complications</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Yigit et al. 2022, Turkey [<xref rid="jocd70575-bib-0004" ref-type="bibr">4</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Prospective study</td><td align="center" valign="top" rowspan="1" colspan="1">40</td><td align="center" valign="top" rowspan="1" colspan="1">Mean 20.9 ± 3.0</td><td align="center" valign="top" rowspan="1" colspan="1">26 (65%)</td><td align="center" valign="top" rowspan="1" colspan="1">Oral isotretinoin at 0.25 mg/kg/day or 0.5 mg/kg/day</td><td align="center" valign="top" rowspan="1" colspan="1">Acne vulgaris patients</td><td align="center" valign="top" rowspan="1" colspan="1">0.25 mg/kg/day or 0.5 mg/kg/day for 4 months</td><td align="center" valign="top" rowspan="1" colspan="1">Significant decrease in dermis and subcutaneous tissue thickness at nasal landmarks; increased elasticity</td><td align="center" valign="top" rowspan="1" colspan="1">4 months</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr></tbody></table><table-wrap-foot id="jocd70575-ntgp-0002"><fn id="jocd70575-note-0002"><p>Abbreviations: NR, not reported; NS, not specified; Postop, postoperative; Preop, preoperative.</p></fn></table-wrap-foot></table-wrap><sec id="jocd70575-sec-0016"><label>3.1</label><title>Aesthetic Outcomes and Patient Satisfaction</title><p>The patients were divided into two subgroups based on the grade of acne and then compared to see whether they had thick, oily, or acne‐prone skin, and the effect of isotretinoin on nasal aesthetics and patient satisfaction.</p><p>Baser et al. [<xref rid="jocd70575-bib-0011" ref-type="bibr">11</xref>], retrospectively studied 26 patients undergoing the first and second rhinoplasty. A combined oral and topical isotretinoin regimen consisting of 20 mg daily oral and topical tretinoin cream was used. 76.9% of patients reported high satisfaction at 1 year; although there was no control group, the improvement in ROE scores was significantly greater than baseline.</p><p>Pozzi et al. [<xref rid="jocd70575-bib-0013" ref-type="bibr">13</xref>], also studied 1321 non‐Caucasian patients who underwent primary rhinoplasty and received isotretinoin 1 week postoperatively, with continued treatment for 3 months; isotretinoin significantly improved nasal definition and enhanced patient satisfaction.</p><p>In Sazgar et al. [<xref rid="jocd70575-bib-0008" ref-type="bibr">8</xref>], 48 patients participated in an RCT; oral isotretinoin (0.5 mg/kg) was initiated 1 month after surgery and continued for 3 months. It was observed that scores on the aesthetic outcomes grading scale were higher in the isotretinoin group. The rate of ‘excellent’ satisfaction at 3 months was 41.6% (isotretinoin) versus 16.6% (placebo), <italic toggle="yes">p</italic> &lt; 0.05; at months: 62.5% versus 33.3%, <italic toggle="yes">p</italic> &lt; 0.05; and at 12 months: 75% versus 66.7%, <italic toggle="yes">p</italic> &gt; 0.05.</p><p>Yahyavi et al. [<xref rid="jocd70575-bib-0015" ref-type="bibr">15</xref>], also conducted an RCT with 350 patients using oral isotretinoin, initiated 2 weeks before surgery and continued for 2 months afterward. At 1, 3, 6, and 12 months postoperatively, patients in the isotretinoin group reported better nasal tip definition, less oiliness, and greater satisfaction than those in the control group. The mean satisfaction score in the experimental (isotretinoin) group at 1 and 3 months was significantly higher than in the control group (<italic toggle="yes">p</italic> &lt; 0.01); at 6 and 12 months, scores remained slightly higher, but the difference was not statistically significant (<italic toggle="yes">p</italic> &gt; 0.05).</p></sec><sec id="jocd70575-sec-0017"><label>3.2</label><title>Skin and Soft Tissue Remodeling Impact</title><p>Results from studies investigating changes in nasal skin thickness and soft tissue during the isotretinoin timeline found that isotretinoin thinned nasal skin and improved its elastic properties.</p><p>In two RCTs, oral isotretinoin (20 mg per day) was administered before and after rhinoplasty, according to Silveira et al. [<xref rid="jocd70575-bib-0014" ref-type="bibr">14</xref>]; epidermal and dermal thickness were significantly reduced at the nasal dorsum and wing. Cobo and Vitery [<xref rid="jocd70575-bib-0001" ref-type="bibr">1</xref>], in a study of 17 patients with thick, acne‐induced skin, found that therapeutic doses of isotretinoin (4–6 monthly) administered for 1 month postoperatively result in fewer cases of postoperative swelling and more defined nasal tip contours.</p><p>Yigit et al. [<xref rid="jocd70575-bib-0004" ref-type="bibr">4</xref>] conducted a prospective study on acne vulgaris patients. In 40 acne patients, isotretinoin (0.25 or 0.5 mg/kg/day) led to a ~26% mean reduction in dermis thickness at the nasal tip over 4 months (pre = 1.4 ± 0.5 mm; 4th month = 0.9 ± 0.3 mm; <italic toggle="yes">p</italic> = 0.001). Supratip region: ~36% reduction (1.4 ± 0.6 mm to 0.9 ± 0.3 mm, <italic toggle="yes">p</italic> = 0.001). Nasion: 0.80 ± 0.3 mm to 0.50 ± 0.1 mm (<italic toggle="yes">p</italic> = 0.001). Subcutaneous soft tissue thickness: tip from 2.0 ± 0.6 to 1.5 ± 0.5 mm (<italic toggle="yes">p</italic> = 0.001); supratip 2.2 ± 0.6 to 1.5 ± 0.4 (<italic toggle="yes">p</italic> = 0.001). No significant difference between 0.25 and 0.5 mg/kg groups (<italic toggle="yes">p</italic> &gt; 0.05).</p></sec><sec id="jocd70575-sec-0018"><label>3.3</label><title>Wound Healing and Scar Formation</title><p>Across included studies, isotretinoin demonstrated a positive effect on wound healing and skin remodeling after rhinoplasty in patients with thick nasal skin, with accelerated resolution of postoperative edema and no evidence of delayed wound healing in monitored human subjects.</p></sec><sec id="jocd70575-sec-0019"><label>3.4</label><title>Postoperative Complications and Safety</title><p>The mild and manageable adverse effects associated with isotretinoin. Complications most commonly reported were dry skin, cheilitis (lip dryness), and nasal dryness. In Sazgar et al. [<xref rid="jocd70575-bib-0008" ref-type="bibr">8</xref>], at 3 and 6 months post‐op, improvements in surgeon‐rated cosmetic results and reductions in edema were significantly greater with isotretinoin than with placebo (<italic toggle="yes">p</italic> &lt; 0.05). By 12 months, the difference was no longer statistically significant (<italic toggle="yes">p</italic> &gt; 0.05). Furthermore, according to Baser et al. [<xref rid="jocd70575-bib-0011" ref-type="bibr">11</xref>], one patient developed mid‐cheilitis as well as elevated liver enzymes, which required dose adjustments. In dry eyes, lips, and intranasal mucosa, lubricants were noted by Cobo and Vitery [<xref rid="jocd70575-bib-0001" ref-type="bibr">1</xref>], and they were successfully treated. Twelve patients presented with mild mucosal dryness, as Silveira et al. [<xref rid="jocd70575-bib-0014" ref-type="bibr">14</xref>] reported, which resolved upon discontinuation of isotretinoin.</p><p>However, according to Yahyavi et al. [<xref rid="jocd70575-bib-0015" ref-type="bibr">15</xref>], there was no difference in delayed wound healing, abnormal scarring, keloid formation, or cartilage deformities between groups (<italic toggle="yes">p</italic> &gt; 0.05). Adverse events were minor: cheilitis, dermatitis. Yigit et al. [<xref rid="jocd70575-bib-0004" ref-type="bibr">4</xref>], reported that laboratory findings remained within the normal range at the end of follow‐up in the isotretinoin group. All studies emphasized strict monitoring for teratogenicity and metabolic effects. However, most importantly, no study was reported to have had severe complications, including hypertrophic scarring, delayed wound healing, or systemic toxicity.</p></sec><sec id="jocd70575-sec-0020"><label>3.5</label><title>Risk of Bias and Quality Assessment</title><p>Among the seven included studies, three RCTs and four cohort studies were evaluated using the appropriate JBI appraisal tool. Most studies demonstrated moderate to high methodological quality, with low risk of bias in recruitment, exposure measurement, and outcome reporting. Full details of the appraisal for each study are provided in (Table <xref rid="jocd70575-tbl-0003" ref-type="table">3</xref>).</p><table-wrap position="float" id="jocd70575-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Risk of bias and methodological quality assessment of included studies based on the Joanna Briggs Institute (JBI) tools.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Study (Author/Year)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Study design</th><th align="center" valign="bottom" rowspan="1" colspan="1">Tool (JBI checklist)</th><th align="center" valign="bottom" rowspan="1" colspan="1">JBI score</th><th align="center" valign="bottom" rowspan="1" colspan="1">Overall JBI rating</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Silveira et al. 2024</td><td align="center" valign="top" rowspan="1" colspan="1">RCT</td><td align="center" valign="top" rowspan="1" colspan="1">JBI RCT</td><td align="center" valign="top" rowspan="1" colspan="1">12/13</td><td align="center" valign="top" rowspan="1" colspan="1">Low risk</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sazgar et al. 2019</td><td align="center" valign="top" rowspan="1" colspan="1">RCT</td><td align="center" valign="top" rowspan="1" colspan="1">JBI RCT</td><td align="center" valign="top" rowspan="1" colspan="1">12/13</td><td align="center" valign="top" rowspan="1" colspan="1">Low risk</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Yahyavi et al. 2020</td><td align="center" valign="top" rowspan="1" colspan="1">RCT</td><td align="center" valign="top" rowspan="1" colspan="1">JBI RCT</td><td align="center" valign="top" rowspan="1" colspan="1">11/13</td><td align="center" valign="top" rowspan="1" colspan="1">Moderate risk</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Baser et al. 2024</td><td align="center" valign="top" rowspan="1" colspan="1">Cohort</td><td align="center" valign="top" rowspan="1" colspan="1">JBI Cohort</td><td align="center" valign="top" rowspan="1" colspan="1">10/11</td><td align="center" valign="top" rowspan="1" colspan="1">Low risk</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cobo &amp; Vitery 2016</td><td align="center" valign="top" rowspan="1" colspan="1">Cohort</td><td align="center" valign="top" rowspan="1" colspan="1">JBI Cohort</td><td align="center" valign="top" rowspan="1" colspan="1">9/11</td><td align="center" valign="top" rowspan="1" colspan="1">Moderate risk</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pozzi et al. 2023</td><td align="center" valign="top" rowspan="1" colspan="1">Cohort</td><td align="center" valign="top" rowspan="1" colspan="1">JBI Cohort</td><td align="center" valign="top" rowspan="1" colspan="1">11/11</td><td align="center" valign="top" rowspan="1" colspan="1">Low risk</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Yigit et al. 2022</td><td align="center" valign="top" rowspan="1" colspan="1">Cohort</td><td align="center" valign="top" rowspan="1" colspan="1">JBI Cohort</td><td align="center" valign="top" rowspan="1" colspan="1">9/11</td><td align="center" valign="top" rowspan="1" colspan="1">Moderate risk</td></tr></tbody></table></table-wrap></sec></sec><sec sec-type="discussion" id="jocd70575-sec-0021"><label>4</label><title>Discussion</title><p>This systematic review suggests that isotretinoin improves rhinoplasty outcomes, especially in patients with thick or oily skin. These results demonstrate significant improvements in aesthetic outcomes, patient satisfaction, skin remodeling, wound healing, and postoperative edema.</p><sec id="jocd70575-sec-0022"><label>4.1</label><title>Wound Healing and Postoperative Recovery</title><p>Baser et al. [<xref rid="jocd70575-bib-0011" ref-type="bibr">11</xref>], and Cobo and Vitery [<xref rid="jocd70575-bib-0001" ref-type="bibr">1</xref>], reported that, in clinical studies, postoperative edema resolved more quickly and the nasal tip was refined better with isotretinoin. This indicates that healing may be better with isotretinoin, and the swelling is less prolonged.</p></sec><sec id="jocd70575-sec-0023"><label>4.2</label><title>Isotretinoin: Mechanism and Effects</title><p>These retinoid agents include isotretinoin (13, 13‐cis retinoic acid), which is also used to treat severe and recalcitrant nodular acne [<xref rid="jocd70575-bib-0016" ref-type="bibr">16</xref>, <xref rid="jocd70575-bib-0017" ref-type="bibr">17</xref>]. The FDA‐approved cell cycle, the protein, and the regulations were now on protein, on formulations, and on many effects on differentiation, life, neutrophil‐gelatinase‐associated, across size, and the life globe [<xref rid="jocd70575-bib-0001" ref-type="bibr">1</xref>, <xref rid="jocd70575-bib-0016" ref-type="bibr">16</xref>, <xref rid="jocd70575-bib-0017" ref-type="bibr">17</xref>, <xref rid="jocd70575-bib-0018" ref-type="bibr">18</xref>, <xref rid="jocd70575-bib-0019" ref-type="bibr">19</xref>]. Sebaceous glands reduce these glands, increase sebum production under the direct influence of C. acnes growth and the microenvironment of the sebaceous ducts, and inhibit inflammation [<xref rid="jocd70575-bib-0020" ref-type="bibr">20</xref>].</p><p>Aside from treating nodular acne, isotretinoin has been shown to treat conditions such as rhinophyma, sebaceous hyperplasia, and acne that do not respond to conventional therapy [<xref rid="jocd70575-bib-0021" ref-type="bibr">21</xref>, <xref rid="jocd70575-bib-0022" ref-type="bibr">22</xref>]. It also increases dermcidin levels, an antimicrobial peptide that augments the skin's natural immunity, reducing inflammation and bacterial colonization. Isotretinoin is very effective, but its side effects, in particular, teratogenic effects, render strict monitoring of the prescription of the drug to avoid pregnancy [<xref rid="jocd70575-bib-0012" ref-type="bibr">12</xref>, <xref rid="jocd70575-bib-0019" ref-type="bibr">19</xref>].</p><p>According to its pharmacokinetics, it has a mean half‐life of 20–39 h, and it is readily absorbed when given with a high‐fat (food) meal. Most of the time, after a great deal of liver metabolism (and the creation of a host of active metabolites), it is eliminated via feces. Isotretinoin, however, is limited by its potential side effects, especially its teratogenic risks [<xref rid="jocd70575-bib-0019" ref-type="bibr">19</xref>, <xref rid="jocd70575-bib-0023" ref-type="bibr">23</xref>, <xref rid="jocd70575-bib-0024" ref-type="bibr">24</xref>], which limit its therapeutic benefits. As the drug is contraindicated for pregnant women and those who may become pregnant, safety precautions such as the US's iPLEDGE program (viii) attempt to ensure fetal exposure is limited [<xref rid="jocd70575-bib-0025" ref-type="bibr">25</xref>].</p><p>This new research suggests using isotretinoin to treat other dermatological disorders, such as hidradenitis suppurativa, rosacea, some forms of cutaneous neoplasms, and acne [<xref rid="jocd70575-bib-0019" ref-type="bibr">19</xref>]. The usual treatment dosages range from 0.1 to 2 mg/kg/day [<xref rid="jocd70575-bib-0019" ref-type="bibr">19</xref>]. It helps to understand the complex mechanisms of isotretinoin and how it is used in other dermatology research, while discussing the importance of the drug in treating skin conditions, especially in patients undergoing surgery, such as rhinoplasty, who have thick skin or acne [<xref rid="jocd70575-bib-0018" ref-type="bibr">18</xref>, <xref rid="jocd70575-bib-0026" ref-type="bibr">26</xref>].</p></sec><sec id="jocd70575-sec-0024"><label>4.3</label><title>Isotretinoin in Rhinoplasty</title><p>An approach to rhinoplasty, particularly for people of African descent, was investigated by Patrocinio et al. [27]. The use of oral isotretinoin and triamcinolone injection contributed to a better definition of the nasal tip [<xref rid="jocd70575-bib-0027" ref-type="bibr">27</xref>]. A RCT using ultrasonography was conducted by Silveira et al. [<xref rid="jocd70575-bib-0014" ref-type="bibr">14</xref>] to assess the impact of oral isotretinoin on patients undergoing rhinoplasty. There were 24 subjects, and the influence was determined preoperatively and postoperatively. The findings showed that isotretinoin reduced the thickness of the skin in the areas of the nasal regions tested.</p><p>In the 1980s, consideration was given to postponing elective treatments (such as dermabrasion, rhinoplasty, and laser therapy) for 6 months for those identified as being prescribed isotretinoin [<xref rid="jocd70575-bib-0028" ref-type="bibr">28</xref>, <xref rid="jocd70575-bib-0029" ref-type="bibr">29</xref>].</p><p>Using a porcine model, Larson et al. [<xref rid="jocd70575-bib-0030" ref-type="bibr">30</xref>] investigated healed partial‐ and full‐thickness wounds postsystemic isotretinoin treatment. Their findings show that invasive surgical procedures can be safely performed with recent isotretinoin therapy. Second, their results also question the conventional approach of waiting more than 6 months after completing isotretinoin treatment before surgery. Additionally, a retrospective study by Allen et al. [<xref rid="jocd70575-bib-0031" ref-type="bibr">31</xref>], was conducted to assess the relationship between isotretinoin use during the postoperative period and the development of nasal tip deformities after rhinoplasty. Three cases of patients who underwent isotretinoin therapy following rhinoplasty were studied. All three patients ultimately underwent additional surgical intervention for soft‐tissue deformities of the nasal tip. Isotretinoin was initiated after 2 years of the initial rhinoplasty in each case, with the first appearance of nasal tip deformity within 6 months of isotretinoin treatment [<xref rid="jocd70575-bib-0031" ref-type="bibr">31</xref>].</p><p>As part of the McDonald [<xref rid="jocd70575-bib-0032" ref-type="bibr">32</xref>], review study, several publications from 2017 that question the need for a 6 month delay for all cosmetic procedures have been examined, and a shift in the established best practice is being proposed. However, the authors point out that the evidence is insufficient to support such a delay for many of them. According to their findings, superficial chemical peels, focal and manual superficial dermabrasion, fractional ablative or nonablative lasers, and laser hair removal may proceed without a 6 month delay. On the other hand, a 6 month delay should continue to be observed for full‐face dermabrasion, mechanical dermabrasion, and fully ablative treatments [<xref rid="jocd70575-bib-0032" ref-type="bibr">32</xref>].</p><p>A RCT to assess the cosmetic outcome of rhinoplasty after the use of oral isotretinoin for thick nasal skin was conducted by Sazgar et al. [<xref rid="jocd70575-bib-0008" ref-type="bibr">8</xref>]. A total of 48 participants were randomized to go on a double‐masked placebo‐controlled clinical trial. Moreover, oral isotretinoin (0.5 mg/kg) was initiated on the 31st day after surgery, administered every other day for 1 month, followed by daily for the remaining 2 months in the experimental group. Patients in the isotretinoin group also showed higher patient satisfaction and expert surgeon evaluation early (3 months after surgery) and late (6 months after surgery) than those in the placebo group. Nevertheless, no significant statistical difference between the two groups was observed at 12 months following surgery [<xref rid="jocd70575-bib-0008" ref-type="bibr">8</xref>].</p><p>Rastiboroujeni et al. [<xref rid="jocd70575-bib-0007" ref-type="bibr">7</xref>], conducted a placebo‐controlled clinical trial to evaluate cosmetic outcomes following rhinoplasty in patients with thick nasal skin treated with topical tretinoin gel. Forty‐nine participants took part in this study, yielding significant findings. It was also found that topical application of tretinoin gel effectively reduces acne in patients with thick nasal skin following surgery. This treatment promoted increased patient satisfaction during the first few months after the procedure. However, the final cosmetic outcomes did not significantly influence it statistically [<xref rid="jocd70575-bib-0007" ref-type="bibr">7</xref>].</p><p>In the review article by Afzalzadeh et al. [<xref rid="jocd70575-bib-0005" ref-type="bibr">5</xref>], it is stated that the use of isotretinoin in rhinoplasty is notoriously associated with the potential for significant improvement in surgical outcomes, especially in individuals with thick nasal skin and sebaceous hyperactivity. Optimal efficacy of this treatment at low doses is demonstrated over a minimum duration of 4 months. Nevertheless, owing to possible toxic side effects of isotretinoin, including teratogenicity, dermatologists must follow protocols and monitor patients carefully [<xref rid="jocd70575-bib-0005" ref-type="bibr">5</xref>].</p></sec><sec id="jocd70575-sec-0025"><label>4.4</label><title>Psychological Aspects</title><p>Plastic surgery of the nose, rhinoplasty, and cosmetic surgery, which individuals who would like to change the anatomy of their nose perform, cannot concern themselves with physical alteration only, and must be associated with psychological and emotional evaluation from a psychological point of view [<xref rid="jocd70575-bib-0033" ref-type="bibr">33</xref>]. The impacts of these characteristics on the study were analyzed, and their role as facilitating psychological support in this setting strengthens their argument [<xref rid="jocd70575-bib-0034" ref-type="bibr">34</xref>]. This significantly influences patients' self‐esteem, as the findings show that psychological support is necessary to regulate patients' self‐esteem. It has been shown that presurgical psychological therapy leads to the establishment of realistic expectations, thereby decreasing the risk of disappointment postoperation [<xref rid="jocd70575-bib-0035" ref-type="bibr">35</xref>].</p><p>Ferreira et al. conducted a systematic review that enumerates the benefits and risks of using isotretinoin [<xref rid="jocd70575-bib-0036" ref-type="bibr">36</xref>]. They stated that isotretinoin could be a good skin preparation agent but that its continuous use before rhinoplasty could induce a deleterious effect on healing. Therefore, it is implied that suspension is needed before the procedure [<xref rid="jocd70575-bib-0037" ref-type="bibr">37</xref>].</p><p>Other concerns include the possibility that it may affect blood levels, increasing the risk of hematological changes. As such, hematological monitoring during treatment is recommended regularly. The results suggest that the benefit of isotretinoin in skin preparation for rhinoplasty depends on individual patient characteristics, aesthetic goals, and a risk–benefit assessment. The plastic surgeon, dermatologist, and patient must collaborate to ensure the safe and effective use of isotretinoin and to maximize benefits while minimizing potential harm.</p></sec><sec id="jocd70575-sec-0026"><label>4.5</label><title>Current Guidelines and Best Practices</title><p>Ishii et al. [<xref rid="jocd70575-bib-0038" ref-type="bibr">38</xref>], developed a clinical practice guideline that provided evidence‐based recommendations for clinicians involved in rhinoplasty procedures or for candidates for such surgery. This guideline aims to improve patient care, diagnosis, and treatment effectiveness and reduce harmful or meaningless variation in clinical practice. The perioperative management of rhinoplasty is based on a comprehensive preoperative evaluation to enhance the functional and aesthetic results [<xref rid="jocd70575-bib-0038" ref-type="bibr">38</xref>]. Assessing the nasal airway is essential to ensure that anything compromising the patient's breathing due to the surgery is avoided, but a cosmetic change is necessary. Additionally, clinicians are advised to conduct psychosocial assessments, especially for BDD, to assess the level of unrealistic expectations that may affect patient satisfaction. Patient education regarding the surgical procedure and anticipated outcomes is considered one of the most important factors for enhancing patient satisfaction and minimizing complications [<xref rid="jocd70575-bib-0038" ref-type="bibr">38</xref>].</p><p>Regarding care and medication, the guidelines recommend minimal use of perioperative antibiotics and stopping antibiotics after 24 h unless in exceptional cases [<xref rid="jocd70575-bib-0039" ref-type="bibr">39</xref>]. This practice helps reduce the risk of infection without increasing antibiotic resistance. Additionally, nasal packing during surgery is generally not advised because the literature shows it is ineffective and causes patient discomfort. There is more evidence supporting the use of steroids in the perioperative period than in standard practice [<xref rid="jocd70575-bib-0040" ref-type="bibr">40</xref>]. Steroids can help minimize edema and promote tissue healing, but their use should be tailored to the individual patient's needs [<xref rid="jocd70575-bib-0040" ref-type="bibr">40</xref>]. Postoperative evaluations are vital for patient satisfaction with nasal function and appearance and should not be performed earlier than 12 months after surgery [<xref rid="jocd70575-bib-0031" ref-type="bibr">31</xref>, <xref rid="jocd70575-bib-0037" ref-type="bibr">37</xref>]. This allows assessment of surgical success and complete recovery. Both standard treatments and isotretinoin require careful attention to patient safety. Communication regarding the potential effects of isotretinoin on wound healing must be clear, and any changes to its use should be coordinated with the surgical schedule. Risk reduction involves advising patients about possible problems and recovery factors. Ultimately, these guidelines highlight the importance of personalized treatment plans. Adjustments may be necessary due to isotretinoin use, existing medical conditions, and individual patient goals to achieve optimal surgical results. An effective rhinoplasty care plan prioritizes patient safety, optimal recovery, and satisfaction with the outcomes.</p><p>In addition, Hatami et al. [<xref rid="jocd70575-bib-0020" ref-type="bibr">20</xref>], reviewed the importance of communicating with patients about the recognized risks of abnormal wound healing associated with systemic isotretinoin treatment. The authors suggest that, whenever possible, surgical treatment be put off until the effects of the retinoids subside. Given the increased need for extreme caution in patients with darker skin phototypes, this recommendation is crucial for this group.</p></sec><sec id="jocd70575-sec-0027"><label>4.6</label><title>Aesthetic Benefits and Mechanism of Action</title><p>It is well known that isotretinoin can reduce sebaceous gland activity, decrease skin thickness, and improve collagen remodeling. Silveira et al. [<xref rid="jocd70575-bib-0014" ref-type="bibr">14</xref>], and Yigit et al. [<xref rid="jocd70575-bib-0004" ref-type="bibr">4</xref>], have also conducted studies that confirm that isotretinoin reduces dermal thickness and thus is helpful in rhinoplasty when thick nasal skin often seals nasal tip definition. Isotretinoin thins the skin and reduces oil production, thereby improving long‐term surgical outcomes by enhancing postoperative visibility of nasal structures.</p></sec><sec id="jocd70575-sec-0028"><label>4.7</label><title>Safety and Considerations</title><p>Although isotretinoin offers significant benefits in optimizing rhinoplasty outcomes, especially for patients with thick or sebaceous skin, clinicians must remain vigilant about its potential limitations and side effects. Common adverse events across included studies included mucocutaneous dryness (cheilitis, dry nasal mucosa, ocular dryness) and sporadic mild elevations in liver enzymes or triglycerides, which were generally manageable with dose adjustments or symptomatic therapy. Critically, isotretinoin is strictly contraindicated in pregnant women due to its known teratogenicity; rigorous patient counseling and monitoring programs (e.g., iPLEDGE) are essential to prevent fetal exposure. No severe wound‐healing complications, keloid formation, or abnormal scarring attributable to isotretinoin were reported in the included clinical studies when proper monitoring and patient selection were used.</p><p>The effectiveness and safety of isotretinoin may vary depending on racial and ethnic skin types, especially in Fitzpatrick skin types III–V found among Middle Eastern, Asian, African, and Latin American populations with thicker, oilier skin. Such patients might benefit more from isotretinoin but also face specific risks like pigmentary changes and abnormal scarring. Personalized evaluation and careful preoperative counseling are therefore advised. Future studies should categorize participants by skin type and ethnicity to improve treatment guidelines and achieve better, fairer results.</p></sec><sec id="jocd70575-sec-0029"><label>4.8</label><title>Clinical Implications and Future Research</title><p>While our systematic review indicates isotretinoin is a promising perioperative adjunct to rhinoplasty in patients with thick nasal skin, clinicians should weigh the therapy's advantages against its inherent risks, and prefer a tailored approach based on thorough risk–benefit analysis and patient‐specific factors. Nevertheless, RCTs with further large‐scale and long‐term dimensions are needed to refine the ideal isotretinoin dosage and duration for rhinoplasty patients, the best timing (preoperative vs. postoperative initiation), potential contraindications, and long‐term skin remodeling effects [<xref rid="jocd70575-bib-0020" ref-type="bibr">20</xref>, <xref rid="jocd70575-bib-0037" ref-type="bibr">37</xref>, <xref rid="jocd70575-bib-0041" ref-type="bibr">41</xref>].</p></sec></sec><sec sec-type="conclusions" id="jocd70575-sec-0030"><label>5</label><title>Conclusion</title><p>Isotretinoin can enhance aesthetic outcomes, expedite wound healing, and reduce postoperative edema in selected rhinoplasty patients. Nonetheless, strict attention to contraindications, comprehensive monitoring, and patient education are vital for safe administration. There remains a need for large‐scale randomized trials evaluating long‐term outcomes, stratified by ethnicity and skin type, to establish refined, evidence‐based dosing and procedural protocols.</p><p>Additionally, isotretinoin use in patients conferred faster resolution of postoperative edema and better skin elasticity, which are primary indications for improvement over surgical precision and recovery. Isotretinoin was safe despite minor adverse effects such as mucosal dryness and transient cheilitis, provided dosing and monitoring were appropriate. There is a need for patient‐specific treatment plans that take into consideration individual patient risk factors and expectations.</p><p>Future research should be directed toward performing large‐scale RCTs to establish the protocols for isotretinoin administration in rhinoplasty, including the optimal dosing, duration, and timing relative to surgery. Moreover, long‐term hormonal effects on nasal skin remodeling and the safety of isotretinoin in different patient populations must be further investigated. Rhinoplasty can be refined even more by refining these strategies, which will further enhance the outcomes, lead to higher patient satisfaction, and, ultimately, a higher surgical success rate.</p></sec><sec id="jocd70575-sec-0031"><title>Author Contributions</title><p>Matin Ghazizadeh and Behrouz Barati: study conception, design, critical revision, and intellectual input. Ali Goljanian Tabrizi and Mohsen Jabbari: literature search, study selection, and quality assessment. Sina Hooshmandi: data extraction and synthesis, and manuscript drafting; All authors: final approval.</p></sec><sec id="jocd70575-sec-0033"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec id="jocd70575-sec-0034"><title>Ethics Statement</title><p>The authors have nothing to report.</p></sec><sec id="jocd70575-sec-1033"><title>Consent</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="jocd70575-sec-0035"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="jocd70575-sec-0032"><title>Acknowledgments</title><p>We appreciate all the authors of the included studies.</p></ack><sec sec-type="data-availability" id="jocd70575-sec-0037"><title>Data Availability Statement</title><p>The datasets generated and analyzed during the current study are not publicly available but are available from the corresponding author on reasonable request.</p></sec><ref-list content-type="cited-references" id="jocd70575-bibl-0001"><title>References</title><ref id="jocd70575-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jocd70575-cit-0001">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Cobo</surname>
+</string-name> and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Vitery</surname>
+</string-name>, “<article-title>Isotretinoin Use in Thick‐Skinned Rhinoplasty Patients</article-title>,” <source>Facial Plastic Surgery</source>
+<volume>32</volume>, no. <issue>6</issue> (<year>2016</year>): <fpage>656</fpage>–<lpage>661</lpage>.<pub-id pub-id-type="pmid">28033642</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0036-1596045</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jocd70575-cit-0002">
+<string-name name-style="western">
+<given-names>G. C.</given-names>
+<surname>Peck</surname>
+</string-name>, “<article-title>Rhinoplasty: External Shaving Is Invaluable in Treating Thick, Sebaceous Skin</article-title>,” <source>Aesthetic Surgery Journal</source>
+<volume>17</volume>, no. <issue>6</issue> (<year>1997</year>): <fpage>414</fpage>.<pub-id pub-id-type="pmid">19328096</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s1090-820x(97)80061-1</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jocd70575-cit-0003">
+<string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Akhavan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Pang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Morrison</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Satterwhite</surname>
+</string-name>, “<article-title>Gender Affirming Facial Surgery–Anatomy and Procedures for Facial Masculinization</article-title>,” <source>Oral and Maxillofacial Surgery Clinics of North America</source>
+<volume>36</volume>, no. <issue>2</issue> (<year>2024</year>): <fpage>221</fpage>–<lpage>236</lpage>.<pub-id pub-id-type="pmid">38458858</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.coms.2024.01.001</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jocd70575-cit-0004">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Yigit</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. T.</given-names>
+<surname>Rakici</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Seden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Manav</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Kaygisiz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Yigit</surname>
+</string-name>, “<article-title>The Impact of Isotretinoin Therapy on the Nasal Skin Thickness and Elasticity: An Ultrasonography and Elastography Based Assessment in Relation to Dose and Duration of Therapy</article-title>,” <source>Aesthetic Plastic Surgery</source>
+<volume>46</volume>, no. <issue>4</issue> (<year>2022</year>): <fpage>1760</fpage>–<lpage>1770</lpage>.<pub-id pub-id-type="pmid">34820691</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00266-021-02663-z</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jocd70575-cit-0005">
+<string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Afzalzadeh</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Alizadeh</surname>
+</string-name>, “<article-title>Oral Isotretinoin Treatment in Rhinoplasty: A Review</article-title>,” <source>World Journal of Plastic Surgery</source>
+<volume>12</volume>, no. <issue>3</issue> (<year>2023</year>): <fpage>11</fpage>–<lpage>17</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.61186/wjps.12.3.11</pub-id><pub-id pub-id-type="pmcid">PMC10788103</pub-id><pub-id pub-id-type="pmid">38226191</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jocd70575-cit-0006">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Cobo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Camacho</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Orrego</surname>
+</string-name>, “<article-title>Integrated Management of the Thick‐Skinned Rhinoplasty Patient</article-title>,” <source>Facial Plastic Surgery</source>
+<volume>34</volume>, no. <issue>1</issue> (<year>2018</year>): <fpage>3</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="pmid">29409097</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0037-1617445</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jocd70575-cit-0007">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Rastiboroujeni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bakhshaee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Afzalzadeh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Nahidi</surname>
+</string-name>, “<article-title>Topical Tretinoin in the Management of Thick‐Skinned Rhinoplasty Patients</article-title>,” <source>World Journal of Plastic Surgery</source>
+<volume>13</volume>, no. <issue>1</issue> (<year>2024</year>): <fpage>50</fpage>–<lpage>56</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.61186/wjps.13.1.50</pub-id><pub-id pub-id-type="pmcid">PMC11088733</pub-id><pub-id pub-id-type="pmid">38742028</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jocd70575-cit-0008">
+<string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Sazgar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Majlesi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shooshtari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sadeghi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Sazgar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Amali</surname>
+</string-name>, “<article-title>Oral Isotretinoin in the Treatment of Postoperative Edema in Thick‐Skinned Rhinoplasty: A Randomized Placebo‐Controlled Clinical Trial</article-title>,” <source>Aesthetic Plastic Surgery</source>
+<volume>43</volume>, no. <issue>1</issue> (<year>2019</year>): <fpage>189</fpage>–<lpage>195</lpage>.<pub-id pub-id-type="pmid">30288563</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00266-018-1252-5</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jocd70575-cit-0009">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Guyuron</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lee</surname>
+</string-name>, “<article-title>An Effective Algorithm for Management of Noses With Thick Skin</article-title>,” <source>Aesthetic Plastic Surgery</source>
+<volume>41</volume>, no. <issue>2</issue> (<year>2017</year>): <fpage>381</fpage>–<lpage>387</lpage>.<pub-id pub-id-type="pmid">28127662</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00266-017-0779-1</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jocd70575-cit-0010">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Moher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Liberati</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tetzlaff</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. G.</given-names>
+<surname>Altman</surname>
+</string-name>, “<article-title>Preferred Reporting Items for Systematic Reviews and Meta‐Analyses: The PRISMA Statement</article-title>,” <source>BMJ (Clinical Research Ed.)</source>
+<volume>339</volume> (<year>2009</year>): <fpage>b2535</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.b2535</pub-id><pub-id pub-id-type="pmcid">PMC2714657</pub-id><pub-id pub-id-type="pmid">19622551</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jocd70575-cit-0011">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Baser</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dev</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mukhopadhyay</surname>
+</string-name>, “<article-title>A Comprehensive Approach to Rhinoplasty for Thick‐Skinned Patients</article-title>,” <source>Journal of Laryngology and Otology</source>
+<volume>138</volume>, no. <issue>5</issue> (<year>2024</year>): <fpage>512</fpage>–<lpage>519</lpage>.<pub-id pub-id-type="pmid">38057968</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0022215123002220</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jocd70575-cit-0012">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gold</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Horvath</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Zaenglein</surname>
+</string-name>, “<article-title>Emergency Contraception for Patients Taking Isotretinoin</article-title>,” <source>JAMA Dermatology</source>
+<volume>160</volume>, no. <issue>5</issue> (<year>2024</year>): <fpage>487</fpage>–<lpage>488</lpage>.<pub-id pub-id-type="pmid">38568679</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamadermatol.2024.0189</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jocd70575-cit-0013">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pozzi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Fàdel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bolletta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Cuomo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. W.</given-names>
+<surname>Roxo</surname>
+</string-name>, “<article-title>Ethnic Rhinoplasty: Preliminary Results of Our Technique in the Pursuit of the Harmonious Nose</article-title>,” <source>Journal of Plastic, Reconstructive and Aesthetic Surgery</source>
+<volume>87</volume> (<year>2023</year>): <fpage>135</fpage>–<lpage>146</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bjps.2023.09.036</pub-id><pub-id pub-id-type="pmid">37839388</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jocd70575-cit-0014">
+<string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Silveira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Azulay‐Abulafia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. O.</given-names>
+<surname>Barcaui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Silva</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. C. W.</given-names>
+<surname>Roxo</surname>
+</string-name>, “<article-title>Analysis of the Use of Isotretinoin as an Adjuvant in Rhinoplasty</article-title>,” <source>International Journal of Dermatology</source>
+<volume>63</volume>, no. <issue>2</issue> (<year>2024</year>): <fpage>224</fpage>–<lpage>231</lpage>.<pub-id pub-id-type="pmid">38018283</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/ijd.16924</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jocd70575-cit-0015">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yahyavi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Jahandideh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Izadi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Paknejad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Kordbache</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Taherzade</surname>
+</string-name>, “<article-title>Analysis of the Effects of Isotretinoin on Rhinoplasty Patients</article-title>,” <source>Aesthetic Surgery Journal</source>
+<volume>40</volume>, no. <issue>12</issue> (<year>2020</year>): <fpage>NP657</fpage>–<lpage>NP665</lpage>.<pub-id pub-id-type="pmid">32756944</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/asj/sjaa219</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jocd70575-cit-0016">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Dogan</surname>
+</string-name>, “<article-title>Possible Isotretinoin‐Induced Keloids in a Patient With Behçet's Disease</article-title>,” <source>Clinical and Experimental Dermatology</source>
+<volume>31</volume>, no. <issue>4</issue> (<year>2006</year>): <fpage>535</fpage>–<lpage>537</lpage>.<pub-id pub-id-type="pmid">16716157</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2230.2006.02140.x</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0017"><label>17</label><mixed-citation publication-type="book" id="jocd70575-cit-0017">
+<collab collab-type="authors">Handbook AM</collab>
+, <source>Australian Medicines Handbook Pty Ltd</source> (<publisher-name>Australian Medicines Handbook Pty Ltd</publisher-name>, <year>2012</year>).</mixed-citation></ref><ref id="jocd70575-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jocd70575-cit-0018">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Layton</surname>
+</string-name>, “<article-title>The Use of Isotretinoin in Acne</article-title>,” <source>Dermato‐Endocrinology</source>
+<volume>1</volume>, no. <issue>3</issue> (<year>2009</year>): <fpage>162</fpage>–<lpage>169</lpage>.<pub-id pub-id-type="pmid">20436884</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4161/derm.1.3.9364</pub-id><pub-id pub-id-type="pmcid">PMC2835909</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jocd70575-cit-0019">
+<string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Greydanus</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Azmeh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Cabral</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Dickson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Patel</surname>
+</string-name>, “<article-title>Acne in the First Three Decades of Life: An Update of a Disorder With Profound Implications for All Decades of Life</article-title>,” <source>Disease‐a‐Month</source>
+<volume>67</volume>, no. <issue>4</issue> (<year>2021</year>): <elocation-id>101103</elocation-id>.<pub-id pub-id-type="pmid">33041056</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.disamonth.2020.101103</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jocd70575-cit-0020">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Hatami</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Balighi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. N.</given-names>
+<surname>Asl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Goodarzi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Aryanian</surname>
+</string-name>, “<article-title>Isotretinoin and Timing of Procedural Interventions: Clinical Implications and Practical Points</article-title>,” <source>Journal of Cosmetic Dermatology</source>
+<volume>22</volume>, no. <issue>8</issue> (<year>2023</year>): <fpage>2146</fpage>–<lpage>2149</lpage>.<pub-id pub-id-type="pmid">37326142</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jocd.15874</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jocd70575-cit-0021">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Rubenstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Roenigk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Stegman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. W.</given-names>
+<surname>Hanke</surname>
+</string-name>, “<article-title>Atypical Keloids After Dermabrasion of Patients Taking Isotretinoin</article-title>,” <source>Journal of the American Academy of Dermatology</source>
+<volume>15</volume>, no. <issue>2</issue> (<year>1986</year>): <fpage>280</fpage>–<lpage>285</lpage>.<pub-id pub-id-type="pmid">3018052</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0190-9622(86)70167-9</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jocd70575-cit-0022">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zachariae</surname>
+</string-name>, “<article-title>Delayed Wound Healing and Keloid Formation Following Argon Laser Treatment or Dermabrasion During Isotretinoin Treatment</article-title>,” <source>British Journal of Dermatology</source>
+<volume>118</volume>, no. <issue>5</issue> (<year>1988</year>): <fpage>703</fpage>–<lpage>706</lpage>.<pub-id pub-id-type="pmid">2969261</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2133.1988.tb02574.x</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jocd70575-cit-0023">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Fei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bilal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Qamar</surname>
+</string-name>, et al., “<article-title>Nano‐Remediation Technologies for the Sustainable Mitigation of Persistent Organic Pollutants</article-title>,” <source>Environmental Research</source>
+<volume>211</volume> (<year>2022</year>): <elocation-id>113060</elocation-id>.<pub-id pub-id-type="pmid">35283076</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.envres.2022.113060</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jocd70575-cit-0024">
+<string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Wishart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. D.</given-names>
+<surname>Feunang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Guo</surname>
+</string-name>, et al., “<article-title>DrugBank 5.0: A Major Update to the DrugBank Database for 2018</article-title>,” <source>Nucleic Acids Research</source>
+<volume>46</volume>, no. <issue>D1</issue> (<year>2018</year>): <fpage>D1074</fpage>–<lpage>D1082</lpage>.<pub-id pub-id-type="pmid">29126136</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkx1037</pub-id><pub-id pub-id-type="pmcid">PMC5753335</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0025"><label>25</label><mixed-citation publication-type="miscellaneous" id="jocd70575-cit-0025">
+<article-title>“iPLEDGE REMS Committed to Pregnancy Prevention [Internet],”</article-title> (<year>2021</year>), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://ipledgeprogram.com/#Main" ext-link-type="uri">https://ipledgeprogram.com/#Main</ext-link>.</mixed-citation></ref><ref id="jocd70575-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jocd70575-cit-0026">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Michelle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ekelem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. T.</given-names>
+<surname>Sung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Rojek</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Mesinkovska</surname>
+</string-name>, “<article-title>Oral Isotretinoin for the Treatment of Dermatologic Conditions Other Than Acne: A Systematic Review and Discussion of Future Directions</article-title>,” <source>Archives of Dermatological Research</source>
+<volume>313</volume>, no. <issue>6</issue> (<year>2021</year>): <fpage>391</fpage>–<lpage>430</lpage>.<pub-id pub-id-type="pmid">33151346</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00403-020-02152-4</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jocd70575-cit-0027">
+<string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Patrocinio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. G.</given-names>
+<surname>Patrocinio</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Patrocinio</surname>
+</string-name>, “<article-title>Approach for Rhinoplasty in African Descendants</article-title>,” <source>Facial Plastic Surgery Clinics of North America</source>
+<volume>29</volume>, no. <issue>4</issue> (<year>2021</year>): <fpage>575</fpage>–<lpage>588</lpage>.<pub-id pub-id-type="pmid">34579839</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.fsc.2021.06.008</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jocd70575-cit-0028">
+<string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>McDonald</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shelley</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Alavi</surname>
+</string-name>, “<article-title>A Systematic Review on Oral Isotretinoin Therapy and Clinically Observable Wound Healing in Acne Patients</article-title>,” <source>Journal of Cutaneous Medicine and Surgery</source>
+<volume>21</volume>, no. <issue>4</issue> (<year>2017</year>): <fpage>325</fpage>–<lpage>333</lpage>.<pub-id pub-id-type="pmid">28362520</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1203475417701419</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jocd70575-cit-0029">
+<string-name name-style="western">
+<given-names>L. K.</given-names>
+<surname>Spring</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Krakowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alam</surname>
+</string-name>, et al., “<article-title>Isotretinoin and Timing of Procedural Interventions: A Systematic Review With Consensus Recommendations</article-title>,” <source>JAMA Dermatology</source>
+<volume>153</volume>, no. <issue>8</issue> (<year>2017</year>): <fpage>802</fpage>–<lpage>809</lpage>.<pub-id pub-id-type="pmid">28658462</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamadermatol.2017.2077</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jocd70575-cit-0030">
+<string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Larson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Flugstad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>O'Connor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Kluesner</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Plaza</surname>
+</string-name>, “<article-title>Does Systemic Isotretinoin Inhibit Healing in a Porcine Wound Model?</article-title>,” <source>Aesthetic Surgery Journal</source>
+<volume>32</volume>, no. <issue>8</issue> (<year>2012</year>): <fpage>989</fpage>–<lpage>998</lpage>.<pub-id pub-id-type="pmid">23110930</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1090820X12462383</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jocd70575-cit-0031">
+<string-name name-style="western">
+<given-names>B. C.</given-names>
+<surname>Allen</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Rhee</surname>
+</string-name>, “<article-title>Complications Associated With Isotretinoin Use After Rhinoplasty</article-title>,” <source>Aesthetic Plastic Surgery</source>
+<volume>29</volume>, no. <issue>2</issue> (<year>2005</year>): <fpage>102</fpage>–<lpage>106</lpage>.<pub-id pub-id-type="pmid">15803349</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00266-004-0041-5</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jocd70575-cit-0032">
+<string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>McDonald</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shelley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Pierscianowski</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Alavi</surname>
+</string-name>, “<article-title>Challenging the Cosmetic Procedural Delay Following Oral Isotretinoin Therapy</article-title>,” <source>Journal of Cosmetic and Laser Therapy</source>
+<volume>21</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>58</fpage>–<lpage>60</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/14764172.2018.1444775</pub-id><pub-id pub-id-type="pmid">29488816</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jocd70575-cit-0033">
+<string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Honigman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Phillips</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Castle</surname>
+</string-name>, “<article-title>A Review of Psychosocial Outcomes for Patients Seeking Cosmetic Surgery</article-title>,” <source>Plastic and Reconstructive Surgery</source>
+<volume>113</volume>, no. <issue>4</issue> (<year>2004</year>): <fpage>1229</fpage>–<lpage>1237</lpage>.<pub-id pub-id-type="pmid">15083026</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/01.PRS.0000110214.88868.CA</pub-id><pub-id pub-id-type="pmcid">PMC1762095</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jocd70575-cit-0034">
+<string-name name-style="western">
+<given-names>S. G.</given-names>
+<surname>Guven</surname>
+</string-name> and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Gorgulu</surname>
+</string-name>, “<article-title>The Impact of Preoperative Psychological Characteristics on Postoperative Satisfaction and Quality of Life in Patients Undergoing Septoplasty and Inferior Turbinate Ablation Surgery</article-title>,” <source>European Archives of Oto‐Rhino‐Laryngology</source>
+<volume>279</volume>, no. <issue>8</issue> (<year>2022</year>): <fpage>4007</fpage>–<lpage>4015</lpage>.<pub-id pub-id-type="pmid">35122128</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00405-022-07286-x</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jocd70575-cit-0035">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sahraian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Janipour</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tarjan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zareizadeh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Habibi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Babaei</surname>
+</string-name>, “<article-title>Body Dysmorphic and Narcissistic Personality Disorder in Cosmetic Rhinoplasty Candidates</article-title>,” <source>Aesthetic Plastic Surgery</source>
+<volume>46</volume>, no. <issue>1</issue> (<year>2022</year>): <fpage>332</fpage>–<lpage>337</lpage>.<pub-id pub-id-type="pmid">34820690</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00266-021-02603-x</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jocd70575-cit-0036">
+<string-name name-style="western">
+<given-names>T. V. F.</given-names>
+<surname>Ferreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L. C.</given-names>
+<surname>Fernandes</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Espósito</surname>
+</string-name>, “<article-title>Importance of Psychological Follow‐Up in Rhinoplasty</article-title>,” <source>Brazilian Journal of Otorhinolaryngology</source>
+<volume>91</volume>, no. <issue>1</issue> (<year>2025</year>): <elocation-id>101498</elocation-id>.<pub-id pub-id-type="pmid">39332083</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bjorl.2024.101498</pub-id><pub-id pub-id-type="pmcid">PMC11470162</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jocd70575-cit-0037">
+<string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Ferreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. T. P.</given-names>
+<surname>Regis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. A. M.</given-names>
+<surname>Lopes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Massara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. L. D. O.</given-names>
+<surname>Neves</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. C. P. D.</given-names>
+<surname>Campos</surname>
+</string-name>, “<article-title>The Use of Isotretinoin in the Postoperative Period of Rhinoplasty in Patients With Thick Skin</article-title>,” <source>Revista Brasileira de Cirurgia Plástica (RBCP) – Brazilian Journal of Plastic Sugery</source>
+<volume>39</volume> (<year>2024</year>): <elocation-id>e0781</elocation-id>.</mixed-citation></ref><ref id="jocd70575-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jocd70575-cit-0038">
+<string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Ishii</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. T.</given-names>
+<surname>Tollefson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Basura</surname>
+</string-name>, et al., “<article-title>Clinical Practice Guideline: Improving Nasal Form and Function After Rhinoplasty</article-title>,” <source>Otolaryngology‐Head and Neck Surgery</source>
+<volume>156</volume> (<year>2017</year>): <fpage>S1</fpage>–<lpage>S30</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0194599816683153</pub-id><pub-id pub-id-type="pmid">28145823</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jocd70575-cit-0039">
+<string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Bratzler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. P.</given-names>
+<surname>Dellinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Olsen</surname>
+</string-name>, et al., “<article-title>Clinical Practice Guidelines for Antimicrobial Prophylaxis in Surgery</article-title>,” <source>American Journal of Health‐System Pharmacy</source>
+<volume>70</volume>, no. <issue>3</issue> (<year>2013</year>): <fpage>195</fpage>–<lpage>283</lpage>.<pub-id pub-id-type="pmid">23327981</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2146/ajhp120568</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="jocd70575-cit-0040">
+<string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Reidy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Saatee</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. D.</given-names>
+<surname>Collard</surname>
+</string-name>, “<article-title>Perioperative Steroid Management: Approaches Based on Current Evidence</article-title>,” <source>Anesthesiology</source>
+<volume>127</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>166</fpage>–<lpage>172</lpage>.<pub-id pub-id-type="pmid">28452806</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/ALN.0000000000001659</pub-id></mixed-citation></ref><ref id="jocd70575-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="jocd70575-cit-0041">
+<string-name name-style="western">
+<given-names>C. K.</given-names>
+<surname>Kandathil</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rossi‐Meyer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Saltychev</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Most</surname>
+</string-name>, “<article-title>Effectiveness of Isotretinoin Administration in Rhinoplasty: A Systematic Review</article-title>,” <source>Facial Plastic Surgery and Aesthetic Medicine</source>
+<volume>27</volume> (<year>2025</year>): <fpage>387</fpage>–<lpage>396</lpage>.<pub-id pub-id-type="pmid">39836149</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/fpsam.2024.0229</pub-id></mixed-citation></ref></ref-list></back></article>

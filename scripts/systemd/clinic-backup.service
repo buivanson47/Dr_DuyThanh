@@ -1,0 +1,7 @@
+[Unit]
+Description=Sao lưu mã hoá DB và tệp phòng khám
+
+[Service]
+Type=oneshot
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=/bin/bash %h/dr_duythanh/scripts/backup.sh

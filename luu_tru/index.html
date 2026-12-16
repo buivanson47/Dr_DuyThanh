@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HCOS · Hệ điều hành phòng khám BS. Hoàng Duy Thanh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#12513B;
+  --forest-2:#1C7A57;
+  --forest-3:#2F9B71;
+  --mint:#DDEDE4;
+  --mint-2:#F0F6F2;
+  --amber:#F2711C;
+  --amber-soft:#FFF1E6;
+  --ink:#0D2019;
+  --ink-2:#405A50;
+  --ink-3:#7C948B;
+  --mist:#EDF1EE;
+  --paper:#FFFFFF;
+  --line:#E2E9E5;
+  --danger:#D64545;
+  --danger-soft:#FDECEC;
+  --radius:16px;
+  --shadow:0 1px 2px rgba(13,32,25,.05), 0 8px 24px -14px rgba(13,32,25,.18);
+  --sans:"Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--sans);
+  background:var(--mist);
+  color:var(--ink);
+  font-size:15px;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+button{font-family:inherit;font-size:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-radius:6px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.eyebrow{
+  font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;
+}
+
+/* ---------- Khung ---------- */
+.shell{min-height:100vh}
+.rail{display:none}
+.main{padding-bottom:96px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+
+/* ---------- Thanh trên ---------- */
+.topbar{background:var(--forest);color:#fff;padding:14px 0 42px;position:relative;z-index:1}
+.topbar-in{display:flex;align-items:center;gap:12px}
+.mark{
+  width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);
+  display:grid;place-items:center;font-weight:800;font-size:13px;letter-spacing:.02em;flex:none;
+}
+.topbar h1{font-size:15px;margin:0;font-weight:700;letter-spacing:-.01em}
+.topbar p{margin:1px 0 0;font-size:12.5px;color:rgba(255,255,255,.72)}
+.bell{margin-left:auto;position:relative;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.12);display:grid;place-items:center;flex:none}
+.bell span{
+  position:absolute;top:5px;right:5px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--amber);
+  font-family:var(--mono);font-size:10px;font-weight:600;display:grid;place-items:center;
+}
+.searchbar{
+  margin-top:14px;background:#fff;border-radius:24px;display:flex;align-items:center;gap:10px;
+  padding:11px 16px;color:var(--ink-3);
+}
+.searchbar input{border:none;outline:none;flex:1;background:none;font-size:14.5px}
+.searchbar input::placeholder{color:var(--ink-3)}
+
+/* ---------- Thẻ ---------- */
+.card{background:var(--paper);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-bottom:12px}
+.card-h{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
+.card-h h2{font-size:16px;margin:0;font-weight:700;letter-spacing:-.01em}
+.card-h .link{margin-left:auto;font-size:13px;color:var(--forest-2);font-weight:600}
+.sub{color:var(--ink-2);font-size:13.5px;margin:0 0 12px}
+
+/* ---------- Chỉ số ---------- */
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:-28px 0 12px;position:relative;z-index:2}
+.kpis.flat{margin-top:14px}
+.kpi{background:var(--paper);border-radius:14px;padding:13px 14px;box-shadow:var(--shadow)}
+.kpi .n{font-family:var(--mono);font-size:25px;font-weight:600;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.kpi .d{font-size:12px;margin-top:6px;color:var(--forest-2);font-weight:500}
+.kpi.alert{background:var(--danger-soft)}
+.kpi.alert .n,.kpi.alert .d{color:var(--danger)}
+
+/* ---------- Phễu (điểm nhấn) ---------- */
+.funnel{display:flex;flex-direction:column;gap:7px}
+.stage{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:0}
+.stage .bar{
+  height:34px;border-radius:8px;display:flex;align-items:center;padding:0 10px;color:#fff;
+  font-family:var(--mono);font-size:13px;font-weight:600;min-width:44px;
+  transition:width .7s cubic-bezier(.22,1,.36,1), filter .15s;
+  width:var(--w);
+}
+.stage:hover .bar{filter:brightness(1.08)}
+.stage .nm{font-size:13px;font-weight:600;white-space:nowrap}
+.stage .leak{margin-left:auto;font-size:12px;font-weight:500;color:var(--danger);white-space:nowrap}
+.stage .leak.ok{color:var(--ink-3)}
+
+/* ---------- Lưới module ---------- */
+.grid5{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.mod{display:flex;flex-direction:column;align-items:center;gap:7px;padding:10px 2px;border-radius:14px}
+.mod:hover{background:var(--mint-2)}
+.mod .ic{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--mint);color:var(--forest);flex:none}
+.mod .ic.o{background:var(--amber-soft);color:var(--amber)}
+.mod span{font-size:11.5px;text-align:center;line-height:1.3;color:var(--ink-2);font-weight:500}
+
+/* ---------- Danh sách việc ---------- */
+.task{display:flex;gap:11px;padding:12px 0;border-top:1px solid var(--line)}
+.task:first-of-type{border-top:none;padding-top:2px}
+.dot{width:9px;height:9px;border-radius:50%;margin-top:6px;flex:none;background:var(--forest-3)}
+.dot.late{background:var(--danger)}
+.dot.warn{background:var(--amber)}
+.task .b{flex:1;min-width:0}
+.task .t1{font-size:14px;font-weight:600}
+.task .t2{font-size:12.5px;color:var(--ink-2);margin-top:2px}
+.btn{
+  border-radius:10px;padding:8px 13px;font-size:13px;font-weight:600;white-space:nowrap;
+  background:var(--forest);color:#fff;transition:transform .1s,opacity .15s;
+}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:var(--mint);color:var(--forest)}
+.btn.amber{background:var(--amber)}
+.btn.line{background:none;border:1.2px solid var(--line);color:var(--ink-2)}
+.btn.sm{padding:6px 11px;font-size:12.5px}
+.btn.full{width:100%;padding:13px;font-size:15px;border-radius:12px;display:block;text-align:center}
+.btn[disabled]{opacity:.45;pointer-events:none}
+
+/* ---------- Chip lọc ---------- */
+.chips{display:flex;gap:7px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font-size:13px;
+  white-space:nowrap;color:var(--ink-2);font-weight:500;
+}
+.chip.on{background:var(--forest);border-color:var(--forest);color:#fff}
+
+/* ---------- Khách hàng ---------- */
+.lead{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:13px 0;border-top:1px solid var(--line)}
+.lead:first-child{border-top:none}
+.av{
+  width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:var(--mint);color:var(--forest);font-weight:700;font-size:14px;
+}
+.lead .n{font-size:14.5px;font-weight:600}
+.lead .m{font-size:12.5px;color:var(--ink-2);margin-top:2px}
+.lead .r{margin-left:auto;text-align:right;flex:none}
+.tag{
+  display:inline-block;font-size:11.5px;letter-spacing:.01em;
+  padding:3px 8px;border-radius:6px;background:var(--mint);color:var(--forest);font-weight:600;
+}
+.tag.o{background:var(--amber-soft);color:var(--amber)}
+.tag.r{background:var(--danger-soft);color:var(--danger)}
+.tag.g{background:#E7F3EC;color:var(--forest-2)}
+.tag.n{background:#EFF1F0;color:var(--ink-2)}
+.late-txt{font-size:12px;font-weight:500;color:var(--danger);margin-top:5px}
+
+/* ---------- Lịch hẹn ---------- */
+.appt{display:flex;gap:12px;padding:13px 0;border-top:1px solid var(--line)}
+.appt:first-child{border-top:none}
+.appt .tm{font-family:var(--mono);font-size:14px;font-weight:600;width:46px;flex:none;padding-top:1px}
+.appt .body{flex:1;min-width:0}
+.appt .acts{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}
+
+/* ---------- Nhân sự ---------- */
+.bar-track{height:7px;border-radius:4px;background:var(--mist);overflow:hidden;margin-top:7px}
+.bar-fill{height:100%;border-radius:4px;background:var(--forest-3);transition:width .6s ease}
+.bar-fill.low{background:var(--amber)}
+.bar-fill.bad{background:var(--danger)}
+.row{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;padding:9px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:none}
+.row b{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+
+/* ---------- Biểu đồ cột ---------- */
+.cols{display:flex;align-items:flex-end;gap:8px;height:112px;margin-top:6px}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
+.col i{width:100%;border-radius:6px 6px 2px 2px;background:var(--forest-3);display:block;transition:height .7s cubic-bezier(.22,1,.36,1)}
+.col i.hi{background:var(--forest)}
+.col span{font-family:var(--mono);font-size:10.5px;color:var(--ink-3)}
+
+/* ---------- Bảng lộ trình ---------- */
+.phase{display:flex;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.phase:first-of-type{border-top:none;padding-top:0}
+.phase .num{
+  font-size:11.5px;font-weight:700;color:var(--forest-2);
+  width:62px;flex:none;padding-top:3px;letter-spacing:.04em;
+}
+.phase h3{font-size:14.5px;margin:0 0 3px;font-weight:700}
+.phase p{margin:0;font-size:13px;color:var(--ink-2)}
+.check{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line);width:100%;text-align:left}
+.check:first-of-type{border-top:none}
+.box{
+  width:21px;height:21px;border-radius:6px;border:1.5px solid var(--line);flex:none;margin-top:1px;
+  display:grid;place-items:center;color:#fff;font-size:12px;transition:.15s;
+}
+.box.on{background:var(--forest-2);border-color:var(--forest-2)}
+.check.done .ct{color:var(--ink-3);text-decoration:line-through}
+.ct{font-size:13.5px}
+
+/* ---------- Tấm trượt ---------- */
+.scrim{position:fixed;inset:0;background:rgba(13,32,25,.5);opacity:0;pointer-events:none;transition:.22s;z-index:40}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{
+  position:fixed;left:0;right:0;bottom:0;background:var(--paper);z-index:41;
+  border-radius:22px 22px 0 0;max-height:88vh;overflow-y:auto;
+  transform:translateY(101%);transition:transform .28s cubic-bezier(.22,1,.36,1);
+  padding:8px 16px calc(24px + env(safe-area-inset-bottom));
+}
+.sheet.on{transform:translateY(0)}
+.handle{width:38px;height:4px;border-radius:2px;background:var(--line);margin:6px auto 14px}
+.sheet h2{font-size:18px;margin:0 0 4px;letter-spacing:-.02em}
+
+/* ---------- Ô nhập ---------- */
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12.5px;font-weight:600;color:var(--ink-2);margin-bottom:5px}
+.field input,.field select,.field textarea{
+  width:100%;padding:11px 13px;border:1.2px solid var(--line);border-radius:11px;
+  background:var(--mint-2);outline:none;font-size:14.5px;
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--forest-2);background:#fff}
+.field textarea{resize:vertical;min-height:78px}
+
+/* ---------- Dòng thời gian ---------- */
+.tl{position:relative;padding-left:20px;margin-top:4px}
+.tl::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1.5px;background:var(--line)}
+.tl-i{position:relative;padding:7px 0}
+.tl-i::before{content:"";position:absolute;left:-19px;top:13px;width:9px;height:9px;border-radius:50%;background:var(--forest-3);border:2px solid #fff}
+.tl-i .d{font-size:12px;color:var(--ink-3);font-weight:500}
+.tl-i .x{font-size:13.5px}
+
+/* ---------- Trợ lý ---------- */
+.ai-out{
+  background:var(--mint-2);border:1px solid var(--line);border-radius:12px;padding:13px;
+  font-size:14px;white-space:pre-wrap;margin-top:10px;line-height:1.55;
+}
+.ai-pill{border:1px solid var(--line);background:#fff;border-radius:12px;padding:11px 13px;text-align:left;font-size:13.5px;width:100%;margin-bottom:7px;display:flex;gap:9px;align-items:center}
+.ai-pill:hover{border-color:var(--forest-2);background:var(--mint-2)}
+.spin{display:inline-block;width:13px;height:13px;border:2px solid var(--line);border-top-color:var(--forest-2);border-radius:50%;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+/* ---------- Điều hướng dưới ---------- */
+.tabbar{
+  position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);
+  display:grid;grid-template-columns:repeat(5,1fr);z-index:30;
+  padding-bottom:env(safe-area-inset-bottom);
+}
+.tab{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;color:var(--ink-3);font-size:10.5px;font-weight:500}
+.tab.on{color:var(--forest)}
+.tab.on .tb{font-weight:600}
+.tab i{position:relative;display:block;line-height:0}
+.tab i em{position:absolute;top:-3px;right:-7px;background:var(--amber);color:#fff;font-family:var(--mono);font-size:9px;font-style:normal;min-width:15px;height:15px;border-radius:8px;display:grid;place-items:center;padding:0 3px}
+
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,14px);background:var(--ink);color:#fff;
+  padding:11px 17px;border-radius:12px;font-size:13.5px;z-index:60;opacity:0;pointer-events:none;transition:.22s;
+  max-width:88vw;text-align:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.4);
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.empty{text-align:center;padding:34px 16px;color:var(--ink-3)}
+.empty p{font-size:14px;margin:12px 0 16px;color:var(--ink-2);font-weight:600}
+.note{font-size:12.5px;color:var(--ink-3);line-height:1.5}
+.split{display:grid;gap:12px}
+
+@media (min-width:900px){
+  .shell{display:grid;grid-template-columns:250px 1fr}
+  .rail{
+    display:block;background:var(--forest);color:#fff;min-height:100vh;position:sticky;top:0;
+    padding:20px 12px;align-self:start;height:100vh;overflow-y:auto;
+  }
+  .rail .brand{display:flex;gap:11px;align-items:center;padding:0 8px 20px}
+  .rail .brand h1{font-size:14px;margin:0}
+  .rail .brand p{margin:1px 0 0;font-size:11.5px;color:rgba(255,255,255,.6)}
+  .rlink{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:11px;width:100%;text-align:left;font-size:13.5px;color:rgba(255,255,255,.78);font-weight:500}
+  .rlink:hover{background:rgba(255,255,255,.09);color:#fff}
+  .rlink.on{background:#fff;color:var(--forest);font-weight:600}
+  .rlink em{margin-left:auto;background:var(--amber);color:#fff;font-style:normal;font-family:var(--mono);font-size:10px;padding:1px 6px;border-radius:7px}
+  .rail .sep{height:1px;background:rgba(255,255,255,.14);margin:12px 8px}
+  .tabbar{display:none}
+  .main{padding-bottom:40px}
+  .kpis{grid-template-columns:repeat(4,1fr)}
+  .split{grid-template-columns:1fr 1fr}
+  .sheet{
+    left:50%;right:auto;bottom:auto;top:50%;transform:translate(-50%,-46%) scale(.98);
+    width:min(560px,92vw);border-radius:18px;max-height:86vh;opacity:0;
+  }
+  .sheet.on{transform:translate(-50%,-50%) scale(1);opacity:1}
+  .handle{display:none}
+  .toast{bottom:32px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms !important;animation-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+
+<div class="shell">
+  <!-- Thanh bên (máy tính) -->
+  <nav class="rail" id="rail"></nav>
+
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="wrap" id="view"></div>
+  </div>
+</div>
+
+<nav class="tabbar" id="tabbar"></nav>
+<div class="scrim" id="scrim"></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true"></section>
+<div class="toast" id="toast"></div>
+
+<script>
+/* =========================================================
+   HCOS — Hệ điều hành quản trị phòng khám
+   Bản pilot #01 · Phòng khám BS. Hoàng Duy Thanh
+   ========================================================= */
+
+const ICON = {
+  dash:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>',
+  crm:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20"/><circle cx="9" cy="7" r="3.2"/><path d="M17 11.5a3 3 0 1 0-2-5.3M22 20v-1.5a4 4 0 0 0-3-3.8"/></svg>',
+  cal:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg>',
+  care:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 5.6a4.7 4.7 0 0 0-6.7 0L12 7.1l-1.5-1.5a4.7 4.7 0 1 0-6.7 6.7l1.5 1.5L12 20.5l6.7-6.7 1.5-1.5a4.7 4.7 0 0 0 0-6.7z"/></svg>',
+  more:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>',
+  team:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20v-1a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v1"/><circle cx="9" cy="7.5" r="3.4"/><path d="M17.5 14.5a3.5 3.5 0 0 1 3.5 3.5v2"/><circle cx="17.5" cy="8" r="2.6"/></svg>',
+  money:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12.5" rx="2.5"/><circle cx="12" cy="12.2" r="2.6"/><path d="M6 12.2h.01M18 12.2h.01"/></svg>',
+  media:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z"/><path d="M16 10.5l4-2.4v7.8l-4-2.4"/></svg>',
+  ai:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z"/><path d="M18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>',
+  sop:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A2 2 0 0 1 6 2.5h12v19H6a2 2 0 0 1-2-2z"/><path d="M8 7h7M8 11h7M8 15h4"/></svg>',
+  map:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.5L3.5 5.8v14.7L9 18.2l6 2.3 5.5-2.3V3.5L15 5.8z"/><path d="M9 3.5v14.7M15 5.8v14.7"/></svg>',
+  bell:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8.5a6 6 0 1 0-12 0c0 6-2.5 7.5-2.5 7.5h17S18 14.5 18 8.5"/><path d="M13.7 20a2 2 0 0 1-3.4 0"/></svg>',
+  search:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+  alert:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4M12 17h.01"/></svg>',
+  add:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>'
+};
+
+/* ---------- Dữ liệu mẫu (thay bằng dữ liệu thật khi triển khai) ---------- */
+const STAGES = [
+  {id:'moi',    nm:'Khách mới',      c:'#2F9B71'},
+  {id:'lienhe', nm:'Đã liên hệ',     c:'#1C7A57'},
+  {id:'hen',    nm:'Đã đặt lịch',    c:'#12513B'},
+  {id:'kham',   nm:'Đã đến khám',    c:'#0E4232'},
+  {id:'dv',     nm:'Dùng dịch vụ',   c:'#B8531A'},
+  {id:'tai',    nm:'Tái khám',       c:'#F2711C'}
+];
+const SRC = ['Facebook','TikTok','Zalo OA','Hotline','Giới thiệu','Khách vãng lai'];
+
+const DB = {
+  clinic:{ name:'Phòng khám BS. Hoàng Duy Thanh', branch:'321–323 Cầu Giấy, P. Dịch Vọng, Hà Nội' },
+  staff:[
+    {id:'s1', nm:'Ngô Thu Hà',      role:'Lễ tân · Tiếp nhận khách', cost:9.5,  kpi:[{k:'Khách tiếp nhận',v:128,t:120},{k:'Phản hồi dưới 15 phút',v:82,t:95,pct:true},{k:'Chuyển sang đặt lịch',v:61,t:70,pct:true}], check:6, checkT:8},
+    {id:'s2', nm:'Trần Minh Quân',  role:'Chăm sóc khách hàng',      cost:8.5,  kpi:[{k:'Việc chăm sóc đúng hạn',v:74,t:95,pct:true},{k:'Khách quay lại buổi 2',v:58,t:75,pct:true},{k:'Đánh giá 5 sao',v:22,t:30}], check:4, checkT:8},
+    {id:'s3', nm:'Lê Bảo Ngọc',     role:'Truyền thông · Nội dung',  cost:12,   kpi:[{k:'Video đăng trong tháng',v:9,t:16},{k:'Khách hỏi từ kênh',v:186,t:200},{k:'Chi phí mỗi khách hỏi',v:64,t:80}], check:5, checkT:7},
+    {id:'s4', nm:'Phạm Hải Yến',    role:'Điều dưỡng · Kỹ thuật viên', cost:10, kpi:[{k:'Buổi dịch vụ thực hiện',v:143,t:140},{k:'Hồ sơ ghi đủ sau buổi',v:88,t:100,pct:true},{k:'Khách phàn nàn',v:1,t:0}], check:7, checkT:7},
+    {id:'s5', nm:'Hoàng Duy Khang', role:'Quản lý vận hành (kế nghiệp)', cost:0, kpi:[{k:'Quy trình đã tiếp nhận',v:5,t:12},{k:'Buổi đi cùng bác sĩ',v:8,t:8},{k:'Báo cáo tự làm',v:3,t:8}], check:3, checkT:9}
+  ],
+  services:[
+    'Triệt lông nách (1 buổi)','Lấy mụn chuẩn y khoa','Laser trẻ hóa da','Peel da hóa học',
+    'Điều trị nám','Tiêm meso căng bóng','Điều trị sẹo rỗ','Khám da tổng quát'
+  ],
+  leads:[
+    {id:'L-2418', nm:'Nguyễn Thu Trang', ph:'0912 34• •••', src:'TikTok',    stage:'moi',    own:'Ngô Thu Hà',     svc:'Điều trị nám',            wait:186, note:'Nhắn hỏi giá liệu trình nám sau khi xem video của bác sĩ.', log:[['Hôm nay 20:12','Khách nhắn tin qua TikTok, chưa ai phản hồi']]},
+    {id:'L-2417', nm:'Đỗ Hải Anh',       ph:'0987 65• •••', src:'Facebook',  stage:'moi',    own:'Chưa phân',      svc:'Triệt lông nách (1 buổi)', wait:94,  note:'Hỏi khuyến mãi tháng 8, chưa để lại lịch mong muốn.', log:[['Hôm nay 21:44','Bình luận bài viết, đã ẩn số điện thoại']]},
+    {id:'L-2415', nm:'Vũ Minh Châu',     ph:'0903 11• •••', src:'Zalo OA',   stage:'lienhe', own:'Ngô Thu Hà',     svc:'Điều trị sẹo rỗ',          wait:31,  note:'Đã tư vấn phác đồ 4 buổi, khách xin xem lại lịch làm việc.', log:[['Hôm qua 15:20','Gọi lần 1, tư vấn 12 phút'],['Hôm nay 09:05','Gửi bảng giá qua Zalo']]},
+    {id:'L-2412', nm:'Trần Khánh Ly',    ph:'0965 88• •••', src:'Giới thiệu',stage:'hen',    own:'Trần Minh Quân', svc:'Lấy mụn chuẩn y khoa',     wait:4,   note:'Bạn của khách cũ Mã KH 1187. Hẹn 09:30 hôm nay.', log:[['02/08 10:00','Khách cũ giới thiệu'],['Hôm nay 08:00','Đã nhắc hẹn, khách xác nhận đến']]},
+    {id:'L-2408', nm:'Phạm Quốc Đạt',    ph:'0918 27• •••', src:'Hotline',   stage:'kham',   own:'Ngô Thu Hà',     svc:'Khám da tổng quát',        wait:2,   note:'Đã khám, bác sĩ đề xuất liệu trình 6 buổi. Đang cân nhắc.', log:[['Hôm nay 10:15','Đến khám đúng giờ'],['Hôm nay 10:50','Bác sĩ tư vấn phác đồ, gửi báo giá']]},
+    {id:'L-2399', nm:'Lê Thanh Hằng',    ph:'0977 45• •••', src:'Facebook',  stage:'dv',     own:'Phạm Hải Yến',   svc:'Triệt lông nách (1 buổi)', wait:1,   note:'Đã dùng buổi 1/6. Hẹn buổi 2 sau 28 ngày.', log:[['15/07','Đặt lịch qua tin nhắn'],['19/07','Đến khám, chốt liệu trình 6 buổi'],['Hôm qua','Hoàn thành buổi 1']]},
+    {id:'L-2361', nm:'Bùi Ngọc Mai',     ph:'0932 09• •••', src:'Giới thiệu',stage:'tai',    own:'Trần Minh Quân', svc:'Laser trẻ hóa da',         wait:0,   note:'Khách trung thành, đã dùng 3 liệu trình từ 2024.', log:[['05/2026','Hoàn tất liệu trình laser'],['Hôm nay','Đặt lịch tái khám định kỳ']]},
+    {id:'L-2404', nm:'Ngô Phương Linh',  ph:'0906 72• •••', src:'TikTok',    stage:'lienhe', own:'Ngô Thu Hà',     svc:'Peel da hóa học',          wait:52,  note:'Đã gọi 2 lần không nghe máy, chưa nhắn Zalo.', log:[['Hôm qua 14:00','Gọi lần 1 không nghe'],['Hôm qua 18:30','Gọi lần 2 không nghe']]},
+    {id:'L-2420', nm:'Hoàng Anh Tú',     ph:'0949 63• •••', src:'Khách vãng lai', stage:'moi',own:'Chưa phân',     svc:'Khám da tổng quát',        wait:12,  note:'Ghé quầy hỏi thông tin, để lại số.', log:[['Hôm nay 18:40','Ghé phòng khám, lễ tân ghi nhận']]},
+    {id:'L-2410', nm:'Đặng Thùy Dương',  ph:'0938 14• •••', src:'Zalo OA',   stage:'hen',    own:'Trần Minh Quân', svc:'Tiêm meso căng bóng',      wait:6,   note:'Hẹn 14:00 hôm nay, chưa xác nhận lại.', log:[['Hôm qua 11:00','Đặt lịch qua Zalo OA']]}
+  ],
+  appts:[
+    {id:'A1', d:0, tm:'09:30', nm:'Trần Khánh Ly',   svc:'Lấy mụn chuẩn y khoa',     ktv:'KTV 14914', st:'den'},
+    {id:'A2', d:0, tm:'10:15', nm:'Phạm Quốc Đạt',   svc:'Khám da tổng quát',        ktv:'BS. Thanh', st:'den'},
+    {id:'A3', d:0, tm:'14:00', nm:'Đặng Thùy Dương', svc:'Tiêm meso căng bóng',      ktv:'KTV 5748',  st:'cho'},
+    {id:'A4', d:0, tm:'16:30', nm:'Lý Gia Hân',      svc:'Triệt lông nách (1 buổi)', ktv:'KTV 5748',  st:'xac'},
+    {id:'A5', d:0, tm:'18:00', nm:'Nguyễn Bảo Trâm', svc:'Peel da hóa học',          ktv:'KTV 14914', st:'cho'},
+    {id:'A6', d:1, tm:'09:00', nm:'Vũ Minh Châu',    svc:'Điều trị sẹo rỗ',          ktv:'BS. Thanh', st:'xac'},
+    {id:'A7', d:1, tm:'11:00', nm:'Trịnh Mỹ Duyên',  svc:'Điều trị nám',             ktv:'KTV 5748',  st:'cho'},
+    {id:'A8', d:1, tm:'15:30', nm:'Lê Thanh Hằng',   svc:'Triệt lông nách (1 buổi)', ktv:'KTV 14914', st:'xac'},
+    {id:'A9', d:2, tm:'10:00', nm:'Bùi Ngọc Mai',    svc:'Laser trẻ hóa da',         ktv:'BS. Thanh', st:'xac'},
+    {id:'A10',d:2, tm:'17:00', nm:'Đỗ Hải Anh',      svc:'Triệt lông nách (1 buổi)', ktv:'KTV 5748',  st:'cho'}
+  ],
+  care:[
+    {id:'C1', nm:'Lê Thanh Hằng',  svc:'Triệt lông nách · buổi 1', mark:'Sau 1 ngày', due:-1, own:'Trần Minh Quân', act:'Gọi hỏi phản ứng da sau buổi đầu', done:false},
+    {id:'C2', nm:'Trần Khánh Ly',  svc:'Lấy mụn chuẩn y khoa',     mark:'Sau 1 ngày', due:0,  own:'Trần Minh Quân', act:'Nhắn hướng dẫn chăm sóc da tại nhà', done:false},
+    {id:'C3', nm:'Phan Diệu Linh', svc:'Peel da hóa học',          mark:'Sau 7 ngày', due:-3, own:'Trần Minh Quân', act:'Kiểm tra bong da, hẹn buổi 2', done:false},
+    {id:'C4', nm:'Bùi Ngọc Mai',   svc:'Laser trẻ hóa da',         mark:'Sau 30 ngày',due:0,  own:'Phạm Hải Yến',   act:'Mời tái khám đánh giá kết quả', done:false},
+    {id:'C5', nm:'Hoàng Thu Thảo', svc:'Điều trị nám · buổi 3',    mark:'Sau 7 ngày', due:2,  own:'Trần Minh Quân', act:'Nhắc lịch buổi 4 và dặn chống nắng', done:false},
+    {id:'C6', nm:'Nguyễn Bảo Trâm',svc:'Điều trị sẹo rỗ · buổi 2', mark:'Sau 1 ngày', due:1,  own:'Phạm Hải Yến',   act:'Hỏi tình trạng sưng đỏ sau lăn kim', done:false},
+    {id:'C7', nm:'Vương Kiều Anh', svc:'Khám da tổng quát',        mark:'Sau 3 ngày', due:-5, own:'Ngô Thu Hà',     svcNote:true, act:'Khách chưa chốt liệu trình — gọi lại lần cuối', done:false}
+  ],
+  rev7:[18.4, 22.1, 15.6, 26.3, 31.2, 38.7, 24.9],
+  revBySvc:[['Triệt lông',62.4],['Điều trị nám',48.1],['Laser trẻ hóa',35.7],['Lấy mụn',21.3],['Peel da',14.8],['Khác',9.9]],
+  revBySrc:[['Facebook',34],['TikTok',27],['Giới thiệu',21],['Zalo OA',11],['Hotline',7]],
+  costs:[['Nhân sự văn phòng',40],['Mặt bằng',35],['Vật tư – thiết bị',28],['Quảng cáo',18],['Khác',9]],
+  content:[
+    {t:'Nám sau sinh có tự hết không?', q:'12 khách hỏi trong tuần', st:'Đã quay', ch:'TikTok'},
+    {t:'Lấy mụn ở nhà sai chỗ nào?',    q:'9 khách hỏi trong tuần',  st:'Đang viết kịch bản', ch:'TikTok · Facebook'},
+    {t:'Triệt lông bao nhiêu buổi thì hết?', q:'17 khách hỏi trong tuần', st:'Ý tưởng mới', ch:'TikTok'},
+    {t:'Da mỏng yếu có peel được không?', q:'6 khách hỏi trong tuần', st:'Đã đăng · 42k lượt xem', ch:'Facebook'}
+  ],
+  sop:[
+    {t:'Tiếp nhận khách mới trong 15 phút', o:'Lễ tân', v:'V1.0', done:true},
+    {t:'Tư vấn phác đồ điều trị nám',       o:'BS. Thanh', v:'Bản nháp', done:false},
+    {t:'Quy trình lấy mụn chuẩn y khoa',    o:'Điều dưỡng', v:'V1.0', done:true},
+    {t:'Chăm sóc sau dịch vụ theo mốc 1–7–30', o:'CSKH', v:'V1.0', done:true},
+    {t:'Xử lý phản ánh và biến chứng nhẹ',  o:'BS. Thanh', v:'Chưa có', done:false},
+    {t:'Bàn giao ca và khóa sổ cuối ngày',  o:'Lễ tân', v:'Bản nháp', done:false}
+  ],
+  prep:[
+    'Danh sách nhân sự, vị trí, mức chi phí và công việc hiện nay',
+    'Biểu mẫu, sổ theo dõi, file Excel hoặc phần mềm đang dùng',
+    'Danh sách dịch vụ chính và hành trình một khách hàng điển hình',
+    'Số liệu 3 tháng: khách hỏi – đặt lịch – đến khám – dùng dịch vụ',
+    'Kênh Facebook, TikTok, Zalo, hotline và người đang quản lý',
+    'Quy trình chuyên môn, chăm sóc, tái khám, xử lý phản ánh',
+    'Ba việc làm bác sĩ mất thời gian nhất mỗi ngày',
+    'Mong muốn của bác sĩ và con trai trong 3–5 năm tới'
+  ]
+};
+
+let S = { view:'dash', crmFilter:'all', crmQ:'', apptDay:0, prepDone:[], careDone:[] };
+
+/* ---------- Lưu trạng thái (nếu môi trường hỗ trợ) ---------- */
+async function save(){
+  try{ await window.storage.set('hcos:state', JSON.stringify({prepDone:S.prepDone, careDone:S.careDone, leads:DB.leads.map(l=>[l.id,l.stage,l.own]), appts:DB.appts.map(a=>[a.id,a.st])})); }catch(e){}
+}
+async function load(){
+  try{
+    const r = await window.storage.get('hcos:state');
+    if(!r) return;
+    const d = JSON.parse(r.value);
+    S.prepDone = d.prepDone||[]; S.careDone = d.careDone||[];
+    (d.leads||[]).forEach(([id,st,own])=>{ const l=DB.leads.find(x=>x.id===id); if(l){l.stage=st;l.own=own;} });
+    (d.appts||[]).forEach(([id,st])=>{ const a=DB.appts.find(x=>x.id===id); if(a){a.st=st;} });
+  }catch(e){}
+}
+
+/* ---------- Tiện ích ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const initials = n => n.trim().split(/\s+/).slice(-2).map(w=>w[0]).join('').toUpperCase();
+const vnd = n => n.toLocaleString('vi-VN');
+const waitTxt = h => h < 1 ? 'vừa xong' : h < 24 ? h + ' giờ trước' : Math.floor(h/24) + ' ngày trước';
+const isLate = l => (l.stage==='moi' && l.wait>2) || (l.stage==='lienhe' && l.wait>48);
+const lateLeads = () => DB.leads.filter(isLate);
+const lateCare = () => DB.care.filter(c => !S.careDone.includes(c.id) && c.due < 0);
+const alerts = () => lateLeads().length + lateCare().length;
+const dayName = d => ['Hôm nay','Ngày mai','Ngày kia'][d];
+const todayStr = () => new Date().toLocaleDateString('vi-VN',{weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'});
+
+function toast(msg){
+  const t = $('#toast'); t.textContent = msg; t.classList.add('on');
+  clearTimeout(t._h); t._h = setTimeout(()=>t.classList.remove('on'), 2200);
+}
+function openSheet(html){
+  $('#sheet').innerHTML = '<div class="handle"></div>' + html;
+  $('#sheet').classList.add('on'); $('#scrim').classList.add('on');
+}
+function closeSheet(){ $('#sheet').classList.remove('on'); $('#scrim').classList.remove('on'); }
+$('#scrim').addEventListener('click', closeSheet);
+document.addEventListener('keydown', e => { if(e.key==='Escape') closeSheet(); });
+
+/* ---------- Điều hướng ---------- */
+const NAV = [
+  {id:'dash',  nm:'Điều hành',   ic:'dash'},
+  {id:'crm',   nm:'Khách hàng',  ic:'crm'},
+  {id:'booking',nm:'Lịch hẹn',   ic:'cal'},
+  {id:'care',  nm:'Chăm sóc',    ic:'care'},
+  {id:'more',  nm:'Thêm',        ic:'more'}
+];
+const NAV2 = [
+  {id:'team',  nm:'Nhân sự & KPI',   ic:'team'},
+  {id:'finance',nm:'Tài chính',      ic:'money'},
+  {id:'media', nm:'Truyền thông',    ic:'media'},
+  {id:'ai',    nm:'Trợ lý AI',       ic:'ai'},
+  {id:'sop',   nm:'Quy trình & di sản', ic:'sop'},
+  {id:'roadmap',nm:'Lộ trình dự án', ic:'map'}
+];
+function go(v){ S.view = v; render(); window.scrollTo({top:0,behavior:'instant'}); }
+
+function renderNav(){
+  const a = alerts();
+  $('#tabbar').innerHTML = NAV.map(n=>`
+    <button class="tab ${S.view===n.id||(n.id==='more'&&NAV2.some(x=>x.id===S.view))?'on':''}" data-go="${n.id}">
+      <i>${ICON[n.ic]}${n.id==='care'&&lateCare().length?`<em>${lateCare().length}</em>`:''}</i><span class="tb">${n.nm}</span>
+    </button>`).join('');
+  $('#rail').innerHTML = `
+    <div class="brand"><div class="mark">HD</div><div><h1>HCOS</h1><p>Pilot #01 · 08/2026</p></div></div>
+    ${NAV.filter(n=>n.id!=='more').map(n=>`<button class="rlink ${S.view===n.id?'on':''}" data-go="${n.id}">${ICON[n.ic]}${n.nm}${n.id==='care'&&lateCare().length?`<em>${lateCare().length}</em>`:''}</button>`).join('')}
+    <div class="sep"></div>
+    ${NAV2.map(n=>`<button class="rlink ${S.view===n.id?'on':''}" data-go="${n.id}">${ICON[n.ic]}${n.nm}</button>`).join('')}`;
+}
+
+function renderTop(){
+  const titles = Object.fromEntries([...NAV,...NAV2].map(n=>[n.id,n.nm]));
+  $('#topbar').innerHTML = `<div class="wrap"><div class="topbar-in">
+      <div class="mark">HD</div>
+      <div>
+        <h1>${S.view==='dash'?'BS. Hoàng Duy Thanh':esc(titles[S.view]||'')}</h1>
+        <p>${S.view==='dash'?esc(DB.clinic.branch):esc(DB.clinic.name)}</p>
+      </div>
+      <button class="bell" data-go="care" aria-label="Cảnh báo">${ICON.bell}${alerts()?`<span>${alerts()}</span>`:''}</button>
+    </div>
+    <div class="searchbar">${ICON.search}<input id="q" placeholder="Tìm khách hàng, số điện thoại, mã lịch hẹn" value="${esc(S.crmQ)}"></div>
+  </div>`;
+  $('#q').addEventListener('input', e => { S.crmQ = e.target.value; if(S.view!=='crm'){ S.view='crm'; renderNav(); } renderView(); });
+}
+
+/* =========================================================
+   TRANG: ĐIỀU HÀNH
+   ========================================================= */
+function vDash(){
+  const counts = STAGES.map(s => DB.leads.filter(l=>l.stage===s.id).length);
+  const base = Math.max(...counts, 1);
+  const todayAppt = DB.appts.filter(a=>a.d===0);
+  const funnel = STAGES.map((s,i)=>{
+    const c = counts[i], prev = i ? counts[i-1] : null;
+    const leak = prev!==null ? prev - c : 0;
+    const w = Math.max(14, Math.round(c/base*100));
+    return `<button class="stage" data-stage="${s.id}">
+      <span class="bar" style="--w:${w}%;background:${s.c}">${c}</span>
+      <span class="nm">${s.nm}</span>
+      ${prev!==null ? `<span class="leak ${leak>0?'':'ok'}">${leak>0?'↓ '+leak+' khách rơi':'giữ đủ'}</span>` : '<span class="leak ok">đầu phễu</span>'}
+    </button>`;
+  }).join('');
+
+  const jobs = [
+    ...lateLeads().map(l=>({p:0, t:`${l.nm} chưa được phản hồi`, s:`${l.src} · ${l.svc} · ${waitTxt(l.wait)}`, b:'Phản hồi ngay', a:`lead:${l.id}`})),
+    ...lateCare().map(c=>({p:1, t:`Quá hạn chăm sóc: ${c.nm}`, s:`${c.mark} · ${c.act}`, b:'Mở việc', a:'view:care'})),
+    ...DB.appts.filter(a=>a.d===0&&a.st==='cho').map(a=>({p:2, t:`${a.nm} chưa xác nhận lịch ${a.tm}`, s:`${a.svc} · ${a.ktv}`, b:'Nhắc hẹn', a:`remind:${a.id}`}))
+  ].sort((x,y)=>x.p-y.p).slice(0,6);
+
+  const revToday = DB.rev7[6];
+  const mx = Math.max(...DB.rev7);
+
+  return `
+  <div class="kpis">
+    <div class="kpi"><div class="n">${DB.leads.filter(l=>l.stage==='moi').length}</div><div class="l">Khách mới cần xử lý</div><div class="d">↑ 3 so với hôm qua</div></div>
+    <div class="kpi"><div class="n">${todayAppt.length}</div><div class="l">Lịch hẹn hôm nay</div><div class="d">${todayAppt.filter(a=>a.st==='den').length} đã đến · ${todayAppt.filter(a=>a.st==='cho').length} chờ xác nhận</div></div>
+    <div class="kpi"><div class="n">${revToday}<span style="font-size:14px"> tr</span></div><div class="l">Doanh thu hôm nay</div><div class="d">Tuần này ${DB.rev7.reduce((a,b)=>a+b,0).toFixed(1)} tr</div></div>
+    <div class="kpi ${alerts()?'alert':''}"><div class="n">${alerts()}</div><div class="l">Cảnh báo quá hạn</div><div class="d">${alerts()?'Cần xử lý trong hôm nay':'Không có việc trễ hạn'}</div></div>
+  </div>
+
+  <div class="card">
+    <div class="card-h"><h2>Dòng chảy khách hàng</h2><span class="eyebrow" style="margin-left:auto">30 ngày</span></div>
+    <p class="sub">Chạm vào một bước để xem danh sách khách đang đứng ở đó.</p>
+    <div class="funnel">${funnel}</div>
+    <p class="note" style="margin-top:12px">Số khách rơi giữa hai bước chính là điểm thất thoát cần xử lý trước, không phải chỗ để tăng thêm quảng cáo.</p>
+  </div>
+
+  <div class="card">
+    <div class="card-h"><h2>Việc cần xử lý ngay</h2><span class="eyebrow" style="margin-left:auto">${jobs.length} việc</span></div>
+    ${jobs.length ? jobs.map(j=>`
+      <div class="task">
+        <span class="dot ${j.p===0?'late':j.p===1?'warn':''}"></span>
+        <div class="b"><div class="t1">${esc(j.t)}</div><div class="t2">${esc(j.s)}</div></div>
+        <button class="btn sm ${j.p===0?'amber':'ghost'}" data-act="${j.a}">${j.b}</button>
+      </div>`).join('') : `<div class="empty"><p>Hết việc trễ hạn. Bảng điều hành sạch.</p></div>`}
+  </div>
+
+  <div class="card">
+    <div class="card-h"><h2>Mở nhanh</h2></div>
+    <div class="grid5">
+      ${NAV2.map((n,i)=>`<button class="mod" data-go="${n.id}"><span class="ic ${i===3?'o':''}">${ICON[n.ic]}</span><span>${n.nm}</span></button>`).join('')}
+      <button class="mod" data-act="newlead"><span class="ic o">${ICON.add}</span><span>Thêm khách mới</span></button>
+      <button class="mod" data-act="report"><span class="ic">${ICON.alert}</span><span>Báo cáo cuối ngày</span></button>
+    </div>
+  </div>
+
+  <div class="split">
+    <div class="card">
+      <div class="card-h"><h2>Doanh thu 7 ngày</h2><span class="eyebrow" style="margin-left:auto">triệu đồng</span></div>
+      <div class="cols">
+        ${DB.rev7.map((v,i)=>`<div class="col"><i class="${i===6?'hi':''}" style="height:${Math.round(v/mx*100)}%"></i><span>${['T2','T3','T4','T5','T6','T7','CN'][i]}</span></div>`).join('')}
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-h"><h2>Khách hỏi theo nguồn</h2><span class="eyebrow" style="margin-left:auto">tháng này</span></div>
+      ${DB.revBySrc.map(([k,v])=>`
+        <div style="padding:7px 0">
+          <div style="display:flex;justify-content:space-between;font-size:13.5px"><span>${k}</span><b class="mono">${v}%</b></div>
+          <div class="bar-track"><div class="bar-fill" style="width:${v*2.6}%"></div></div>
+        </div>`).join('')}
+    </div>
+  </div>`;
+}
+
+/* =========================================================
+   TRANG: KHÁCH HÀNG (CRM)
+   ========================================================= */
+function vCRM(){
+  const q = S.crmQ.trim().toLowerCase();
+  let list = DB.leads.filter(l => S.crmFilter==='all' ? true : S.crmFilter==='late' ? isLate(l) : l.stage===S.crmFilter);
+  if(q) list = list.filter(l => (l.nm+' '+l.ph+' '+l.svc+' '+l.id).toLowerCase().includes(q));
+  list.sort((a,b)=> (isLate(b)-isLate(a)) || (b.wait-a.wait));
+
+  return `
+  <div style="padding-top:14px">
+    <div class="chips">
+      <button class="chip ${S.crmFilter==='all'?'on':''}" data-f="all">Tất cả ${DB.leads.length}</button>
+      <button class="chip ${S.crmFilter==='late'?'on':''}" data-f="late">Quá hạn ${lateLeads().length}</button>
+      ${STAGES.map(s=>`<button class="chip ${S.crmFilter===s.id?'on':''}" data-f="${s.id}">${s.nm} ${DB.leads.filter(l=>l.stage===s.id).length}</button>`).join('')}
+    </div>
+    <div class="card">
+      ${list.length ? list.map(l=>`
+        <button class="lead" data-act="lead:${l.id}">
+          <span class="av">${initials(l.nm)}</span>
+          <span class="b" style="flex:1">
+            <span class="n" style="display:block">${esc(l.nm)}</span>
+            <span class="m" style="display:block">${esc(l.svc)} · ${esc(l.own)}</span>
+            <span class="m mono" style="display:block">${esc(l.id)} · ${esc(l.ph)}</span>
+            ${isLate(l)?`<span class="late-txt" style="display:block">Chưa xử lý ${waitTxt(l.wait)}</span>`:''}
+          </span>
+          <span class="r">
+            <span class="tag ${l.stage==='moi'?'o':l.stage==='tai'?'g':'n'}">${STAGES.find(s=>s.id===l.stage).nm}</span>
+            <span class="m" style="display:block;margin-top:6px">${esc(l.src)}</span>
+          </span>
+        </button>`).join('') : `<div class="empty"><p>Không có khách nào khớp bộ lọc.</p><button class="btn ghost" data-f="all">Xem tất cả khách</button></div>`}
+    </div>
+    <button class="btn full amber" data-act="newlead">Thêm khách mới</button>
+    <p class="note" style="margin:12px 0 20px">Mỗi khách đều phải có nguồn, người phụ trách và trạng thái. Khách chưa phản hồi quá 2 giờ sẽ tự chuyển sang mục cảnh báo.</p>
+  </div>`;
+}
+
+function sheetLead(id){
+  const l = DB.leads.find(x=>x.id===id); if(!l) return;
+  openSheet(`
+    <div style="display:flex;gap:12px;align-items:center;margin-bottom:14px">
+      <span class="av" style="width:48px;height:48px;font-size:16px">${initials(l.nm)}</span>
+      <div><h2>${esc(l.nm)}</h2><p class="note mono">${esc(l.id)} · ${esc(l.ph)}</p></div>
+    </div>
+    <div class="row"><span>Trạng thái</span><span class="tag ${l.stage==='moi'?'o':'n'}">${STAGES.find(s=>s.id===l.stage).nm}</span></div>
+    <div class="row"><span>Nguồn khách</span><b>${esc(l.src)}</b></div>
+    <div class="row"><span>Dịch vụ quan tâm</span><b>${esc(l.svc)}</b></div>
+    <div class="row"><span>Người phụ trách</span><b>${esc(l.own)}</b></div>
+    <div class="row"><span>Lần chạm gần nhất</span><b style="color:${isLate(l)?'var(--danger)':'inherit'}">${waitTxt(l.wait)}</b></div>
+    <p class="sub" style="margin-top:14px">${esc(l.note)}</p>
+    <div class="eyebrow" style="margin:16px 0 6px">Nhật ký chăm sóc</div>
+    <div class="tl">${l.log.map(([d,x])=>`<div class="tl-i"><div class="d">${esc(d)}</div><div class="x">${esc(x)}</div></div>`).join('')}</div>
+    <div class="field" style="margin-top:16px">
+      <label>Chuyển sang bước</label>
+      <select id="stg">${STAGES.map(s=>`<option value="${s.id}" ${s.id===l.stage?'selected':''}>${s.nm}</option>`).join('')}</select>
+    </div>
+    <div class="field">
+      <label>Người phụ trách</label>
+      <select id="own">${['Chưa phân',...DB.staff.map(s=>s.nm)].map(n=>`<option ${n===l.own?'selected':''}>${n}</option>`).join('')}</select>
+    </div>
+    <div class="field"><label>Ghi nhận lần liên hệ này</label><textarea id="lognote" placeholder="Ví dụ: Đã gọi, khách hẹn quay lại thứ Bảy"></textarea></div>
+    <button class="btn full" data-act="savelead:${l.id}">Lưu và ghi nhận</button>
+    <button class="btn full line" style="margin-top:8px" data-act="draft:${l.id}">Nhờ trợ lý soạn tin nhắn cho khách</button>
+  `);
+}
+
+/* =========================================================
+   TRANG: LỊCH HẸN
+   ========================================================= */
+const ST = {cho:['Chờ xác nhận','o'], xac:['Đã xác nhận','n'], den:['Đã đến','g'], bo:['Bỏ hẹn','r'], huy:['Đã hủy','r']};
+function vBooking(){
+  const list = DB.appts.filter(a=>a.d===S.apptDay);
+  return `
+  <div style="padding-top:14px">
+    <div class="chips">
+      ${[0,1,2].map(d=>`<button class="chip ${S.apptDay===d?'on':''}" data-day="${d}">${dayName(d)} · ${DB.appts.filter(a=>a.d===d).length}</button>`).join('')}
+    </div>
+    <div class="card">
+      <div class="card-h"><h2>${dayName(S.apptDay)}</h2><span class="eyebrow" style="margin-left:auto">${todayStr()}</span></div>
+      ${list.length ? list.map(a=>`
+        <div class="appt">
+          <div class="tm">${a.tm}</div>
+          <div class="body">
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+              <b style="font-size:14.5px">${esc(a.nm)}</b>
+              <span class="tag ${ST[a.st][1]}">${ST[a.st][0]}</span>
+            </div>
+            <div class="t2" style="font-size:13px;color:var(--ink-2);margin-top:3px">${esc(a.svc)} · ${esc(a.ktv)}</div>
+            <div class="acts">
+              ${a.st==='cho'?`<button class="btn sm" data-act="appt:${a.id}:xac">Xác nhận</button><button class="btn sm ghost" data-act="remind:${a.id}">Nhắc hẹn</button>`:''}
+              ${a.st==='xac'?`<button class="btn sm" data-act="appt:${a.id}:den">Khách đã đến</button><button class="btn sm line" data-act="appt:${a.id}:bo">Bỏ hẹn</button>`:''}
+              ${a.st==='den'?`<button class="btn sm ghost" data-act="care:${a.id}">Tạo việc chăm sóc sau dịch vụ</button>`:''}
+              ${(a.st==='bo'||a.st==='huy')?`<button class="btn sm ghost" data-act="appt:${a.id}:cho">Đặt lại lịch</button>`:''}
+            </div>
+          </div>
+        </div>`).join('') : `
+        <div class="empty">
+          <p>Chưa có lịch hẹn nào trong ngày này.</p>
+          <button class="btn ghost" data-act="newappt">Đặt lịch mới</button>
+        </div>`}
+    </div>
+    <button class="btn full amber" data-act="newappt">Đặt lịch mới</button>
+    <p class="note" style="margin:12px 0 20px">Lịch chưa xác nhận trước 18 giờ tối hôm trước sẽ được đẩy lên bảng cảnh báo để lễ tân gọi lại, tránh khách bỏ hẹn.</p>
+  </div>`;
+}
+
+/* =========================================================
+   TRANG: CHĂM SÓC
+   ========================================================= */
+function vCare(){
+  const open = DB.care.filter(c=>!S.careDone.includes(c.id)).sort((a,b)=>a.due-b.due);
+  const done = DB.care.filter(c=>S.careDone.includes(c.id));
+  const dueTxt = d => d<0 ? `Quá hạn ${-d} ngày` : d===0 ? 'Đến hạn hôm nay' : `Còn ${d} ngày`;
+  return `
+  <div style="padding-top:14px">
+    <div class="card">
+      <div class="card-h"><h2>Việc chăm sóc đang mở</h2><span class="eyebrow" style="margin-left:auto">${open.length} việc</span></div>
+      ${open.length ? open.map(c=>`
+        <div class="task">
+          <span class="dot ${c.due<0?'late':c.due===0?'warn':''}"></span>
+          <div class="b">
+            <div class="t1">${esc(c.nm)} · ${esc(c.mark)}</div>
+            <div class="t2">${esc(c.act)}</div>
+            <div class="t2" style="font-weight:500;color:${c.due<0?'var(--danger)':'var(--ink-3)'}">${dueTxt(c.due)} · ${esc(c.own)}</div>
+          </div>
+          <button class="btn sm ${c.due<0?'amber':'ghost'}" data-act="donecare:${c.id}">Đã làm</button>
+        </div>`).join('') : `<div class="empty"><p>Không còn việc chăm sóc nào đang mở.</p></div>`}
+    </div>
+    ${done.length?`
+    <div class="card">
+      <div class="card-h"><h2>Đã hoàn tất hôm nay</h2><span class="eyebrow" style="margin-left:auto">${done.length}</span></div>
+      ${done.map(c=>`<div class="task"><span class="dot"></span><div class="b"><div class="t1" style="color:var(--ink-3)">${esc(c.nm)} · ${esc(c.mark)}</div><div class="t2">${esc(c.act)}</div></div><button class="btn sm line" data-act="undocare:${c.id}">Hoàn tác</button></div>`).join('')}
+    </div>`:''}
+    <div class="card">
+      <div class="card-h"><h2>Mốc chăm sóc chuẩn</h2></div>
+      <div class="row"><span>Sau 1 ngày</span><b>Hỏi phản ứng, dặn chăm sóc tại nhà</b></div>
+      <div class="row"><span>Sau 3 ngày</span><b>Chốt lại với khách chưa quyết định</b></div>
+      <div class="row"><span>Sau 7 ngày</span><b>Kiểm tra tiến triển, hẹn buổi kế tiếp</b></div>
+      <div class="row"><span>Sau 30 ngày</span><b>Mời tái khám, đánh giá kết quả</b></div>
+    </div>
+    <p class="note" style="margin:0 0 20px">Việc chăm sóc sinh ra tự động ngay khi một buổi dịch vụ được ghi nhận hoàn tất, không phụ thuộc trí nhớ của nhân viên.</p>
+  </div>`;
+}
+
+/* =========================================================
+   TRANG: NHÂN SỰ & KPI
+   ========================================================= */
+function vTeam(){
+  const total = DB.staff.reduce((a,s)=>a+s.cost,0);
+  return `
+  <div style="padding-top:14px">
+    <div class="card">
+      <div class="card-h"><h2>Chi phí và kết quả</h2><span class="eyebrow" style="margin-left:auto">tháng 08/2026</span></div>
+      <div class="row"><span>Tổng chi phí nhân sự văn phòng</span><b>${total} triệu</b></div>
+      <div class="row"><span>Khách hỏi trong tháng</span><b>186</b></div>
+      <div class="row"><span>Chi phí trên mỗi khách hỏi</span><b>${Math.round(total*1000/186)} nghìn</b></div>
+      <div class="row"><span>Khách chuyển thành dịch vụ</span><b>57 khách</b></div>
+      <div class="row"><span>Chi phí trên mỗi khách dùng dịch vụ</span><b>${(total/57).toFixed(1)} triệu</b></div>
+    </div>
+    ${DB.staff.map(s=>`
+      <div class="card">
+        <div class="card-h">
+          <span class="av">${initials(s.nm)}</span>
+          <div><h2 style="font-size:15px">${esc(s.nm)}</h2><div class="note">${esc(s.role)}</div></div>
+          <b style="margin-left:auto;font-size:13px;font-variant-numeric:tabular-nums">${s.cost? s.cost+' tr/tháng':'—'}</b>
+        </div>
+        ${s.kpi.map(k=>{
+          const pct = Math.min(100, k.t? Math.round(k.v/(k.t||1)*100):0);
+          const cls = pct>=95?'':pct>=75?'low':'bad';
+          return `<div style="padding:7px 0">
+            <div style="display:flex;justify-content:space-between;font-size:13.5px"><span>${k.k}</span><b class="mono">${k.v}${k.pct?'%':''} / ${k.t}${k.pct?'%':''}</b></div>
+            <div class="bar-track"><div class="bar-fill ${cls}" style="width:${pct}%"></div></div>
+          </div>`;
+        }).join('')}
+        <div class="row" style="margin-top:8px"><span>Checklist ngày hoàn thành</span><b>${s.check}/${s.checkT}</b></div>
+      </div>`).join('')}
+    <p class="note" style="margin:0 0 20px">Chưa đánh giá hay điều chỉnh nhân sự khi chưa đủ số liệu ba tháng. Bảng này để nhìn đúng việc, không phải để chấm điểm con người.</p>
+  </div>`;
+}
+
+/* =========================================================
+   TRANG: TÀI CHÍNH
+   ========================================================= */
+function vFinance(){
+  const mSvc = Math.max(...DB.revBySvc.map(x=>x[1]));
+  const rev = DB.revBySvc.reduce((a,b)=>a+b[1],0);
+  const cost = DB.costs.reduce((a,b)=>a+b[1],0);
+  return `
+  <div style="padding-top:14px">
+    <div class="kpis" style="margin-top:0">
+      <div class="kpi"><div class="n">${rev.toFixed(1)}<span style="font-size:14px"> tr</span></div><div class="l">Doanh thu tháng</div><div class="d">↑ 12% so tháng trước</div></div>
+      <div class="kpi"><div class="n">${cost}<span style="font-size:14px"> tr</span></div><div class="l">Chi phí vận hành</div><div class="d">Nhân sự chiếm ${Math.round(40/cost*100)}%</div></div>
+      <div class="kpi"><div class="n">${(rev-cost).toFixed(1)}<span style="font-size:14px"> tr</span></div><div class="l">Còn lại trước thuế</div><div class="d">Biên ${Math.round((rev-cost)/rev*100)}%</div></div>
+      <div class="kpi"><div class="n">${(rev/57).toFixed(1)}<span style="font-size:14px"> tr</span></div><div class="l">Giá trị trung bình mỗi khách</div><div class="d">57 khách dùng dịch vụ</div></div>
+    </div>
+    <div class="card">
+      <div class="card-h"><h2>Doanh thu theo dịch vụ</h2><span class="eyebrow" style="margin-left:auto">triệu đồng</span></div>
+      ${DB.revBySvc.map(([k,v])=>`
+        <div style="padding:7px 0">
+          <div style="display:flex;justify-content:space-between;font-size:13.5px"><span>${k}</span><b class="mono">${v}</b></div>
+          <div class="bar-track"><div class="bar-fill" style="width:${Math.round(v/mSvc*100)}%"></div></div>
+        </div>`).join('')}
+    </div>
+    <div class="card">
+      <div class="card-h"><h2>Chi phí vận hành</h2><span class="eyebrow" style="margin-left:auto">triệu đồng</span></div>
+      ${DB.costs.map(([k,v])=>`<div class="row"><span>${k}</span><b>${v}</b></div>`).join('')}
+    </div>
+    <p class="note" style="margin:0 0 20px">Số liệu tài chính quản trị dùng để ra quyết định điều hành, tách riêng khỏi sổ sách kế toán thuế.</p>
+  </div>`;
+}
+
+/* =========================================================
+   TRANG: TRUYỀN THÔNG
+   ========================================================= */
+function vMedia(){
+  return `
+  <div style="padding-top:14px">
+    <div class="card">
+      <div class="card-h"><h2>Nội dung xuất phát từ câu hỏi thật</h2></div>
+      <p class="sub">Mỗi chủ đề dưới đây được gom từ câu hỏi khách gửi về trong tuần, không nghĩ ra từ cảm tính.</p>
+      ${DB.content.map(c=>`
+        <div class="task">
+          <span class="dot ${c.st.startsWith('Ý tưởng')?'warn':''}"></span>
+          <div class="b"><div class="t1">${esc(c.t)}</div><div class="t2">${esc(c.q)} · ${esc(c.ch)}</div></div>
+          <span class="tag ${c.st.startsWith('Đã đăng')?'g':'n'}">${esc(c.st)}</span>
+        </div>`).join('')}
+      <button class="btn full ghost" style="margin-top:12px" data-act="idea">Nhờ trợ lý gợi ý kịch bản video</button>
+    </div>
+    <div class="card">
+      <div class="card-h"><h2>Kênh và người phụ trách</h2></div>
+      <div class="row"><span>Facebook · Phòng khám BS. Hoàng Duy Thanh</span><b>Lê Bảo Ngọc</b></div>
+      <div class="row"><span>TikTok · @bsthanh.da</span><b>Lê Bảo Ngọc</b></div>
+      <div class="row"><span>Zalo OA</span><b>Ngô Thu Hà</b></div>
+      <div class="row"><span>Hotline 1900 •••</span><b>Ngô Thu Hà</b></div>
+    </div>
+    <p class="note" style="margin:0 0 20px">Mỗi kênh phải gắn được với số khách hỏi và số khách dùng dịch vụ, nếu không thì chưa đo được hiệu quả truyền thông.</p>
+  </div>`;
+}
+
+/* =========================================================
+   TRANG: TRỢ LÝ AI
+   ========================================================= */
+function vAI(){
+  return `
+  <div style="padding-top:14px">
+    <div class="card">
+      <div class="card-h"><h2>Trợ lý xử lý thông tin</h2></div>
+      <p class="sub">Chọn một việc hành chính. Bác sĩ đọc lại và duyệt trước khi gửi cho khách.</p>
+      <button class="ai-pill" data-ai="report">${ICON.dash}<span>Tổng hợp báo cáo cuối ngày cho bác sĩ</span></button>
+      <button class="ai-pill" data-ai="remind">${ICON.cal}<span>Soạn tin nhắn nhắc hẹn cho khách ngày mai</span></button>
+      <button class="ai-pill" data-ai="care">${ICON.care}<span>Soạn tin chăm sóc sau buổi dịch vụ</span></button>
+      <button class="ai-pill" data-ai="idea">${ICON.media}<span>Gợi ý kịch bản video từ câu hỏi khách hỏi nhiều</span></button>
+      <button class="ai-pill" data-ai="channel">${ICON.money}<span>Phân tích hiệu quả kênh và đề xuất việc cần làm</span></button>
+      <div id="aibox"></div>
+    </div>
+    <div class="split">
+      <div class="card">
+        <div class="card-h"><h2>Trợ lý được làm</h2></div>
+        ${['Soạn và phân loại nội dung hành chính','Nhắc lịch, cảnh báo khách chưa được phản hồi','Tổng hợp báo cáo cuối ngày','Gợi ý nội dung video từ câu hỏi thật','Phân tích hiệu quả kênh và nhân sự'].map(x=>`<div class="row"><span>${x}</span><span class="tag g">Được</span></div>`).join('')}
+      </div>
+      <div class="card">
+        <div class="card-h"><h2>Trợ lý không được tự quyết</h2></div>
+        ${['Chẩn đoán hoặc chỉ định điều trị','Kê đơn, đánh giá biến chứng','Cam kết kết quả dịch vụ','Tự gửi tư vấn y khoa cho khách','Tự công bố dữ liệu, hình ảnh khách hàng'].map(x=>`<div class="row"><span>${x}</span><span class="tag r">Không</span></div>`).join('')}
+      </div>
+    </div>
+    <p class="note" style="margin:0 0 20px">Mọi nội dung liên quan chuyên môn y khoa đều do bác sĩ quyết định. Trợ lý chỉ chuẩn bị bản nháp.</p>
+  </div>`;
+}
+
+const AI_JOBS = {
+  report:{
+    label:'Báo cáo cuối ngày',
+    prompt(){
+      const t = DB.appts.filter(a=>a.d===0);
+      return `Viết báo cáo cuối ngày ngắn gọn cho bác sĩ chủ phòng khám da liễu, bằng tiếng Việt, tối đa 180 từ, có 3 phần: Số liệu trong ngày, Việc chưa xong, Đề xuất cho ngày mai. Dữ liệu: doanh thu ${DB.rev7[6]} triệu; ${t.length} lịch hẹn (${t.filter(a=>a.st==='den').length} khách đã đến, ${t.filter(a=>a.st==='cho').length} chưa xác nhận); ${DB.leads.filter(l=>l.stage==='moi').length} khách mới; ${lateLeads().length} khách chưa được phản hồi quá hạn; ${lateCare().length} việc chăm sóc quá hạn. Không dùng emoji.`;
+    },
+    fallback(){
+      const t = DB.appts.filter(a=>a.d===0);
+      return `BÁO CÁO CUỐI NGÀY · ${todayStr()}\n\nSố liệu trong ngày\n· Doanh thu: ${DB.rev7[6]} triệu đồng\n· Lịch hẹn: ${t.length} (đã đến ${t.filter(a=>a.st==='den').length}, chưa xác nhận ${t.filter(a=>a.st==='cho').length})\n· Khách mới: ${DB.leads.filter(l=>l.stage==='moi').length}\n\nViệc chưa xong\n· ${lateLeads().length} khách chưa được phản hồi quá thời hạn 2 giờ\n· ${lateCare().length} việc chăm sóc sau dịch vụ quá hạn\n\nĐề xuất cho ngày mai\n· Lễ tân gọi lại nhóm khách quá hạn trước 10 giờ\n· Xác nhận toàn bộ lịch hẹn ngày mai trước 18 giờ hôm nay\n· Chăm sóc khách vừa dùng dịch vụ theo mốc sau 1 ngày`;
+    }
+  },
+  remind:{
+    label:'Tin nhắn nhắc hẹn',
+    prompt(){
+      const a = DB.appts.filter(x=>x.d===1);
+      return `Soạn 2 mẫu tin nhắn Zalo nhắc lịch hẹn cho khách của phòng khám da liễu, tiếng Việt, lịch sự, ngắn (dưới 60 từ mỗi mẫu), xưng "phòng khám", không cam kết kết quả điều trị, không tư vấn y khoa. Mẫu 1 cho khách đã xác nhận. Mẫu 2 cho khách chưa xác nhận, cần khách trả lời Có hoặc Đổi lịch. Thông tin: ngày mai có ${a.length} lịch hẹn, ví dụ ${a[0].nm} lúc ${a[0].tm} dịch vụ ${a[0].svc}.`;
+    },
+    fallback(){
+      const a = DB.appts.filter(x=>x.d===1)[0];
+      return `MẪU 1 · Khách đã xác nhận\nPhòng khám BS. Hoàng Duy Thanh xin nhắc lịch hẹn của anh/chị ${a.nm} lúc ${a.tm} ngày mai, dịch vụ ${a.svc}. Anh/chị đến trước 10 phút để chuẩn bị nhé. Địa chỉ: ${DB.clinic.branch}.\n\nMẪU 2 · Khách chưa xác nhận\nPhòng khám đang giữ chỗ cho anh/chị lúc ${a.tm} ngày mai. Anh/chị nhắn lại giúp phòng khám: CÓ để giữ lịch, hoặc ĐỔI để chọn giờ khác. Cảm ơn anh/chị.`;
+    }
+  },
+  care:{
+    label:'Tin chăm sóc sau dịch vụ',
+    prompt(){
+      const c = DB.care[0];
+      return `Soạn tin nhắn chăm sóc sau dịch vụ cho khách phòng khám da liễu, tiếng Việt, dưới 80 từ, giọng ân cần, hỏi tình trạng sau buổi làm, nhắc chăm sóc tại nhà chung chung (làm sạch dịu nhẹ, chống nắng), tuyệt đối không chẩn đoán, không kê thuốc, và mời khách báo lại nếu có bất thường để bác sĩ xem. Khách: ${c.nm}, dịch vụ ${c.svc}, mốc ${c.mark}.`;
+    },
+    fallback(){
+      const c = DB.care[0];
+      return `Chào anh/chị ${c.nm}, phòng khám hỏi thăm sau buổi ${c.svc} hôm qua. Vùng da vừa làm anh/chị thấy thế nào ạ?\n\nMấy ngày này anh/chị làm sạch nhẹ nhàng, giữ ẩm và che chắn kỹ khi ra nắng giúp phòng khám nhé. Nếu có dấu hiệu bất thường, anh/chị chụp ảnh gửi lại để bác sĩ xem và hướng dẫn cụ thể.`;
+    }
+  },
+  idea:{
+    label:'Kịch bản video',
+    prompt(){
+      return `Gợi ý 3 kịch bản video ngắn 45 giây cho bác sĩ da liễu, tiếng Việt, mỗi kịch bản gồm: câu mở đầu giữ chân người xem, 3 ý chính, câu kết mời khách nhắn tin. Chủ đề lấy từ câu hỏi khách hỏi nhiều: ${DB.content.map(c=>c.t).join('; ')}. Không cam kết kết quả, không so sánh với cơ sở khác.`;
+    },
+    fallback(){
+      return `KỊCH BẢN 1 · Nám sau sinh có tự hết không?\nMở: "Nám sau sinh của chị đã hơn một năm chưa mờ, vì sao?"\nÝ 1: Nám nội tiết khác nám do nắng\nÝ 2: Vì sao bôi kem trắng da không giải quyết gốc\nÝ 3: Cần khám để biết loại nám trước khi điều trị\nKết: "Chị chụp vùng da và nhắn cho phòng khám để bác sĩ xem giúp."\n\nKỊCH BẢN 2 · Lấy mụn ở nhà sai chỗ nào?\nMở: "Ba thói quen nặn mụn khiến da để lại sẹo."\nÝ 1: Nặn khi nhân chưa gom\nÝ 2: Dụng cụ và tay chưa vô khuẩn\nÝ 3: Bỏ qua bước làm dịu sau khi nặn\nKết: "Nếu da đang viêm nhiều, chị nhắn phòng khám để được hướng dẫn."\n\nKỊCH BẢN 3 · Triệt lông bao nhiêu buổi thì hết?\nMở: "Vì sao có người 4 buổi đã sạch, có người 8 buổi vẫn còn?"\nÝ 1: Lông mọc theo chu kỳ\nÝ 2: Cơ địa và nội tiết ảnh hưởng số buổi\nÝ 3: Bỏ buổi giữa liệu trình làm chậm kết quả\nKết: "Chị nhắn phòng khám để được tư vấn số buổi phù hợp."`;
+    }
+  },
+  channel:{
+    label:'Phân tích kênh',
+    prompt(){
+      return `Phân tích ngắn gọn bằng tiếng Việt (dưới 160 từ) hiệu quả các kênh khách hàng của một phòng khám da liễu và đề xuất 3 việc cần làm tuần tới. Dữ liệu tỉ lệ khách hỏi theo kênh: ${DB.revBySrc.map(x=>x[0]+' '+x[1]+'%').join(', ')}. Có ${lateLeads().length} khách chưa được phản hồi đúng hạn. Chi phí nhân sự văn phòng 40 triệu/tháng, 186 khách hỏi, 57 khách dùng dịch vụ.`;
+    },
+    fallback(){
+      return `PHÂN TÍCH KÊNH · tháng 08/2026\n\nFacebook và TikTok đang mang về phần lớn khách hỏi (61%), nhưng tỉ lệ khách hỏi chuyển thành khách dùng dịch vụ chỉ đạt 31%. Điểm nghẽn nằm ở khâu phản hồi: hiện còn ${lateLeads().length} khách chưa được trả lời đúng hạn. Giới thiệu chiếm 21% và thường chốt nhanh nhất — đây là nguồn rẻ nhất nhưng chưa có cơ chế khuyến khích.\n\nBa việc tuần tới\n1. Đặt hạn phản hồi 15 phút trong giờ hành chính, ngoài giờ trả lời trước 9 giờ sáng hôm sau.\n2. Gắn mã nguồn cho mọi khách hỏi để đo chính xác từng kênh.\n3. Thử chương trình giới thiệu cho nhóm khách đã hoàn tất liệu trình.`;
+    }
+  }
+};
+
+async function runAI(key){
+  const job = AI_JOBS[key]; if(!job) return;
+  const box = $('#aibox');
+  if(box) box.innerHTML = `<div class="ai-out"><span class="spin"></span> Trợ lý đang soạn bản nháp…</div>`;
+  let text = '';
+  try{
+    const res = await fetch("https://api.anthropic.com/v1/messages",{
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({
+        model:"claude-sonnet-4-6", max_tokens:1000,
+        messages:[{role:"user", content: job.prompt() + "\n\nChỉ trả về nội dung, không thêm lời dẫn."}]
+      })
+    });
+    const data = await res.json();
+    text = (data.content||[]).map(i=>i.type==='text'?i.text:'').join('\n').trim();
+  }catch(e){ text = ''; }
+  if(!text) text = job.fallback();
+  if(box){
+    box.innerHTML = `<div class="eyebrow" style="margin:16px 0 6px">Bản nháp · ${job.label}</div>
+      <div class="ai-out" id="aitext">${esc(text)}</div>
+      <div style="display:flex;gap:8px;margin-top:10px">
+        <button class="btn sm ghost" data-act="copy">Sao chép</button>
+        <button class="btn sm line" data-ai="${key}">Soạn lại</button>
+      </div>
+      <p class="note" style="margin-top:10px">Bản nháp do trợ lý soạn. Bác sĩ duyệt trước khi gửi cho khách.</p>`;
+  } else {
+    openSheet(`<h2>${job.label}</h2><div class="ai-out" id="aitext">${esc(text)}</div>
+      <button class="btn full ghost" style="margin-top:12px" data-act="copy">Sao chép</button>`);
+  }
+}
+
+/* =========================================================
+   TRANG: QUY TRÌNH & DI SẢN
+   ========================================================= */
+function vSOP(){
+  const done = DB.sop.filter(s=>s.done).length;
+  return `
+  <div style="padding-top:14px">
+    <div class="card">
+      <div class="card-h"><h2>Sổ tay nghề của phòng khám</h2><span class="eyebrow" style="margin-left:auto">${done}/${DB.sop.length} đã chốt</span></div>
+      <p class="sub">Đây là phần được chuyển giao cho thế hệ sau: cách làm, chứ không chỉ danh sách khách.</p>
+      ${DB.sop.map(s=>`
+        <div class="task">
+          <span class="dot ${s.done?'':'warn'}"></span>
+          <div class="b"><div class="t1">${esc(s.t)}</div><div class="t2">Người giữ quy trình: ${esc(s.o)}</div></div>
+          <span class="tag ${s.done?'g':s.v==='Chưa có'?'r':'o'}">${esc(s.v)}</span>
+        </div>`).join('')}
+    </div>
+    <div class="card">
+      <div class="card-h"><h2>Tiến độ kế nghiệp</h2><span class="eyebrow" style="margin-left:auto">Hoàng Duy Khang</span></div>
+      <div style="padding:7px 0"><div style="display:flex;justify-content:space-between;font-size:13.5px"><span>Quy trình đã tiếp nhận</span><b class="mono">5/12</b></div><div class="bar-track"><div class="bar-fill low" style="width:42%"></div></div></div>
+      <div style="padding:7px 0"><div style="display:flex;justify-content:space-between;font-size:13.5px"><span>Buổi đi cùng bác sĩ</span><b class="mono">8/8</b></div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div>
+      <div style="padding:7px 0"><div style="display:flex;justify-content:space-between;font-size:13.5px"><span>Báo cáo tự làm được</span><b class="mono">3/8</b></div><div class="bar-track"><div class="bar-fill bad" style="width:38%"></div></div></div>
+      <p class="note" style="margin-top:12px">Mục tiêu 90 ngày: Khang tự chạy được báo cáo tuần và chủ trì cuộc họp vận hành thứ Hai.</p>
+    </div>
+  </div>`;
+}
+
+/* =========================================================
+   TRANG: LỘ TRÌNH DỰ ÁN
+   ========================================================= */
+function vRoadmap(){
+  return `
+  <div style="padding-top:14px">
+    <div class="card">
+      <span class="eyebrow">Mục tiêu xuyên suốt</span>
+      <h2 style="font-size:19px;letter-spacing:-.02em;margin:6px 0 8px">Vận hành hiệu quả hôm nay · Ứng dụng AI đúng cách · Chuyển giao cho thế hệ sau</h2>
+      <p class="sub" style="margin-bottom:14px">Nhìn đúng → Chuẩn hóa → Chạy thử → Đo hiệu quả → Chuyển giao</p>
+      <div class="kpis" style="margin:0">
+        <div class="kpi"><div class="n">10</div><div class="l">ngày chẩn đoán</div></div>
+        <div class="kpi"><div class="n">90</div><div class="l">ngày pilot</div></div>
+        <div class="kpi"><div class="n">3</div><div class="l">luồng chạy thật</div></div>
+        <div class="kpi"><div class="n">1</div><div class="l">bảng điều hành</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2>Lộ trình đồng hành</h2></div>
+      <div class="phase"><div class="num">GĐ 1 · 10N</div><div><h3>Chẩn đoán</h3><p>Hiểu đúng hiện trạng và lập đường cơ sở.</p></div></div>
+      <div class="phase"><div class="num">GĐ 2 · 20N</div><div><h3>Chuẩn hóa</h3><p>Mô tả công việc, quy trình, checklist, KPI và mẫu báo cáo.</p></div></div>
+      <div class="phase"><div class="num">GĐ 3 · 30N</div><div><h3>Chạy pilot</h3><p>Ba luồng: khách hàng – đặt lịch; chăm sóc sau dịch vụ; nhân sự – KPI.</p></div></div>
+      <div class="phase"><div class="num">GĐ 4 · 30N</div><div><h3>Tối ưu</h3><p>Đo trước – sau, đào tạo, điều chỉnh và khóa bản V1.0.</p></div></div>
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2>Tài liệu cần gửi để bắt đầu</h2><span class="eyebrow" style="margin-left:auto">${S.prepDone.length}/${DB.prep.length}</span></div>
+      <p class="sub">Chưa có mục nào thì cứ đánh dấu “chưa có” — đó cũng là dữ liệu.</p>
+      ${DB.prep.map((p,i)=>`
+        <button class="check ${S.prepDone.includes(i)?'done':''}" data-prep="${i}">
+          <span class="box ${S.prepDone.includes(i)?'on':''}">${S.prepDone.includes(i)?'✓':''}</span>
+          <span class="ct">${esc(p)}</span>
+        </button>`).join('')}
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2>Chi phí theo từng bước</h2></div>
+      <div class="phase"><div class="num">BƯỚC ĐẦU</div><div><h3>Chẩn đoán vận hành · 10 ngày</h3><p>Bản đồ hiện trạng, điểm thất thoát, KPI nền và đề án pilot.</p><p style="color:var(--forest-2);font-weight:700;margin-top:6px">18 triệu</p></div></div>
+      <div class="phase"><div class="num">SAU CHẨN ĐOÁN</div><div><h3>Pilot HCOS · 90 ngày</h3><p>Chuẩn hóa, cấu hình, đào tạo, chạy thử và tối ưu.</p><p style="color:var(--forest-2);font-weight:700;margin-top:6px">88 – 108 triệu</p></div></div>
+      <p class="note">Phí pilot chốt sau chẩn đoán theo phạm vi thực tế. Chi phí phần mềm và lập trình đặc thù được dự toán riêng.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2>Nguyên tắc đồng hành</h2></div>
+      ${['Chưa đánh giá hay cắt giảm nhân sự khi chưa có số liệu','Không thay đổi hoạt động chuyên môn y khoa','Dữ liệu khách hàng thuộc phòng khám và được bảo mật','AI chỉ hỗ trợ, mọi quyết định quan trọng có người phê duyệt','Làm từng phần nhỏ, chạy được rồi mới mở rộng','Đích đến là hệ thống bác sĩ và con trai làm chủ được'].map(x=>`<div class="row"><span>${x}</span></div>`).join('')}
+    </div>
+    <p class="note" style="margin:0 0 20px">Lê Tuyết · Chuyên gia tư vấn hệ thống quản trị · Bản đề xuất sơ bộ 08/2026</p>
+  </div>`;
+}
+
+/* =========================================================
+   TRANG: THÊM
+   ========================================================= */
+function vMore(){
+  return `
+  <div style="padding-top:14px">
+    <div class="card">
+      <div class="card-h"><h2>Các phần khác của hệ điều hành</h2></div>
+      <div class="grid5">
+        ${NAV2.map((n,i)=>`<button class="mod" data-go="${n.id}"><span class="ic ${i===3?'o':''}">${ICON[n.ic]}</span><span>${n.nm}</span></button>`).join('')}
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-h"><h2>Phòng khám</h2></div>
+      <div class="row"><span>Cơ sở</span><b>${esc(DB.clinic.branch)}</b></div>
+      <div class="row"><span>Giờ làm việc</span><b>08:00 – 20:00</b></div>
+      <div class="row"><span>Người dùng</span><b>BS. Hoàng Duy Thanh · Chủ phòng khám</b></div>
+      <div class="row"><span>Phiên bản</span><b class="mono">HCOS Pilot 0.1</b></div>
+    </div>
+  </div>`;
+}
+
+/* =========================================================
+   Bộ định tuyến + sự kiện
+   ========================================================= */
+const VIEWS = {dash:vDash, crm:vCRM, booking:vBooking, care:vCare, more:vMore, team:vTeam, finance:vFinance, media:vMedia, ai:vAI, sop:vSOP, roadmap:vRoadmap};
+function renderView(){ $('#view').innerHTML = (VIEWS[S.view]||vDash)(); }
+function render(){ renderNav(); renderTop(); renderView(); }
+
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-go],[data-act],[data-f],[data-day],[data-stage],[data-prep],[data-ai]');
+  if(!el) return;
+
+  if(el.dataset.go){ closeSheet(); go(el.dataset.go); return; }
+  if(el.dataset.f){ S.crmFilter = el.dataset.f; S.view='crm'; render(); return; }
+  if(el.dataset.day !== undefined && el.dataset.day !== ''){ S.apptDay = +el.dataset.day; renderView(); return; }
+  if(el.dataset.stage){ S.crmFilter = el.dataset.stage; go('crm'); return; }
+  if(el.dataset.ai){ if(S.view!=='ai'){ S.view='ai'; render(); } runAI(el.dataset.ai); return; }
+  if(el.dataset.prep !== undefined && el.dataset.prep !== ''){
+    const i = +el.dataset.prep;
+    S.prepDone = S.prepDone.includes(i) ? S.prepDone.filter(x=>x!==i) : [...S.prepDone, i];
+    save(); renderView(); return;
+  }
+
+  const [cmd, arg, arg2] = (el.dataset.act||'').split(':');
+  switch(cmd){
+    case 'lead': sheetLead(arg); break;
+    case 'view': go(arg); break;
+    case 'savelead': {
+      const l = DB.leads.find(x=>x.id===arg);
+      const stg = $('#stg').value, own = $('#own').value, n = $('#lognote').value.trim();
+      l.stage = stg; l.own = own; l.wait = 0;
+      l.log.push(['Vừa xong', n || 'Cập nhật trạng thái: ' + STAGES.find(s=>s.id===stg).nm]);
+      closeSheet(); save(); render(); toast('Đã lưu và ghi nhận lần liên hệ');
+      break;
+    }
+    case 'draft': runAI('care'); break;
+    case 'appt': {
+      const a = DB.appts.find(x=>x.id===arg); a.st = arg2;
+      save(); renderView();
+      toast(arg2==='den' ? 'Đã ghi nhận khách đến, việc chăm sóc sẽ tự tạo sau buổi' : arg2==='xac' ? 'Đã xác nhận lịch hẹn' : arg2==='bo' ? 'Đã ghi nhận bỏ hẹn' : 'Đã chuyển về chờ xác nhận');
+      break;
+    }
+    case 'remind': runAI('remind'); break;
+    case 'care': {
+      const a = DB.appts.find(x=>x.id===arg);
+      DB.care.unshift({id:'C'+Date.now(), nm:a.nm, svc:a.svc, mark:'Sau 1 ngày', due:1, own:'Trần Minh Quân', act:'Hỏi phản ứng sau buổi và dặn chăm sóc tại nhà', done:false});
+      go('care'); toast('Đã tạo việc chăm sóc sau dịch vụ');
+      break;
+    }
+    case 'donecare': S.careDone = [...S.careDone, arg]; save(); renderView(); renderNav(); toast('Đã đánh dấu hoàn tất'); break;
+    case 'undocare': S.careDone = S.careDone.filter(x=>x!==arg); save(); renderView(); renderNav(); break;
+    case 'report': runAI('report'); break;
+    case 'idea': runAI('idea'); break;
+    case 'copy': {
+      const t = $('#aitext'); if(!t) break;
+      navigator.clipboard?.writeText(t.textContent).then(()=>toast('Đã sao chép bản nháp')).catch(()=>toast('Không sao chép được, bạn bôi đen để chép nhé'));
+      break;
+    }
+    case 'newlead': sheetNewLead(); break;
+    case 'newappt': sheetNewAppt(); break;
+    case 'createlead': {
+      const nm = $('#nl_nm').value.trim(), ph = $('#nl_ph').value.trim();
+      if(!nm || !ph){ toast('Cần tên và số điện thoại để tạo hồ sơ khách'); break; }
+      DB.leads.unshift({
+        id:'L-'+(2421+DB.leads.length), nm, ph, src:$('#nl_src').value, stage:'moi',
+        own:$('#nl_own').value, svc:$('#nl_svc').value, wait:0,
+        note:$('#nl_note').value.trim()||'Khách mới ghi nhận, chưa tư vấn.',
+        log:[['Vừa xong','Tạo hồ sơ khách mới']]
+      });
+      closeSheet(); S.crmFilter='moi'; go('crm'); toast('Đã thêm khách mới vào danh sách');
+      break;
+    }
+    case 'createappt': {
+      const nm = $('#ap_nm').value.trim(), tm = $('#ap_tm').value;
+      if(!nm || !tm){ toast('Cần tên khách và giờ hẹn'); break; }
+      DB.appts.push({id:'A'+Date.now(), d:+$('#ap_d').value, tm, nm, svc:$('#ap_svc').value, ktv:$('#ap_ktv').value, st:'cho'});
+      DB.appts.sort((a,b)=> a.d-b.d || a.tm.localeCompare(b.tm));
+      S.apptDay = +$('#ap_d').value;
+      closeSheet(); renderView(); toast('Đã đặt lịch, đang chờ khách xác nhận');
+      break;
+    }
+  }
+});
+
+function sheetNewLead(){
+  openSheet(`
+    <h2>Thêm khách mới</h2>
+    <p class="note" style="margin-bottom:14px">Khách phải có nguồn và người phụ trách ngay từ đầu để không rơi giữa các bước.</p>
+    <div class="field"><label>Họ và tên</label><input id="nl_nm" placeholder="Ví dụ: Nguyễn Thu Trang"></div>
+    <div class="field"><label>Số điện thoại</label><input id="nl_ph" placeholder="09xx xxx xxx" inputmode="tel"></div>
+    <div class="field"><label>Khách đến từ đâu</label><select id="nl_src">${SRC.map(s=>`<option>${s}</option>`).join('')}</select></div>
+    <div class="field"><label>Dịch vụ quan tâm</label><select id="nl_svc">${DB.services.map(s=>`<option>${s}</option>`).join('')}</select></div>
+    <div class="field"><label>Người phụ trách</label><select id="nl_own">${DB.staff.map(s=>`<option>${s.nm}</option>`).join('')}<option>Chưa phân</option></select></div>
+    <div class="field"><label>Ghi chú</label><textarea id="nl_note" placeholder="Khách hỏi gì, hẹn liên hệ lại lúc nào"></textarea></div>
+    <button class="btn full" data-act="createlead">Tạo hồ sơ khách</button>
+  `);
+}
+function sheetNewAppt(){
+  openSheet(`
+    <h2>Đặt lịch mới</h2>
+    <div class="field"><label>Tên khách</label><input id="ap_nm" placeholder="Ví dụ: Trần Khánh Ly"></div>
+    <div class="field"><label>Ngày</label><select id="ap_d">${[0,1,2].map(d=>`<option value="${d}" ${d===S.apptDay?'selected':''}>${dayName(d)}</option>`).join('')}</select></div>
+    <div class="field"><label>Giờ hẹn</label><input id="ap_tm" type="time" value="09:00"></div>
+    <div class="field"><label>Dịch vụ</label><select id="ap_svc">${DB.services.map(s=>`<option>${s}</option>`).join('')}</select></div>
+    <div class="field"><label>Người thực hiện</label><select id="ap_ktv"><option>BS. Thanh</option><option>KTV 5748</option><option>KTV 14914</option></select></div>
+    <button class="btn full" data-act="createappt">Đặt lịch</button>
+    <p class="note" style="margin-top:10px">Lịch mới ở trạng thái chờ xác nhận. Lễ tân gọi xác nhận trước 18 giờ hôm trước.</p>
+  `);
+}
+
+/* ---------- Khởi động ---------- */
+load().then(render);
+</script>
+</body>
+</html>

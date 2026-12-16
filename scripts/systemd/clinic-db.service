@@ -1,0 +1,11 @@
+[Unit]
+Description=Clinic PostgreSQL (.data/pg, cổng 55433)
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/bash %h/dr_duythanh/scripts/db.sh start
+ExecStop=/bin/bash %h/dr_duythanh/scripts/db.sh stop
+
+[Install]
+WantedBy=clinic.target

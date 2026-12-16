@@ -1,0 +1,593 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Cureus</journal-id><journal-id journal-id-type="iso-abbrev">Cureus</journal-id><journal-id journal-id-type="pmc-domain-id">2757</journal-id><journal-id journal-id-type="pmc-domain">cureus</journal-id><journal-id journal-id-type="nlm-id">101596737</journal-id><journal-title-group><journal-title>Cureus</journal-title></journal-title-group><issn pub-type="epub">2168-8184</issn><?publisher_abbrev cureusinc?><publisher><publisher-name>Cureus Inc.</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11383643</article-id><article-id pub-id-type="pmcid-ver">PMC11383643.1</article-id><article-id pub-id-type="pmcaid">11383643</article-id><article-id pub-id-type="pmcaiid">11383643</article-id><article-id pub-id-type="pmid">39258084</article-id><article-id pub-id-type="doi">10.7759/cureus.66595</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Plastic Surgery</subject></subj-group><subj-group><subject>Otolaryngology</subject></subj-group></article-categories><title-group><article-title>Thin Skin in Rhinoplasty: Considerations for Camouflaging Dorsal Nasal Irregularities</article-title></title-group><contrib-group><contrib contrib-type="editor"><name name-style="western"><surname>Muacevic</surname><given-names initials="A">Alexander</given-names></name></contrib><contrib contrib-type="editor"><name name-style="western"><surname>Adler</surname><given-names initials="JR">John R</given-names></name></contrib></contrib-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Daoud</surname><given-names initials="RM">Reda M</given-names></name><xref rid="aff-1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Alelyani</surname><given-names initials="AA">Abdulrahman A</given-names></name><xref rid="aff-2" ref-type="aff">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Bakhamees</surname><given-names initials="BH">Basel H</given-names></name><xref rid="aff-3" ref-type="aff">3</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Almutairi</surname><given-names initials="RF">Ruyuf F</given-names></name><xref rid="aff-2" ref-type="aff">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>AlSufyani</surname><given-names initials="N">Naif</given-names></name><xref rid="aff-4" ref-type="aff">4</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Ayoub</surname><given-names initials="AY">Ahmed Y</given-names></name><xref rid="aff-5" ref-type="aff">5</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Alshehri</surname><given-names initials="AM">Abdulaziz M</given-names></name><xref rid="aff-6" ref-type="aff">6</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Alali</surname><given-names initials="HA">Hatoun A</given-names></name><xref rid="aff-7" ref-type="aff">7</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Basri</surname><given-names initials="BW">Bayan W</given-names></name><xref rid="aff-8" ref-type="aff">8</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Alhazmi</surname><given-names initials="RM">Rema M</given-names></name><xref rid="aff-9" ref-type="aff">9</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Aldoughan</surname><given-names initials="A">Alghaydaa</given-names></name><xref rid="aff-10" ref-type="aff">10</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Alghofaili</surname><given-names initials="J">Juri</given-names></name><xref rid="aff-11" ref-type="aff">11</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Alhayyan</surname><given-names initials="EM">Ebtehal M</given-names></name><xref rid="aff-12" ref-type="aff">12</xref></contrib><contrib contrib-type="author" corresp="yes"><name name-style="western"><surname>Awaji</surname><given-names initials="BH">Bassam H</given-names></name><xref rid="aff-13" ref-type="aff">13</xref></contrib></contrib-group><aff id="aff-1">
+<label>1</label>
+Otolaryngology (ENT), King Salman Armed Forces Hospital in Nortwestren Region, Tabuk, SAU </aff><aff id="aff-2">
+<label>2</label>
+Medicine, University of Tabuk, Tabuk, SAU </aff><aff id="aff-3">
+<label>3</label>
+Medicine, King Abdulaziz University, Jeddah, SAU </aff><aff id="aff-4">
+<label>4</label>
+Medicine and Surgery, Taif University, Taif, SAU </aff><aff id="aff-5">
+<label>5</label>
+Medicine, Jazan University, Gizan, SAU </aff><aff id="aff-6">
+<label>6</label>
+Medicine, King Khalid University, Abha, SAU </aff><aff id="aff-7">
+<label>7</label>
+Medicine and Surgery, University of Tabuk, Tabuk, SAU </aff><aff id="aff-8">
+<label>8</label>
+Hospital Medicine, Manchester Royal Infirmary, Manchester, GBR </aff><aff id="aff-9">
+<label>9</label>
+Otorhinolaryngology, Taibah University, AlMadinah AlMunawwarah, SAU </aff><aff id="aff-10">
+<label>10</label>
+Medicine, King Faisal University, Al-Ahsa, SAU </aff><aff id="aff-11">
+<label>11</label>
+Medicine, Qassim University, Buraydah, SAU </aff><aff id="aff-12">
+<label>12</label>
+Critical Care, Abqaiq General Hospital, Qatif, SAU </aff><aff id="aff-13">
+<label>13</label>
+Otolaryngology (ENT), King Fahad Specialist Hospital, Riyadh, SAU </aff><author-notes><corresp id="cor1">
+Bassam H. Awaji <email>dr.awajib@gmail.com</email>
+</corresp></author-notes><pub-date date-type="pub" publication-format="electronic"><day>10</day><month>8</month><year>2024</year></pub-date><pub-date date-type="collection" publication-format="electronic"><month>8</month><year>2024</year></pub-date><volume>16</volume><issue>8</issue><issue-id pub-id-type="pmc-issue-id">467932</issue-id><elocation-id>e66595</elocation-id><history><date date-type="accepted"><day>10</day><month>8</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>10</day><month>08</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>10</day><month>09</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-09-11 17:25:16.723"><day>11</day><month>09</month><year>2024</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2024, Daoud et al.</copyright-statement><copyright-year>2024</copyright-year><copyright-holder>Daoud et al.</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY 4.0., which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="cureus-0016-00000066595.pdf"><?pdf-name cureus-0016-00000066595.pdf?><?pdf-size 679243?><?pdf-md5 7f9ec84f0c9c04a2f03eb1d47bd3ccf4?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:97ec/11383643/7f9ec84f0c9c/cureus-0016-00000066595.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.cureus.com/articles/280752-thin-skin-in-rhinoplasty-considerations-for-camouflaging-dorsal-nasal-irregularities">This article is available from https://www.cureus.com/articles/280752-thin-skin-in-rhinoplasty-considerations-for-camouflaging-dorsal-nasal-irregularities</self-uri><abstract><p>Thin skin presents a challenge for achieving optimal aesthetic outcomes and minimizing complications. The review analyzes various materials and techniques employed to achieve this goal. A comprehensive electronic search was conducted across various medical databases, retrieved 965 studies, from which 15 studies were eligible for inclusion in this review with a total number of 679 patients with thin nasal skin. Techniques that promote graft integration, minimize resorption, and provide a smooth dorsal contour are crucial for thin-skinned patients. Diced cartilage with PRP, fascia lata grafts, and laser-assisted rhinoplasty appear to be particularly effective based on the available evidence. Platelet-rich fibrin (PRF) appears to play a role in some techniques by enhancing healing and tissue regeneration. Natural materials, like fascia lata and ligamentous grafts, offer potential benefits but require further exploration. Fat grafting techniques show promise but necessitate more research. This review provides a comprehensive overview of various techniques for addressing dorsal irregularities in rhinoplasty for patients with thin skin. Surgeons can utilize this information to select the most appropriate approach for achieving optimal aesthetic outcomes while minimizing complications.</p></abstract><kwd-group kwd-group-type="author"><kwd>laser-assisted rhinoplasty</kwd><kwd>fascia lata grafts</kwd><kwd>graft integration</kwd><kwd>dorsal nasal irregularity</kwd><kwd>thin nasal skin</kwd><kwd>rhinoplasty</kwd></kwd-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="intro"><title>Introduction and background</title><p>Rhinoplasty, also known as nose reshaping, is one of the most commonly performed cosmetic procedures worldwide [<xref rid="REF1" ref-type="bibr">1</xref>]. Achieving optimal aesthetic and functional outcomes in rhinoplasty relies on meticulous surgical technique and careful consideration of various anatomical factors. One such crucial factor is nasal skin thickness [<xref rid="REF2" ref-type="bibr">2</xref>].</p><p>The thin nasal skin is a delicate tissue that offers minimal camouflage for the underlying skeletal framework. This can lead to several potential complications, including visibility of underlying structures such as bony irregularities and cartilage contours more apparent, potentially affecting the aesthetic outcome. Furthermore, achieving a sculpted and defined nasal tip can be challenging with thin skin, as aggressive maneuvers might lead to irregularities or shine-through [<xref rid="REF3" ref-type="bibr">3</xref>]. Thin skin might be more susceptible to complications like wound healing problems, skin necrosis, and scar formation [<xref rid="REF4" ref-type="bibr">4</xref>].</p><p>Understanding the specific considerations for rhinoplasty in patients with thin skin is critical for surgeons to optimize outcomes, minimize complications, and achieve patient satisfaction [<xref rid="REF1" ref-type="bibr">1</xref>]. This systematic review provides a comprehensive analysis of the current evidence regarding considerations for thin-skinned patients undergoing rhinoplasty to camouflage or correct dorsal nasal deformities to inform evidence-based surgical decision-making.</p></sec><sec sec-type="review"><title>Review</title><p>Methods</p><p>This systematic review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines [<xref rid="REF5" ref-type="bibr">5</xref>]. </p><p>Search strategy</p><p>A comprehensive electronic search was conducted across various medical databases, including PubMed, MEDLINE, Embase, and Cochrane Central Register of Controlled Trials (CENTRAL). The search strategy employed relevant keywords and MeSH terms related to rhinoplasty, thin skin, and surgical considerations. Boolean operators (AND, OR, NOT) were used to combine search terms and refine the results. The search was performed on articles published in English from 2000 until June 28, 2024 (Appendix A).</p><p>Inclusion and exclusion criteria</p><p>Study design included clinical trials, observational studies (cohort studies, case-control studies), and case series reporting on rhinoplasty outcomes in patients with thin nasal skin. The participants included adults undergoing primary or revision rhinoplasty. Surgical techniques were specifically tailored for rhinoplasty in patients with thin skin. Aesthetic and functional outcomes of rhinoplasty included patient satisfaction, complication rates, and long-term results.</p><p>Excluded studies were either not published in English, were reviews, editorials, or letters to the editor, did not address rhinoplasty considerations for thin skin, or involved animal or cadaveric studies.</p><p>Selection of studies</p><p>Two independent reviewers screened titles and abstracts of all retrieved citations to identify potentially relevant studies. Full-text articles of studies meeting the inclusion criteria were retrieved and further assessed for eligibility by the same reviewers. Disagreements were resolved through discussion or by consulting a third reviewer.</p><p>Data extraction</p><p>A standardized data extraction form was developed to record relevant information from the included studies. The data extracted included study characteristics (author, year, study design), patient demographics (age, sex), surgical technique details, and outcome measures (aesthetic outcomes, complications, patient satisfaction).</p><p>Data synthesis</p><p>The initial search resulted in 965 studies. After the removal of duplicates and excluded studies, 15 studies with a total number of 890 patients (of which 679 patients had nasal thin skin) were eligible for this review (Figure <xref rid="FIG1" ref-type="fig">1</xref>) [<xref rid="REF6" ref-type="bibr">6</xref>]. Extracted data were tabulated (Table <xref rid="TAB1" ref-type="table">1</xref>) and summarized narratively.</p><p> </p><fig position="anchor" fig-type="figure" id="FIG1" orientation="portrait"><label>Figure 1</label><caption><title>PRISMA flow chart of the included studies.</title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="cureus-0016-00000066595-i01.jpg"><?image-name cureus-0016-00000066595-i01.jpg?><?image-size 93453?><?image-md5 401b531e32a4591e91dc26b86463e70a?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 2975?><?image-original-width 3000?><?image-scaled-height 744?><?image-scaled-width 750?><?image-cloudpmc-urn urn:cdn:blobs/97ec/11383643/401b531e32a4/cureus-0016-00000066595-i01.jpg?><?thumb-name cureus-0016-00000066595-i01.gif?><?thumb-size 3521?><?thumb-md5 ed9c99c9a53e999a6d8233cca9f5200f?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 99?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/97ec/11383643/ed9c99c9a53e/cureus-0016-00000066595-i01.gif?></graphic></fig><p>Level of evidence</p><p>The level of evidence of the included studies was made using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) approach which ranks evidence from high (RCTs with low risk of bias) to very low (observational studies with high risk of bias) [<xref rid="REF7" ref-type="bibr">7</xref>].</p><p> </p><table-wrap position="float" id="TAB1" orientation="portrait"><label>Table 1</label><caption><title>Summary table of the included studies</title><p>M = male, n = number, NM = not mentioned, NA = not applicable.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Author, year
+</td><td rowspan="1" colspan="1">
+Country
+</td><td rowspan="1" colspan="1">
+study design
+ 
+</td><td rowspan="1" colspan="1">
+Number of patients
+</td><td rowspan="1" colspan="1">
+Age range(average)
+</td><td rowspan="1" colspan="1">
+Sex (m%)
+ 
+</td><td rowspan="1" colspan="1">
+Surgical techniques
+ 
+</td><td rowspan="1" colspan="1">
+Outcomes
+ 
+</td><td rowspan="1" colspan="1">
+Adverse effects
+ 
+</td><td rowspan="1" colspan="1">
+patients’ satisfaction
+ 
+</td><td rowspan="1" colspan="1">
+Treatment follow up (in months)
+ 
+</td><td rowspan="1" colspan="1">
+level of evidence
+ 
+</td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1">
+Santos et al., 2020 [<xref rid="REF8" ref-type="bibr">8</xref>]
+</td><td rowspan="1" colspan="1">
+Portugal
+</td><td rowspan="1" colspan="1">
+prospective study
+</td><td rowspan="1" colspan="1">
+200 (84 thin skin)
+</td><td rowspan="1" colspan="1">
+average 35.44 y
+</td><td rowspan="1" colspan="1">
+35%
+</td><td rowspan="1" colspan="1">
+Diced Cartilage (DC) Vs Shaved cartilage gel Plus Platelet-Rich Fibrin (SC+PRF)
+</td><td rowspan="1" colspan="1">
+SC+PRF resulted in better long-term aesthetic outcomes than DC, especially for patients with thin skin (p=0.001). SC+PRF achieved better outcomes regardless of the surgical approach (closed vs open rhinoplasty). Patients with SC+PRF had fewer postoperative irregularities on the nasal dorsum requiring correction compared to DC. No revision rhinoplasty was needed in the SC+PRF group, while 10 patients in the DC group required revision.
+</td><td rowspan="1" colspan="1">
+No major side effects were reported
+</td><td rowspan="1" colspan="1">
+Both groups showed improvement in aesthetic scores over time.
+</td><td rowspan="1" colspan="1">
+after 3 and 12
+</td><td rowspan="1" colspan="1">
+II
+</td><td rowspan="1" colspan="1"> </td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Hanci et al., 2019 [<xref rid="REF9" ref-type="bibr">9</xref>]
+</td><td rowspan="1" colspan="1">
+Turkey
+</td><td rowspan="1" colspan="1">
+Case series
+</td><td rowspan="1" colspan="1">
+52
+</td><td rowspan="1" colspan="1">
+22-40 (26.2 y)
+</td><td rowspan="1" colspan="1">
+61.53%
+</td><td rowspan="1" colspan="1">
+diced cartilage mixed with NCH gel
+</td><td rowspan="1" colspan="1">
+No irregularities, displacement, or absorption of the camouflage material observed. Patients satisfied with the aesthetic results. No adhesions at the osteotomy lines. No revision rhinoplasties needed.
+</td><td rowspan="1" colspan="1">
+No complications reported.
+</td><td rowspan="1" colspan="1">
+The study mentions patient satisfaction but doesn't provide specific data.
+</td><td rowspan="1" colspan="1">
+12
+</td><td rowspan="1" colspan="1">
+IV
+</td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1">
+Barone et al., 2020 [<xref rid="REF10" ref-type="bibr">10</xref>]
+</td><td rowspan="1" colspan="1">
+Italy
+</td><td rowspan="1" colspan="1">
+RCT
+</td><td rowspan="1" colspan="1">
+101
+</td><td rowspan="1" colspan="1">
+ 18–65 (38.5 y)
+</td><td rowspan="1" colspan="1">
+36.63%
+</td><td rowspan="1" colspan="1">
+diced cartilage Vs lipofilling Vs temporal fascia VS No camouflage
+</td><td rowspan="1" colspan="1">
+Patients in the diced cartilage group (Group 1) reported the highest satisfaction scores on the FACE-Q test (p &lt; 0.01). Group 1 also required the fewest secondary procedures. Both surgeons rated the aesthetic outcomes of the diced cartilage (Group 1) and fascia graft (Group 3) techniques as superior (p &lt; 0.01).
+</td><td rowspan="1" colspan="1"> </td><td rowspan="1" colspan="1">
+Diced cartilage camouflage resulted in the highest satisfaction scores for both patients and surgeons.
+</td><td rowspan="1" colspan="1">
+30
+</td><td rowspan="1" colspan="1">
+I
+</td><td rowspan="1" colspan="1"> </td></tr><tr style="background-color:#ccc"><td rowspan="2" colspan="1">
+Zheng et al., 2023 [<xref rid="REF11" ref-type="bibr">11</xref>]
+</td><td rowspan="2" colspan="1">
+China
+</td><td rowspan="2" colspan="1">
+prospective (no controls)
+</td><td rowspan="2" colspan="1">
+52
+</td><td rowspan="2" colspan="1">
+average 31.01±9.19 y
+</td><td rowspan="2" colspan="1">
+11.53%
+</td><td rowspan="2" colspan="1">
+Perichondrial edge graft for dorsal augmentation
+</td><td rowspan="2" colspan="1">
+Patients reported significant improvement in aesthetics and function based on the ROE scale (p &lt; 0.001). Increased satisfaction with the nasal dorsum was reported on the VAS scale (pre-op: 2.45, post-op: 8.55).
+</td><td rowspan="2" colspan="1">
+minimal complications as: 1 case of fat liquefaction (scarring) at the donor site. 2 cases required revision surgery due to graft warping.
+</td><td rowspan="2" colspan="1">
+Patients reported high satisfaction with the outcome based on standardized scales.
+</td><td rowspan="2" colspan="1">
+6 to 20
+</td><td rowspan="2" colspan="1">
+IV
+</td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="2" colspan="1">
+Karaaltın et al., 2007 [<xref rid="REF12" ref-type="bibr">12</xref>]
+</td><td rowspan="2" colspan="1">
+Turkey
+</td><td rowspan="2" colspan="1">
+prospective (no controls)
+</td><td rowspan="2" colspan="1">
+63
+</td><td rowspan="2" colspan="1">
+18 -43(28.7 y)
+</td><td rowspan="2" colspan="1">
+41.26%
+</td><td rowspan="2" colspan="1">
+Fascia Lata graft for dorsal camouflage in rhinoplasty
+</td><td rowspan="2" colspan="1">
+Questionnaire results showed satisfaction with the surgery and minimal donor site concerns. No visible irregularities were observed on the nasal dorsum post-surgery.
+</td><td rowspan="2" colspan="1">
+one patient reported scar and pain at the thigh donor site.
+</td><td rowspan="2" colspan="1">
+that all patients were satisfied with the cosmetic results
+</td><td rowspan="2" colspan="1">
+14-26
+</td><td rowspan="2" colspan="1">
+IV
+</td><td rowspan="1" colspan="1"> </td></tr><tr style="background-color:#ccc"><td rowspan="2" colspan="1">
+Cardenas  et al., 2007 [<xref rid="REF13" ref-type="bibr">13</xref>]
+</td><td rowspan="2" colspan="1">
+Colombia
+</td><td rowspan="2" colspan="1">
+prospective (no controls)
+</td><td rowspan="2" colspan="1">
+78
+</td><td rowspan="2" colspan="1">
+14-56 (15 y)
+</td><td rowspan="2" colspan="1">
+8.97%
+</td><td rowspan="2" colspan="1">
+lipoinjection of microfat grafts
+</td><td rowspan="2" colspan="1">
+High patient satisfaction with the procedure. One patient reported dissatisfaction unrelated to lipoinjection.
+</td><td rowspan="2" colspan="1">
+No major side effects reported at the injection sites or fat harvest area.
+</td><td rowspan="2" colspan="1">
+77 patients satisfied with the results.
+</td><td rowspan="2" colspan="1">
+1 to 36
+</td><td rowspan="2" colspan="1">
+IV
+</td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1">
+Lozada et al., 2020 [<xref rid="REF14" ref-type="bibr">14</xref>]
+</td><td rowspan="1" colspan="1">
+USA
+</td><td rowspan="1" colspan="1">
+prospective (no controls)
+</td><td rowspan="1" colspan="1">
+49
+</td><td rowspan="1" colspan="1">
+NM
+</td><td rowspan="1" colspan="1">
+NM
+</td><td rowspan="1" colspan="1">
+supracrural ligament graft
+</td><td rowspan="1" colspan="1">
+The supracrural ligament graft was a safe, simple, and effective camouflage graft for irregularities in rhinoplasty
+</td><td rowspan="1" colspan="1">
+No reported complications
+</td><td rowspan="1" colspan="1">
+NM
+</td><td rowspan="1" colspan="1">
+NM
+</td><td rowspan="1" colspan="1">
+IV
+</td><td rowspan="1" colspan="1"> </td></tr><tr style="background-color:#ccc"><td rowspan="2" colspan="1">
+Mohebbi et al., 2016 [<xref rid="REF15" ref-type="bibr">15</xref>]
+</td><td rowspan="2" colspan="1">
+Iran
+</td><td rowspan="2" colspan="1">
+RCT
+</td><td rowspan="1" colspan="1">
+24
+</td><td rowspan="1" colspan="1">
+22–48(31.25±6.93 y)
+</td><td rowspan="1" colspan="1">
+16.70%
+</td><td rowspan="2" colspan="1">
+Acellular dermis (ACD) Vs fascia lata
+</td><td rowspan="2" colspan="1">
+Fascia lata grafts resulted in less dorsal irregularity as detected by feel (palpation) at 12 months compared to ACD grafts.  ACD grafts showed a higher absorption rate than fascia lata grafts at 6 months, but this difference disappeared by 12 months.
+</td><td rowspan="2" colspan="1">
+No major complications were reported in either group.
+</td><td rowspan="2" colspan="1">
+Patients were more satisfied with the results of fascia lata grafts.
+</td><td rowspan="2" colspan="1">
+3,6 and 12
+</td><td rowspan="2" colspan="1">
+I
+</td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1">
+18
+</td><td rowspan="1" colspan="1">
+25-55(34.94±9.04 y)
+</td><td rowspan="1" colspan="1">
+16.70%
+</td><td rowspan="1" colspan="1"> </td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Bertossi et al., 2017 [<xref rid="REF16" ref-type="bibr">16</xref>]
+</td><td rowspan="1" colspan="1">
+Italy
+</td><td rowspan="1" colspan="1">
+prospective (no controls)
+</td><td rowspan="1" colspan="1">
+ 57 
+</td><td rowspan="1" colspan="1">
+31- 55y
+</td><td rowspan="1" colspan="1">
+45.61%
+</td><td rowspan="1" colspan="1">
+cartilage grafts in conjunction with collagen membrane.
+</td><td rowspan="1" colspan="1">
+The bilayered graft may lead to superior aesthetic outcomes with a balanced nasal tip and a fuller dorsum.  The technique avoids altering the thickness and texture of the overlying skin.
+</td><td rowspan="1" colspan="1">
+NM
+</td><td rowspan="1" colspan="1">
+Not assessed directly
+</td><td rowspan="1" colspan="1">
+6 to 12
+</td><td rowspan="1" colspan="1">
+IV
+</td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1">
+Ozturan et al., 2018 [<xref rid="REF17" ref-type="bibr">17</xref>]
+</td><td rowspan="1" colspan="1">
+Turkey
+</td><td rowspan="1" colspan="1">
+prospective (no controls)
+</td><td rowspan="1" colspan="1">
+11 (8 thin skin)
+</td><td rowspan="1" colspan="1">
+NM
+</td><td rowspan="1" colspan="1">
+54.50%
+</td><td rowspan="1" colspan="1">
+dermocartilaginous ligament as a flap to cover the nasal dorsum
+</td><td rowspan="1" colspan="1">
+There were no visible irregularities on the nasal dorsum post-operatively.
+</td><td rowspan="1" colspan="1">
+NM
+</td><td rowspan="1" colspan="1">
+all patients were satisfied with the aesthetic outcome.
+</td><td rowspan="1" colspan="1">
+6 to 37
+</td><td rowspan="1" colspan="1">
+IV
+</td><td rowspan="1" colspan="1"> </td></tr><tr style="background-color:#ccc"><td rowspan="4" colspan="1">
+Bertossi et al., 2021 [<xref rid="REF18" ref-type="bibr">18</xref>]
+</td><td rowspan="4" colspan="1">
+Italy
+</td><td rowspan="1" colspan="1">
+Cohort
+</td><td rowspan="1" colspan="1">
+25
+</td><td rowspan="1" colspan="1">
+18–51(27y)
+</td><td rowspan="1" colspan="1">
+52%
+</td><td rowspan="1" colspan="1">
+classic rhinoplasty Vs laser-assisted rhinoplasty
+</td><td rowspan="4" colspan="1">
+Laser-assisted rhinoplasty was feasible and safe. Laser group had a slightly longer operative time. Laser group showed less bleeding and faster edema resolution. Independent analysis showed a lower rate of residual defects in the laser group.
+</td><td rowspan="4" colspan="1">
+No major complications were observed in either group.
+</td><td rowspan="4" colspan="1">
+Patient satisfaction was higher in the laser group.
+</td><td rowspan="4" colspan="1">
+24–36
+</td><td rowspan="4" colspan="1">
+II
+</td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="3" colspan="1">
+Cohort
+</td><td rowspan="3" colspan="1">
+25
+</td><td rowspan="3" colspan="1">
+18–44(23y)
+</td><td rowspan="3" colspan="1">
+56%
+</td><td rowspan="3" colspan="1">
+laser-assisted rhinoplasty
+</td><td rowspan="1" colspan="1"> </td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Kovacevic et al., 2021 [<xref rid="REF19" ref-type="bibr">19</xref>]
+</td><td rowspan="1" colspan="1">
+Germany
+</td><td rowspan="1" colspan="1">
+Case series
+</td><td rowspan="1" colspan="1">
+107
+</td><td rowspan="1" colspan="1">
+NA
+</td><td rowspan="1" colspan="1">
+NA
+</td><td rowspan="1" colspan="1">
+Diced macrofat transfer bonded with PRF to the nasal dorsum
+</td><td rowspan="1" colspan="1">
+Good skin quality, no signs of shrinkage, marked scarring, or color changes, positive skin mobility test in all patients, fat survival confirmed by imaging
+</td><td rowspan="1" colspan="1">
+No perioperative complications or wound-healing issues
+</td><td rowspan="1" colspan="1">
+Not explicitly mentioned
+</td><td rowspan="1" colspan="1">
+14
+</td><td rowspan="1" colspan="1">
+IV
+</td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1">
+Storck et al., 2024 [<xref rid="REF20" ref-type="bibr">20</xref>]
+</td><td rowspan="1" colspan="1">
+Germany
+</td><td rowspan="1" colspan="1">
+Case series
+</td><td rowspan="1" colspan="1">
+21
+</td><td rowspan="1" colspan="1">
+NA
+</td><td rowspan="1" colspan="1">
+NA
+</td><td rowspan="1" colspan="1">
+Autologous fat transfer with platelet-rich fibrin (PRF)
+</td><td rowspan="1" colspan="1">
+Improved skin quality, concealed irregularities, optimized skin mobility
+</td><td rowspan="1" colspan="1">
+Not reported
+</td><td rowspan="1" colspan="1">
+Not assessed directly
+</td><td rowspan="1" colspan="1">
+12
+</td><td rowspan="1" colspan="1">
+IV
+</td><td rowspan="1" colspan="1"> </td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Niechajev et al., 2011 [<xref rid="REF21" ref-type="bibr">21</xref>]
+</td><td rowspan="1" colspan="1">
+Sweden
+</td><td rowspan="1" colspan="1">
+Prospective case series
+</td><td rowspan="1" colspan="1">
+44
+</td><td rowspan="1" colspan="1">
+18 -47 (27 y)
+</td><td rowspan="1" colspan="1">
+34%
+</td><td rowspan="1" colspan="1">
+Skoog rhinoplasty
+</td><td rowspan="1" colspan="1">
+The study found favorable outcomes in all cases. The Skoog technique effectively created a smooth nasal bridge and prevented irregularities that can occur with traditional reduction rhinoplasty. Additionally, it served as a useful rescue technique when too much dorsum was removed during surgery.
+</td><td rowspan="1" colspan="1">
+Very thin grafts sometimes resulted in visible and palpable edges, requiring secondary shaving or filing in four patients.
+</td><td rowspan="1" colspan="1">
+Not assessed directly but mentioned desired aesthetic outcomes based on patient requests
+</td><td rowspan="1" colspan="1">
+12
+</td><td rowspan="1" colspan="1">
+IV
+</td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1">
+Baptista et al., 2013 [<xref rid="REF22" ref-type="bibr">22</xref>]
+</td><td rowspan="1" colspan="1">
+France
+</td><td rowspan="1" colspan="1">
+Prospective case series
+</td><td rowspan="1" colspan="1">
+20
+</td><td rowspan="1" colspan="1">
+average 53y
+</td><td rowspan="1" colspan="1">
+only women
+</td><td rowspan="1" colspan="1">
+lipofilling to correct sequelae following rhinoplasty surgery.
+</td><td rowspan="1" colspan="1">
+Eighteen patients achieved satisfactory results after one procedure. Two patients required a second lipofilling session. Complications were minimal, with some patients experiencing bruising and swelling after the Coleman technique procedure. The microinjection technique resulted in less bruising and swelling.
+</td><td rowspan="1" colspan="1">
+Bruising and swelling due to the Coleman technique for fat harvesting.
+</td><td rowspan="1" colspan="1">
+Not assessed directly but mentioned desired aesthetic outcomes based on patient requests
+</td><td rowspan="1" colspan="1">
+18-24
+</td><td rowspan="1" colspan="1">
+IV
+</td><td rowspan="1" colspan="1"> </td></tr></tbody></table></table-wrap><p> </p><p>Results</p><p>Santos et al. [<xref rid="REF8" ref-type="bibr">8</xref>] conducted a prospective study comparing two different techniques for dorsal camouflage after rhinoplasty: diced cartilage (DC) and shaved cartilage plus platelet-rich fibrin (SC+PRF). The study involved 200 Caucasian Mediterranean patients undergoing primary reduction rhinoplasty. The patients had a mean age of 35.44 years undergoing primary reduction rhinoplasty (132 in the DC group, 68 in the SC+PRF group). Aesthetic outcomes were assessed using the Utrecht Questionnaire (UQ) with a visual analog scale (VAS) before and after surgery (3 and 12 months). Regarding skin type, there were 84 (42.0%) thin-skinned, 87 (43.5%) intermediate-skinned, and 29 (14.5%) thick-skinned patients.</p><p>In the DC method, the cartilage was cut into small pieces and used as a paste for dorsal camouflage. While in the SC+PRF technique; the cartilage is shaved into thin pieces and mixed with a fibrin clot derived from the patient's own blood.</p><p>The key finding is that according to VAS scores, SC+PRF (pre-operative: 3.85 ± 0.17, post-operative: 8.19 ±0.12) resulted in significantly better aesthetic outcomes compared to DC (pre-operative: 3.78±0.10, post-operative: 7.79 ±0.09), particularly at 12 months post-surgery (p=0.004). This improvement was most notable in patients with thin skin (p = 0.001). Additionally, the SC+PRF group experienced no postoperative nasal dorsum irregularities, whereas 10 patients showed some irregularities requiring correction occurred in the DC group.</p><p>Overall, the study suggests that SC+PRF offers advantages over DC in dorsal camouflage rhinoplasty, especially for patients with thin skin or those requiring more extensive camouflage. The benefits of SC+PRF were statistically significant and independent of the surgical approach (open or closed) (p = 0.017, p = 0.046), respectively.</p><p>Level of Evidence II: A Well-Designed Prospective Comparative Trial</p><p>Hanci et al. explored a new technique for covering grafts used in rhinoplasty (dorsal camouflage) on thin-skinned patients [<xref rid="REF9" ref-type="bibr">9</xref>]. A total of 52 patients (29 females and 23 males) underwent primary open approach rhinoplasty with nasal dorsum enhancement using DC, NCH gel, and blood mixture. Their ages ranged between 22 and 40 years (mean age, 26.2 years).</p><p>In this technique, cartilage grafts were harvested from the septum, tragus, and concha of the ear or rib. The DC was mixed with 1 cc of NCH gel and peripheral blood to form a paste-like consistency, and the mixture was applied to the nasal dorsum using a dorsal retractor. No irregularities, displacement, or absorption of the camouflage material were observed after one year. There were no complications, and all patients were satisfied with the aesthetic results.</p><p>The authors reported that this method is effective, simple, and timesaving, and reduces adhesions at the osteotomy lines. Overall, this pilot study suggests that DC with NCH gel and blood might be a promising technique for dorsal camouflage in rhinoplasty, particularly for thin-skinned patients. However, due to the study design limitations (small sample size, no control group, relatively short follow-up), more robust studies are needed for conclusive evidence.</p><p>Level of Evidence IV: Case Series With No Control Group</p><p>Barone et al. conducted an RCT comparing different techniques for covering grafts used in rhinoplasty (dorsal camouflage) on patients with thin skin [<xref rid="REF10" ref-type="bibr">10</xref>]. One hundred one patients (64 females and 37 males) with confirmed thin skin underwent primary rhinoplasty (both functional and cosmetic). The average patient’s age was 38.5 years.</p><p>Patients were randomly assigned to one of four groups, Group 1 (n=27): DC Camouflage - Cartilage pieces used to cover the dorsum. Group 2 (n=25): Lipofilling Camouflage - Fat grafting used for camouflage. Group 3 (n=24): Temporal Fascia Graft Camouflage - Fascia tissue from the temple used for covering. Group 4 (n=25): No Camouflage (Control Group). All patients were followed up for an average of 2.5 years (provides a good assessment of mid-term outcomes). Patient satisfaction was measured using the FACE-Q rhinoplasty module and satisfaction with appearance was rated by two plastic surgeons.</p><p>The results of this study showed that patients in group 1 (DC) showed the greatest improvement in FACE-Q scores after surgery compared to other groups (p &lt; 0.01). Patient satisfaction scores were also highest in group 1, as rated by both patients and surgeons (p &lt; 0.01). Groups 2 and 4 (lipofilling and no camouflage) required more secondary procedures compared to groups 1 and 3 (DC and temporal fascia) (p &lt; 0.01).</p><p>This study suggests that DC grafts are the most effective technique for dorsal camouflage in rhinoplasty patients with thin skin. It leads to higher patient satisfaction, better long-term aesthetics, and requires fewer revision surgeries compared to other methods evaluated.</p><p>Level of Evidence I: A Randomized Controlled Trial With Strong Evidence</p><p>Zheng et al. described a retrospective analysis of open augmentation rhinoplasty with modified perichondrium on dorsal onlay graft in patients with thin skin [<xref rid="REF11" ref-type="bibr">11</xref>]. 52 thin-skinned Chinese patients (age 18-51 years) underwent open rhinoplasty with augmentation. Moreover, over half (53.85%) had prior rhinoplasty with implants that caused skin thinning.</p><p>In this surgical technique, costal cartilage was used to create a dorsal onlay graft (placed on top of the tissue). A modified technique involved covering only the edges of the graft with perichondrium, the authors rationalized this modification by that the traditional methods (covering the entire graft) were avoided due to potential swelling and unnatural look.</p><p>The authors measured the outcomes via the Rhinoplasty Outcomes Evaluation (ROE) scale, scores for each item (e.g., tip definition, projection) and they reported that the total score significantly improved after surgery (p &lt; 0.001), indicating patient satisfaction with aesthetics and function. They also used the VAS questionnaire, and patients reported increased satisfaction with the nasal dorsum post-surgery (pre-operative: 2.45 ± 1.34, post-operative: 8.55 ± 0.87). The follow-up period was between six and 20 months (limited for long-term assessment). There were minimal complications (fat liquefaction, graft warping requiring revision), but no graft extrusion or infections were reported.</p><p>The study suggests that covering only the edges of the dorsal graft with perichondrium might be a promising technique for rhinoplasty in thin-skinned patients. It resulted in high patient satisfaction and minimal complications. However, due to the study design limitations (small sample size, no control group, short follow-up), more robust studies are needed for conclusive evidence.</p><p>Level of Evidence IV: A Prospective Study With Limitations</p><p>Karaaltin et al. investigated the use of fascia lata grafts harvested from the thigh to improve cosmetic outcomes in rhinoplasty patients with thin skin [<xref rid="REF12" ref-type="bibr">12</xref>]. 63 patients (26 males, 37 females) underwent rhinoplasty between May 2004 and December 2005. Their age ranged from 18 to 43 years (average 28.7 years). All patients had thin nasal skin and 49 were primary rhinoplasty cases, 14 were secondary (revision) surgeries.</p><p>The authors employed a fascia lata graft harvested from the right lateral thigh (average size 2 x 3 cm) that was placed over the nasal dorsum (bridge) to camouflage irregularities then sutures secured the graft in position. During the 14-26 months follow-up period, questionnaire results showed that all patients were satisfied with the cosmetic results with minimal donor site concerns. There were no visible irregularities observed on the nasal dorsum post-surgery. Only one patient required revision surgery due to a separate accident, and the fascia lata graft appeared healthy and in place. One patient reported a scar and pain at the thigh donor site (which was treated with a compression bandage).</p><p>The study suggests fascia lata grafts might be a viable option for covering grafts used in rhinoplasty on patients with thin skin. It resulted in high patient satisfaction and minimal complications. However, due to the study design limitations (no control group).</p><p>Level of Evidence IV: A Prospective Study With Limitations</p><p>Cardenas et al. investigated lipoinjection of microfat grafts to improve rhinoplasty outcomes, specifically targeting patients with thin skin [<xref rid="REF13" ref-type="bibr">13</xref>]. The study included 78 Colombian patients (71 women, seven men) who underwent rhinoplasty between February 2003 and May 2005 with a range age between 14 and 56 years. The patients underwent both primary (61) and secondary (17) rhinoplasty.</p><p>The fat was harvested from the inner knee using a small cannula and then injected throughout the nose (radix, dorsum sides, supratip) and over the bony framework. The amount of fat injected varied based on individual needs. The follow-up period was between one and 36 months.</p><p>The authors reported that 77 patients were satisfied with the results. One patient reported dissatisfaction unrelated to lipoinjection as declared by the authors. Furthermore, no major complications were reported (infection, hematoma, bleeding). No irregularities were observed, and skin quality improved in all patients.</p><p>Level of Evidence IV: A Prospective Study With Limitations</p><p>Lozada et al. reported the results of a prospective study on the use of supracrural ligament graft in rhinoplasty [<xref rid="REF14" ref-type="bibr">14</xref>]. The study enrolled 49 patients undergoing primary rhinoplasty. All surgeries were performed by the senior author using an open rhinoplasty approach.</p><p>In this surgical technique, the supracrural ligament graft (the average graft sized 0.6*0.4 cm) was harvested during the initial exposure of the nose. It was then used to camouflage or augment irregularities in different areas of the nose including the radix, dorsum, and tip.</p><p>The study found that the supracrural ligament graft was a safe and effective technique for obtaining graft material during rhinoplasty. The authors stated that it eliminated the need for an additional harvest site and provided a soft tissue graft for addressing contour irregularities. No complications were reported in any of the patients. However, the follow-up period was not mentioned in the study.</p><p>Overall, the supracrural ligament graft appeared to be a promising technique for obtaining graft material during rhinoplasty. However, more research is needed to confirm its long-term safety and efficacy.</p><p>Level of Evidence IV: A Prospective Study With Limitations</p><p>Mohebbi et al. reported their randomized controlled trial comparing two types of grafts used in rhinoplasty surgery for thin-skinned patients [<xref rid="REF15" ref-type="bibr">15</xref>]. Acellular dermis (ACD) and fascia lata were used to cover the dorsum of the nose after hump reduction.</p><p>A total of 68 patients underwent rhinoplasty between 2013 and 2015. 42 patients completed the 12-month follow-up (24 in the ACD group and 18 in the fascia lata group). Their ages ranged from 22 to 55 years old.</p><p>After removing the dorsal hump, either ACD or fascia lata was placed over the dorsum of the nose. Fascia lata grafts resulted in less dorsal irregularity as detected by feel (palpation) at 12 months compared to ACD grafts(P=0.001). Patients were also more satisfied with the results of fascia lata grafts. ACD grafts showed a higher absorption rate than fascia lata grafts at 6 months (P= 0.04), but this difference disappeared by 12 months (P= 0.386).</p><p>Overall, this study suggests Fascia Lata grafts may lead to better long-term outcomes in terms of feeling (palpation) and patient satisfaction compared to ACD grafts in rhinoplasty for thin-skinned patients. However, more research might be needed to confirm these findings in a larger, blinded study.</p><p>Level of Evidence I: Randomized Controlled Trial</p><p>Bertossi et al. performed a prospective study investigating a new surgical technique for rhinoplasty [<xref rid="REF16" ref-type="bibr">16</xref>]. The goal was to improve the long-term outcome, especially for thin-skinned patients, by preventing irregularities on the nasal dorsum. Fifty-seven patients (26 males, 31 females) aged 31-55 years underwent rhinoplasty between 2006 and 2010. Patients were divided into three groups based on the size of the nasal dorsum defect they had (less than 1mm, 1-2mm, or greater than 3mm).</p><p>An open rhinoplasty approach was used. Crushed septal cartilage was wrapped in a collagen membrane to create a graft. The thickness of the graft depended on the size of the defect. The graft was placed over the nasal dorsum after corrective surgery to address the defect.</p><p>All patients experienced an initial over-correction that resolved within 14-30 days. Biopsy results at six months showed the membrane was replaced by collagen fibers. The long-term volume reabsorption was about 5%. There was one case of dislocation of the graft due to patient manipulation. Five patients required minor touch-up procedures at the supratip area.</p><p>Regarding the complications, no infections or skin color modifications were reported. The pain was mild except for one patient who experienced moderate pain.</p><p>The study suggested that bilayered combined cartilage and collagen membrane grafts may offer several advantages in rhinoplasty, particularly for thin-skinned patients. The bilayered graft may lead to superior aesthetic outcomes with a balanced nasal tip and a fuller dorsum. The technique avoids altering the thickness and texture of the overlying skin. This is especially important for thin-skinned patients who are more prone to showing irregularities through the skin. By using a collagen membrane (Bio-guide), the need for an additional cartilage harvesting site is eliminated. This can potentially shorten surgery time and reduce donor site morbidity.</p><p>Level of Evidence IV: A Prospective Study With No Control Group</p><p>Ozturan et al. investigated the use of a novel surgical technique in rhinoplasty to address potential dorsal irregularities [<xref rid="REF17" ref-type="bibr">17</xref>]. The technique involved harvesting a ligament (dermocartilaginous ligament) from the tip of the nose and using it as a flap to cover the nasal dorsum. Eleven patients (six males, five females) with an average age of 26 underwent primary rhinoplasty. Skin thickness was assessed by manual palpation (eight patients had thin, two had medium and one patient had thick skin).</p><p>For the surgery, an external rhinoplasty approach was used. The dermocartilaginous ligament was dissected and converted into a thin flap. The flap was then stretched and draped over the nasal dorsum to camouflage any minor irregularities. All patients were followed for an average of 27 months. No patients developed infections or hematomas. There were no visible irregularities on the nasal dorsum post-operatively and all patients were satisfied with the aesthetic outcome.</p><p>Level of Evidence IV: A Retrospective Study With No Control Group</p><p>Another study by Bertossi et al. investigated the feasibility and outcomes of laser-assisted rhinoplasty compared to the traditional open rhinoplasty technique [<xref rid="REF18" ref-type="bibr">18</xref>]. Fifty patients between 18 and 51 years old undergoing primary rhinoplasty were enrolled and randomly assigned to either laser-assisted rhinoplasty (using erbium: yttrium-aluminum-garnet laser emitting at a wavelength of 29.4 mm) or classic open rhinoplasty. All surgeries were performed by the same senior author and a standard transcolumellar open approach was used for both groups.</p><p>In the laser-assisted rhinoplasty group, the erbium: yttrium-aluminum-garnet laser was used to perform osteotomies, resection of the crura and nasal hump. In the traditional rhinoplasty group, a standard transcolumellar open approach was used.</p><p> At 12-month follow-up, patients in the laser-assisted rhinoplasty group showed a lower rate of residual defect (0%) compared to the traditional rhinoplasty group (12%). Additionally, patients in the laser-assisted rhinoplasty group reported higher satisfaction rates (96% vs 80%) and experienced less bleeding, edema postoperatively, and a faster recovery time. No major complications were observed in either group. However, the laser surgery did take slightly longer to perform than the traditional surgery (115 Vs 103 minutes, respectively). The follow-up period was 24-36 months.</p><p>Level of Evidence IV: A Retrospective Study With No Control Group</p><p>Kovacevic et al. explored the potential of a new technique in rhinoplasty to address concerns about thin or damaged skin [<xref rid="REF19" ref-type="bibr">19</xref>]. In a series of 107 cases, surgeons investigated diced macrofat transfer combined with PRF for nasal augmentation. Fat was harvested from either the abdomen (costal region) or the belly button (umbilical region) of the patients themselves. This harvested fat was then meticulously chopped into small pieces (diced). PRF, derived from the patient's own blood (to promote healing and tissue growth), was prepared using a centrifugation process. Finally, the diced fat was combined with the PRF to create a composite graft, then transplanted to the nasal dorsum, the bridge of the nose.</p><p>The researchers monitored the patients for an average of 14 months after surgery revealing good overall skin quality, there were no signs of shrinkage, scarring, or discoloration of the skin. Moreover, imaging techniques confirmed that the transferred fat grafts had survived. Importantly, no complications or issues with wound healing were reported during the perioperative period (around the time of surgery). While these findings are encouraging, more robust research, such as controlled trials, would be needed to confirm these observations.</p><p>Level of Evidence IV: A Prospective Study With No Control Group</p><p>Storck et al. emphasized the work by Kovacevic as they investigated the use of autologous fat transfer with PRF in septophinoplasty (SRP) procedures [<xref rid="REF19" ref-type="bibr">19</xref>,<xref rid="REF20" ref-type="bibr">20</xref>]. They conducted a prospective case series involving 21 patients who underwent SRP and had either thin skin or scarring from previous procedures. The surgical technique involved harvesting fat from the periumbilical or rib region, mincing and purifying it, and then mixing it with PRF to create a graft. This graft was then transferred to the nasal dorsum to improve the quality of the soft tissue envelope and conceal irregularities. The patients were followed up for 1 year after surgery. Both sonography and magnetic resonance imaging (MRI) confirmed the survival of the fat grafts in all patients. Additionally, in vitro analysis revealed variations in the quality and quantity of transplanted fat cells between individuals. Overall, the study suggested that autologous fat transfer with PRF may be a beneficial technique for improving the cosmetic outcome of SRP in patients with thin skin or scarring. However, it is important to note that this is a low-level evidence study (case series), and further research is needed to confirm these findings and assess patient satisfaction and long-term side effects.</p><p>Level of Evidence IV: A Prospective Study With No Control Group</p><p>A study conducted by Niechajev et al. included 44 patients (29 females and 15 males) who underwent surgery between 1997 and 2010 to evaluate the Skoog rhinoplasty technique for thin-skinned patients [<xref rid="REF21" ref-type="bibr">21</xref>]. The patients ranged in age from 18 to 47 years (average 27 years). Of the patients, 61% were of Middle Eastern descent. An endonasal technique was used in all but four cases. </p><p>The study found favorable outcomes in all cases. The Skoog technique effectively created a smooth nasal bridge and prevented irregularities that can occur with traditional reduction rhinoplasty. Additionally, it served as a useful rescue technique when too much dorsum was removed during surgery. No patients experienced visible resorption of graft, infection, or delayed healing. Reinsertion of the hump prolonged the operation time by 7-10 minutes. In some cases (n=4), a thin plate-like graft resulted in visible and palpable edges, which necessitated secondary shaving or filing.</p><p>Level of Evidence IV: A Prospective Study With No Control Group</p><p>Baptista et al. investigated the use of lipofilling (fat grafting) to correct complications following rhinoplasty surgery [<xref rid="REF22" ref-type="bibr">22</xref>]. The study included 20 women (average age 53) who underwent lipofilling between 2006 and 2012 to address rhinoplasty sequelae in thin-skinned patients.</p><p>Two techniques were used. Initially, surgeons used the Coleman technique with general anesthesia and 11-gauge cannulae. Later, they developed a microinjection technique with local anesthesia and 21-gauge cannulae. In both techniques, fat was harvested from the abdomen or knees, processed, and injected into the nasal region. The amount of fat injected ranged from 1 to 6 cc.</p><p>Regarding the outcomes, eighteen patients achieved satisfactory results after one procedure. Two patients required a second lipofilling session. Complications were minimal, with some patients experiencing bruising and swelling after the Coleman technique procedure. The microinjection technique resulted in less bruising and swelling.</p><p>Eighteen patients were satisfied or very satisfied with the results. Two patients required a second fat grafting session due to insufficient correction. Surgeons also rated the outcomes as very good in 14 cases and good in three cases at the 18-month follow-up. Bruising and swelling were the main side effects, more common with the Coleman technique.</p><p>Discussion</p><p>This review analyzed various studies investigating techniques for addressing dorsal deformities in rhinoplasty for patients with thin skin. The studies explored various graft materials and surgical techniques to achieve optimal cosmetic outcomes while minimizing complications.</p><p>Santos et al. showed that SC+PRF is more effective for dorsal camouflage compared to DC alone in patients with thin skin [<xref rid="REF8" ref-type="bibr">8</xref>]. PRP contains growth factors that can promote healing, cell survival, and tissue regeneration. This might contribute to better graft integration and reduced resorption of the DC [<xref rid="REF8" ref-type="bibr">8</xref>]. The PRP may act as a scaffold or "glue" to hold the DC fragments together, potentially leading to a smoother and more stable dorsal contour, particularly relevant for thin skin where irregularities are more noticeable [<xref rid="REF23" ref-type="bibr">23</xref>].</p><p>The use of DC with NCH gel and blood for dorsal camouflage in rhinoplasty shows promise as a minimally invasive technique. DC offers a natural material for camouflage, potentially blending better with surrounding tissues compared to synthetic implants [<xref rid="REF9" ref-type="bibr">9</xref>]. The NCH gel's high viscosity might facilitate easier application of the DC mixture and potentially reduce the risk of postoperative irregularities. Furthermore, NCH gel may help decrease scar tissue formation at the surgical site, potentially contributing to a smoother long-term outcome [<xref rid="REF24" ref-type="bibr">24</xref>]. This method showed positive results in a small sample size, requiring further investigation with larger studies.</p><p>Several factors might contribute to the superiority of fascia lata grafts in thin-skin rhinoplasty compared to ACD grafts as reported by Mohebbi et al. RCT [<xref rid="REF15" ref-type="bibr">15</xref>]. This could be contributed to that fascia lata is a stronger and more durable tissue compared to ACD, potentially offering better long-term support and reducing the risk of irregularities, integrating more seamlessly with surrounding tissues, leading to a smoother feel on palpation, furthermore, ACD grafts can sometimes contract over time, potentially causing irregularities on the nasal dorsum. Fascia lata may be less prone to this complication. Karaaltin et al. also supported that fascia lata grafts were associated with high patient satisfaction and minimal complications [<xref rid="REF12" ref-type="bibr">12</xref>]. However, the absence of a control group limits the strength of the later evidence.</p><p>While traditional graft materials like cartilage remain prevalent in rhinoplasty, several studies explored alternative graft materials with promising results. Lozada et al. investigated the supracrural ligament graft [<xref rid="REF14" ref-type="bibr">14</xref>], while Ozturan et al. utilized a dermocartilaginous ligament flap from the tip of the nose [<xref rid="REF17" ref-type="bibr">17</xref>]. Both grafts are harvested from the patient's own nose, potentially offering a better tissue match, these ligamentous structures may provide a natural layer of soft tissue coverage over traditional grafts (cartilage, etc.), potentially leading to a smoother and more natural-looking nasal dorsum. It also avoids the need for additional surgical sites to harvest donor material, leading to less overall surgical trauma and faster recovery. However, further research is necessary to establish these techniques as definitive solutions.</p><p>Cardenas et al. and Kovacevic et al. showed encouraging results with fat grafting techniques using microfat and diced macrofat combined with PRF for nasal augmentation in patients with thin skin [<xref rid="REF13" ref-type="bibr">13</xref>,<xref rid="REF19" ref-type="bibr">19</xref>]. Microfat may have a higher engraftment rate due to its increased surface area for vascularization [<xref rid="REF25" ref-type="bibr">25</xref>,<xref rid="REF26" ref-type="bibr">26</xref>]. Diced macrofat can provide better structural support and volume restoration [<xref rid="REF27" ref-type="bibr">27</xref>]. Moreover, PRF contains growth factors that can promote fat cell survival and improve blood vessel formation within the graft [<xref rid="REF28" ref-type="bibr">28</xref>]. Despite these encouraging initial results, both studies involved a limited number of participants and more robust studies are needed to confirm these findings.</p><p>Lasers offer a more precise tool for tissue manipulation compared to traditional surgical instruments. This increased precision can be particularly advantageous for thin-skinned patients as it minimizes unnecessary tissue disruption and manipulation, lasers can also reduce bleeding, which promotes better vision and edema and quicker recovery [<xref rid="REF18" ref-type="bibr">18</xref>]. However, it is important to note that laser-assisted rhinoplasty is a relatively new technique, and more long-term studies are needed to confirm its advantages and potential risks.</p><p>Niechajev et al. argued that the Skoog method of rhinoplasty remains a valuable option to consider and use when appropriate [<xref rid="REF21" ref-type="bibr">21</xref>,<xref rid="REF29" ref-type="bibr">29</xref>], as when too much of the dorsum height is eliminated, the option of reinserting the excised hump is a suitable rescue strategy preventing the parrot peak deformity.</p><p>Baptista et al. endorsed that minor nasal dorsum and tip shape defects can be fixed with lipofilling, supported later by Challita [<xref rid="REF22" ref-type="bibr">22</xref>,<xref rid="REF30" ref-type="bibr">30</xref>]. Since lipofilling is less intrusive, patients with thin skin, who are more prone to have noticeable scars following surgery, will recover from the procedure more quickly and leave with less visible scars [<xref rid="REF31" ref-type="bibr">31</xref>]. Lipofilling does have certain drawbacks, though, such as a high rate of resorption, unpredictable results, and a limited variety of uses [<xref rid="REF25" ref-type="bibr">25</xref>].</p><p>Additional considerations</p><p>Careful assessment of skin quality and patient expectations is crucial. The success of these techniques relies heavily on the surgeon's skill and experience. More extended follow-up periods are needed to assess the durability of the results. Choosing the optimal technique for a particular patient requires a comprehensive discussion between the patient and a qualified rhinoplasty surgeon, considering individual factors and desired outcomes.</p><p>Limitations</p><p>Many studies included in this review are Level IV with limitations such as small sample sizes, no control groups, and short follow-up periods. More high-quality studies (Levels I and II) are needed to confirm the efficacy and safety of various techniques for thin skin rhinoplasty.</p><p>Future directions</p><p>Well-designed studies comparing different graft materials and techniques are necessary. Long-term follow-up data are crucial to assess the sustainability of aesthetic outcomes. Patient satisfaction surveys should be incorporated to evaluate subjective experiences.</p></sec><sec sec-type="conclusions"><title>Conclusions</title><p>Several techniques show promise for addressing dorsal deformities in rhinoplasty for thin-skinned patients. DC with PRF, fascia lata grafts, and laser-assisted rhinoplasty appear to be particularly effective based on the available evidence. However, more high-quality studies with larger sample sizes and control groups are necessary to confirm these findings and establish long-term safety and efficacy.</p></sec></body><back><fn-group content-type="conflict"><title>Disclosures</title><fn fn-type="COI-statement"><p><bold>Conflicts of interest:</bold> In compliance with the ICMJE uniform disclosure form, all authors declare the following:</p><p><bold>Payment/services info:</bold> All authors have declared that no financial support was received from any organization for the submitted work.</p><p><bold>Financial relationships:</bold> All authors have declared that they have no financial relationships at present or within the previous three years with any organizations that might have an interest in the submitted work.</p><p><bold>Other relationships:</bold> All authors have declared that there are no other relationships or activities that could appear to have influenced the submitted work.</p></fn></fn-group><fn-group content-type="other"><title>Author Contributions</title><fn fn-type="other"><p><bold>Concept and design:</bold>  Bassam H. Awaji, Abdulrahman A. Alelyani, Ruyuf F. Almutairi, Naif AlSufyani, Ahmed Y. Ayoub, Abdulaziz M. Alshehri, Basel H. Bakhamees, Hatoun A. Alali, Bayan W. Basri, Rema M. Alhazmi, Alghaydaa Aldoughan, Juri Alghofaili, Ebtehal M. Alhayyan, Reda M. Daoud</p><p><bold>Acquisition, analysis, or interpretation of data:</bold>  Bassam H. Awaji, Abdulrahman A. Alelyani, Ruyuf F. Almutairi, Naif AlSufyani, Ahmed Y. Ayoub, Abdulaziz M. Alshehri, Basel H. Bakhamees, Hatoun A. Alali, Bayan W. Basri, Rema M. Alhazmi, Alghaydaa Aldoughan, Juri Alghofaili, Ebtehal M. Alhayyan, Reda M. Daoud</p><p><bold>Drafting of the manuscript:</bold>  Bassam H. Awaji, Abdulrahman A. Alelyani, Ruyuf F. Almutairi, Naif AlSufyani, Ahmed Y. Ayoub, Abdulaziz M. Alshehri, Basel H. Bakhamees, Hatoun A. Alali, Bayan W. Basri, Rema M. Alhazmi, Alghaydaa Aldoughan, Juri Alghofaili, Ebtehal M. Alhayyan, Reda M. Daoud</p><p><bold>Critical review of the manuscript for important intellectual content:</bold>  Bassam H. Awaji, Abdulrahman A. Alelyani, Ruyuf F. Almutairi, Naif AlSufyani, Ahmed Y. Ayoub, Abdulaziz M. Alshehri, Basel H. Bakhamees, Hatoun A. Alali, Bayan W. Basri, Rema M. Alhazmi, Alghaydaa Aldoughan, Juri Alghofaili, Ebtehal M. Alhayyan, Reda M. Daoud</p><p><bold>Supervision:</bold>  Reda M. Daoud</p></fn></fn-group><app-group><app><title>Appendices</title><table-wrap position="anchor" id="TAB2" orientation="portrait"><label>Table 2</label><caption><title>Search performed on articles published in English</title></caption><table frame="hsides" rules="groups"><tbody><tr style="background-color:#ccc"><td rowspan="1" colspan="1">Search terms</td><td rowspan="1" colspan="1">Library</td><td rowspan="1" colspan="1">Number of retrieved articles</td><td rowspan="1" colspan="1"> </td><td rowspan="1" colspan="1">Number of articles</td><td rowspan="1" colspan="1">Causes for exclusion</td></tr><tr><td rowspan="6" colspan="1">((rhinoplasty) AND ((thin) AND (skin)))</td><td rowspan="1" colspan="1">PubMed</td><td rowspan="1" colspan="1">135</td><td rowspan="1" colspan="1">included after removal of duplications</td><td rowspan="1" colspan="1">776</td><td rowspan="1" colspan="1">Automatic duplicate removal</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">Science direct</td><td rowspan="1" colspan="1">570</td><td rowspan="1" colspan="1">included after abstract screening</td><td rowspan="1" colspan="1">49</td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1">WOS</td><td rowspan="1" colspan="1">124</td><td rowspan="1" colspan="1">included after full text screening i.e. to extraction</td><td rowspan="1" colspan="1">15</td><td rowspan="1" colspan="1">Review 5 Non-English study 1 Irrelevant 18 Not addressing thin skin clearly 8 Duplicates 2</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">Scopus</td><td rowspan="1" colspan="1">128</td><td rowspan="1" colspan="1"> </td><td rowspan="1" colspan="1"> </td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1">Central</td><td rowspan="1" colspan="1">8</td><td rowspan="1" colspan="1"> </td><td rowspan="1" colspan="1"> </td><td rowspan="1" colspan="1"> </td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">total</td><td rowspan="1" colspan="1">965</td><td rowspan="1" colspan="1"> </td><td rowspan="1" colspan="1"> </td><td rowspan="1" colspan="1"> </td></tr></tbody></table></table-wrap></app></app-group><ref-list><title>References</title><ref id="REF1"><label>1</label><element-citation publication-type="journal"><article-title>Fundamental principles in aesthetic rhinoplasty</article-title><source>Clin Exp Otorhinolaryngol</source><person-group>
+<name name-style="western"><surname>Park</surname><given-names>SS</given-names></name>
+</person-group><fpage>55</fpage><lpage>66</lpage><volume>4</volume><year>2011</year><pub-id pub-id-type="pmid">21716951</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3342/ceo.2011.4.2.55</pub-id><pub-id pub-id-type="pmcid">PMC3109328</pub-id></element-citation></ref><ref id="REF2"><label>2</label><element-citation publication-type="journal"><article-title>Evidence-based nasal analysis for rhinoplasty: the 10-7-5 method</article-title><source>Plast Reconstr Surg Glob Open</source><person-group>
+<name name-style="western"><surname>Brito</surname><given-names>ÍM</given-names></name>
+<name name-style="western"><surname>Avashia</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Rohrich</surname><given-names>RJ</given-names></name>
+</person-group><fpage>0</fpage><volume>8</volume><year>2020</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/GOX.0000000000002632</pub-id><pub-id pub-id-type="pmcid">PMC7159929</pub-id><pub-id pub-id-type="pmid">32309081</pub-id></element-citation></ref><ref id="REF3"><label>3</label><element-citation publication-type="journal"><article-title>Differences in nasal shapes and the degree of changes over a decade or more: a paired analysis</article-title><source>Clin Exp Otorhinolaryngol</source><person-group>
+<name name-style="western"><surname>Kim</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Park</surname><given-names>JH</given-names></name>
+<name name-style="western"><surname>Park</surname><given-names>M</given-names></name>
+<etal/>
+</person-group><fpage>56</fpage><lpage>63</lpage><volume>17</volume><year>2024</year><pub-id pub-id-type="pmid">38062715</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.21053/ceo.2023.01137</pub-id><pub-id pub-id-type="pmcid">PMC10933809</pub-id></element-citation></ref><ref id="REF4"><label>4</label><element-citation publication-type="journal"><article-title>Regenerative scar-free skin wound healing</article-title><source>Tissue Eng Part B Rev</source><person-group>
+<name name-style="western"><surname>Monavarian</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Kader</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Moeinzadeh</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Jabbari</surname><given-names>E</given-names></name>
+</person-group><fpage>294</fpage><lpage>311</lpage><volume>25</volume><year>2019</year><pub-id pub-id-type="pmid">30938269</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/ten.teb.2018.0350</pub-id><pub-id pub-id-type="pmcid">PMC6686695</pub-id></element-citation></ref><ref id="REF5"><label>5</label><element-citation publication-type="journal"><article-title>Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement</article-title><source>Int J Surg</source><person-group>
+<name name-style="western"><surname>Moher</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Liberati</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Tetzlaff</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Altman</surname><given-names>DG</given-names></name>
+</person-group><fpage>336</fpage><lpage>341</lpage><volume>8</volume><year>2010</year><pub-id pub-id-type="pmid">21603045</pub-id><pub-id pub-id-type="pmcid">PMC3090117</pub-id></element-citation></ref><ref id="REF6"><label>6</label><element-citation publication-type="journal"><article-title>Prisma2020: an R package and shiny app for producing PRISMA 2020-compliant flow diagrams, with interactivity for optimised digital transparency and open synthesis</article-title><source>Campbell Syst Rev</source><person-group>
+<name name-style="western"><surname>Haddaway</surname><given-names>NR</given-names></name>
+<name name-style="western"><surname>Page</surname><given-names>MJ</given-names></name>
+<name name-style="western"><surname>Pritchard</surname><given-names>CC</given-names></name>
+<name name-style="western"><surname>McGuinness</surname><given-names>LA</given-names></name>
+</person-group><fpage>0</fpage><volume>18</volume><year>2022</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/cl2.1230</pub-id><pub-id pub-id-type="pmcid">PMC8958186</pub-id><pub-id pub-id-type="pmid">36911350</pub-id></element-citation></ref><ref id="REF7"><label>7</label><element-citation publication-type="journal"><article-title>GRADE: an emerging consensus on rating quality of evidence and strength of recommendations</article-title><source>BMJ</source><person-group>
+<name name-style="western"><surname>Guyatt</surname><given-names>GH</given-names></name>
+<name name-style="western"><surname>Oxman</surname><given-names>AD</given-names></name>
+<name name-style="western"><surname>Vist</surname><given-names>GE</given-names></name>
+<name name-style="western"><surname>Kunz</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Falck-Ytter</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Alonso-Coello</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Schünemann</surname><given-names>HJ</given-names></name>
+</person-group><fpage>924</fpage><lpage>926</lpage><volume>336</volume><year>2008</year><pub-id pub-id-type="pmid">18436948</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.39489.470347.AD</pub-id><pub-id pub-id-type="pmcid">PMC2335261</pub-id></element-citation></ref><ref id="REF8"><label>8</label><element-citation publication-type="journal"><article-title>Shaved cartilage gel versus diced cartilage on final dorsal camouflage: prospective study of 200 patients</article-title><source>Facial Plast Surg Aesthet Med</source><person-group>
+<name name-style="western"><surname>Santos</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Ribeiro</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Sousa</surname><given-names>CAE</given-names></name>
+<name name-style="western"><surname>Santos</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Dourado</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Amarante</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Gonçalves Ferreira</surname><given-names>M</given-names></name>
+</person-group><fpage>164</fpage><lpage>171</lpage><volume>23</volume><year>2021</year><pub-id pub-id-type="pmid">32721239</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/fpsam.2020.0180</pub-id></element-citation></ref><ref id="REF9"><label>9</label><element-citation publication-type="journal"><article-title>Camouflage of the nasal dorsum in thin-skinned patients with diced cartilage combined with a new cross-linked hyaluronan (NCH) gel and blood: a new method</article-title><source>Aesthetic Plast Surg</source><person-group>
+<name name-style="western"><surname>Hanci</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Üstün</surname><given-names>O</given-names></name>
+<name name-style="western"><surname>Kumral</surname><given-names>TL</given-names></name>
+<name name-style="western"><surname>Ahmed</surname><given-names>EA</given-names></name>
+<name name-style="western"><surname>Uyar</surname><given-names>Y</given-names></name>
+</person-group><fpage>786</fpage><lpage>792</lpage><volume>43</volume><year>2019</year><pub-id pub-id-type="pmid">30783722</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00266-019-01323-7</pub-id></element-citation></ref><ref id="REF10"><label>10</label><element-citation publication-type="journal"><article-title>The role of skin thickness in the choice of a rhinoplasty technique for thin-skinned patients: analysis of long-term results and patient satisfaction</article-title><source>Aesthetic Plast Surg</source><person-group>
+<name name-style="western"><surname>Barone</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Cogliandro</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Salzillo</surname><given-names>R</given-names></name>
+<etal/>
+</person-group><fpage>1742</fpage><lpage>1750</lpage><volume>44</volume><year>2020</year><pub-id pub-id-type="pmid">32410198</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00266-020-01763-6</pub-id></element-citation></ref><ref id="REF11"><label>11</label><element-citation publication-type="journal"><article-title>Improvement of nasal dorsal onlay graft appearance after augmentation rhinoplasty with costal cartilage for thin-skinned patients</article-title><source>Aesthetic Plast Surg</source><person-group>
+<name name-style="western"><surname>Zheng</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>X</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>H</given-names></name>
+<etal/>
+</person-group><fpage>330</fpage><lpage>335</lpage><volume>47</volume><year>2023</year><pub-id pub-id-type="pmid">36071240</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00266-022-03082-4</pub-id></element-citation></ref><ref id="REF12"><label>12</label><element-citation publication-type="journal"><article-title>Fascia lata graft for nasal dorsal contouring in rhinoplasty</article-title><source>J Plast Reconstr Aesthet Surg</source><person-group>
+<name name-style="western"><surname>Karaaltin</surname><given-names>MV</given-names></name>
+<name name-style="western"><surname>Orhan</surname><given-names>KS</given-names></name>
+<name name-style="western"><surname>Demirel</surname><given-names>T</given-names></name>
+</person-group><fpage>1255</fpage><lpage>1260</lpage><volume>62</volume><year>2009</year><pub-id pub-id-type="pmid">18722170</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bjps.2008.03.053</pub-id></element-citation></ref><ref id="REF13"><label>13</label><element-citation publication-type="journal"><article-title>Refinement of rhinoplasty with lipoinjection</article-title><source>Aesthetic Plast Surg</source><person-group>
+<name name-style="western"><surname>Cárdenas</surname><given-names>JC</given-names></name>
+<name name-style="western"><surname>Carvajal</surname><given-names>J</given-names></name>
+</person-group><fpage>501</fpage><lpage>505</lpage><volume>31</volume><year>2007</year><pub-id pub-id-type="pmid">17653684</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00266-006-0136-2</pub-id></element-citation></ref><ref id="REF14"><label>14</label><element-citation publication-type="journal"><article-title>Supracrural ligament graft in rhinoplasty</article-title><source>Facial Plast Surg</source><person-group>
+<name name-style="western"><surname>Lozada</surname><given-names>KN</given-names></name>
+<name name-style="western"><surname>Locketz</surname><given-names>GD</given-names></name>
+<name name-style="western"><surname>Becker</surname><given-names>DG</given-names></name>
+</person-group><fpage>98</fpage><lpage>101</lpage><volume>37</volume><year>2021</year><pub-id pub-id-type="pmid">32791531</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0040-1714666</pub-id></element-citation></ref><ref id="REF15"><label>15</label><element-citation publication-type="journal"><article-title>Cenoderm vs. fascia lata for the prevention of dorsal nasal irregularities in rhinoplasty</article-title><source>Iran J Otorhinolaryngol</source><person-group>
+<name name-style="western"><surname>Mohebbi</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Hamidian</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Poosti</surname><given-names>SB</given-names></name>
+<name name-style="western"><surname>Hosseini</surname><given-names>SS</given-names></name>
+</person-group><fpage>241</fpage><lpage>248</lpage><volume>28</volume><year>2016</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4994982/">https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4994982/</uri><pub-id pub-id-type="pmid">27602334</pub-id><pub-id pub-id-type="pmcid">PMC4994982</pub-id></element-citation></ref><ref id="REF16"><label>16</label><element-citation publication-type="journal"><article-title>The use of double-layer collagen membrane for the improvement of nasal dorsum skin thickness and texture in primary nose surgery</article-title><source>J Craniofac Surg</source><person-group>
+<name name-style="western"><surname>Bertossi</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Sbarbati</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Procacci</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Palma</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Nocini</surname><given-names>P</given-names></name>
+</person-group><fpage>731</fpage><lpage>733</lpage><volume>28</volume><year>2017</year><pub-id pub-id-type="pmid">28085763</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/SCS.0000000000003374</pub-id></element-citation></ref><ref id="REF17"><label>17</label><element-citation publication-type="journal"><article-title>Adjunctive use of the dermocartilaginous ligament for dorsal irregularities in primary rhinoplasty</article-title><source>J Craniofac Surg</source><person-group>
+<name name-style="western"><surname>Ozturan</surname><given-names>O</given-names></name>
+<name name-style="western"><surname>Yenigun</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Tugrul</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Aksoy</surname><given-names>F</given-names></name>
+</person-group><fpage>0</fpage><lpage>21</lpage><volume>29</volume><year>2018</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/SCS.0000000000004682</pub-id><pub-id pub-id-type="pmid">29916973</pub-id></element-citation></ref><ref id="REF18"><label>18</label><element-citation publication-type="journal"><article-title>Laser-assisted rhinoplasty: the future generation rhinoplasty technique to preserve anatomy? A series of patients compared to patients undergoing standard open rhinoplasty</article-title><source>Plast Reconstr Surg</source><person-group>
+<name name-style="western"><surname>Bertossi</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Marchetti</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Sbarbati</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Nocini</surname><given-names>P</given-names></name>
+</person-group><fpage>364</fpage><lpage>369</lpage><volume>147</volume><year>2021</year><pub-id pub-id-type="pmid">33565827</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/PRS.0000000000007590</pub-id></element-citation></ref><ref id="REF19"><label>19</label><element-citation publication-type="journal"><article-title>Optimization of the soft tissue envelope of the nose in rhinoplasty utilizing fat transfer combined with platelet-rich fibrin</article-title><source>Facial Plast Surg</source><person-group>
+<name name-style="western"><surname>Kovacevic</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Kosins</surname><given-names>AM</given-names></name>
+<name name-style="western"><surname>Göksel</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Riedel</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Bran</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>Veit</surname><given-names>JA</given-names></name>
+</person-group><fpage>590</fpage><lpage>598</lpage><volume>37</volume><year>2021</year><pub-id pub-id-type="pmid">33636740</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0041-1723785</pub-id></element-citation></ref><ref id="REF20"><label>20</label><element-citation publication-type="journal"><article-title>Characterization of fat used for the optimization of the soft tissue envelope of the nose in rhinoplasty [PREPRINT]</article-title><source>Facial Plast Surg</source><person-group>
+<name name-style="western"><surname>Storck</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Ussar</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Kotz</surname><given-names>S</given-names></name>
+<etal/>
+</person-group><year>2024</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0044-1786185</pub-id><pub-id pub-id-type="pmid">38688299</pub-id></element-citation></ref><ref id="REF21"><label>21</label><element-citation publication-type="journal"><article-title>Skoog rhinoplasty revisited</article-title><source>Aesthetic Plast Surg</source><person-group>
+<name name-style="western"><surname>Niechajev</surname><given-names>I</given-names></name>
+</person-group><fpage>808</fpage><lpage>813</lpage><volume>35</volume><year>2011</year><pub-id pub-id-type="pmid">21487918</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00266-011-9692-1</pub-id></element-citation></ref><ref id="REF22"><label>22</label><element-citation publication-type="journal"><article-title>Correction of sequelae of rhinoplasty by lipofilling</article-title><source>J Plast Reconstr Aesthet Surg</source><person-group>
+<name name-style="western"><surname>Baptista</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Nguyen</surname><given-names>PS</given-names></name>
+<name name-style="western"><surname>Desouches</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Magalon</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>Bardot</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Casanova</surname><given-names>D</given-names></name>
+</person-group><fpage>805</fpage><lpage>811</lpage><volume>66</volume><year>2013</year><pub-id pub-id-type="pmid">23566743</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bjps.2013.02.020</pub-id></element-citation></ref><ref id="REF23"><label>23</label><element-citation publication-type="journal"><article-title>Effect of injectable platelet-rich fibrin on diced cartilage’s viability in rhinoplasty</article-title><source>Facial Plast Surg</source><person-group>
+<name name-style="western"><surname>Gode</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Ozturk</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Berber</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Kısmalı</surname><given-names>E</given-names></name>
+</person-group><fpage>393</fpage><lpage>396</lpage><volume>35</volume><year>2019</year><pub-id pub-id-type="pmid">31307095</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0039-1693035</pub-id></element-citation></ref><ref id="REF24"><label>24</label><element-citation publication-type="journal"><article-title>The use of cross-linked hyaluronic acid in non-surgical rhinoplasty using Italian technique [PREPRINT]</article-title><source>Aesthetic Plast Surg</source><person-group>
+<name name-style="western"><surname>Scarano</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Sbarbati</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Amuso</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Amore</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Tari</surname><given-names>SR</given-names></name>
+<name name-style="western"><surname>Alla</surname><given-names>I</given-names></name>
+</person-group><year>2024</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00266-024-04197-6</pub-id><pub-id pub-id-type="pmcid">PMC11799021</pub-id><pub-id pub-id-type="pmid">38942953</pub-id></element-citation></ref><ref id="REF25"><label>25</label><element-citation publication-type="journal"><article-title>Fat grafting for facial rejuvenation</article-title><source>Semin Plast Surg</source><person-group>
+<name name-style="western"><surname>Schultz</surname><given-names>KP</given-names></name>
+<name name-style="western"><surname>Raghuram</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Davis</surname><given-names>MJ</given-names></name>
+<name name-style="western"><surname>Abu-Ghname</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Chamata</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Rohrich</surname><given-names>RJ</given-names></name>
+</person-group><fpage>30</fpage><lpage>37</lpage><volume>34</volume><year>2020</year><pub-id pub-id-type="pmid">32071577</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0039-3402767</pub-id><pub-id pub-id-type="pmcid">PMC7023965</pub-id></element-citation></ref><ref id="REF26"><label>26</label><element-citation publication-type="journal"><article-title>Fat grafting in facial rejuvenation</article-title><source>Clin Plast Surg</source><person-group>
+<name name-style="western"><surname>Marten</surname><given-names>TJ</given-names></name>
+<name name-style="western"><surname>Elyassnia</surname><given-names>D</given-names></name>
+</person-group><fpage>219</fpage><lpage>252</lpage><volume>42</volume><year>2015</year><pub-id pub-id-type="pmid">25827566</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cps.2014.12.003</pub-id></element-citation></ref><ref id="REF27"><label>27</label><element-citation publication-type="journal"><article-title>Autologous fat transfer for facial augmentation: surgery and regeneration</article-title><source>J Craniofac Surg</source><person-group>
+<name name-style="western"><surname>Clauser</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Zavan</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Galiè</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Di Vittorio</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Gardin</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Bianchi</surname><given-names>AE</given-names></name>
+</person-group><fpage>682</fpage><lpage>685</lpage><volume>30</volume><year>2019</year><pub-id pub-id-type="pmid">30817527</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/SCS.0000000000005257</pub-id></element-citation></ref><ref id="REF28"><label>28</label><element-citation publication-type="journal"><article-title>Application of platelet-rich plasma and platelet-rich fibrin in fat grafting: basic science and literature review</article-title><source>Tissue Eng Part B Rev</source><person-group>
+<name name-style="western"><surname>Liao</surname><given-names>HT</given-names></name>
+<name name-style="western"><surname>Marra</surname><given-names>KG</given-names></name>
+<name name-style="western"><surname>Rubin</surname><given-names>JP</given-names></name>
+</person-group><fpage>267</fpage><lpage>276</lpage><volume>20</volume><year>2014</year><pub-id pub-id-type="pmid">24004354</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/ten.teb.2013.0317</pub-id><pub-id pub-id-type="pmcid">PMC4123464</pub-id></element-citation></ref><ref id="REF29"><label>29</label><element-citation publication-type="journal"><article-title>A method of hump reduction in rhinoplasty. A technique for preservation of the nasal roof</article-title><source>Arch Otolaryngol</source><person-group>
+<name name-style="western"><surname>Skoog</surname><given-names>T</given-names></name>
+</person-group><fpage>283</fpage><lpage>287</lpage><volume>83</volume><year>1966</year><pub-id pub-id-type="pmid">5904051</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archotol.1966.00760020285020</pub-id></element-citation></ref><ref id="REF30"><label>30</label><element-citation publication-type="journal"><article-title>Our experience with lipofilling in secondary rhinoplasty, into a new era</article-title><source>Dermatol Ther</source><person-group>
+<name name-style="western"><surname>Challita</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Sleiman</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Bazzi</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Ghanime</surname><given-names>G</given-names></name>
+</person-group><fpage>0</fpage><volume>34</volume><year>2021</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/dth.14989</pub-id><pub-id pub-id-type="pmid">34004042</pub-id></element-citation></ref><ref id="REF31"><label>31</label><element-citation publication-type="journal"><article-title>The role of autologous fat grafting in rhinoplasty</article-title><source>Facial Plast Surg</source><person-group>
+<name name-style="western"><surname>Saadoun</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Solari</surname><given-names>MG</given-names></name>
+<name name-style="western"><surname>Rubin</surname><given-names>JP</given-names></name>
+</person-group><fpage>185</fpage><lpage>189</lpage><volume>39</volume><year>2023</year><pub-id pub-id-type="pmid">36100254</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/a-1942-2225</pub-id></element-citation></ref></ref-list></back></article>
